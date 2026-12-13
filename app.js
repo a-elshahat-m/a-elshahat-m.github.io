@@ -7,7 +7,7 @@ const I18N = {
     heroName:'م. أحمد الشحات',
     heroRole:'الذكاء الاصطناعي · الابتكار التقني · النظم الخبيرة · إدارة مشاريع تقنية المعلومات · التقارير الحديثة · القيادات المهنية',
     heroLead:'أربط بين الدراسة التقنية والخبرة الإدارية لأقدّم تدريبًا عمليًا قابلًا للقياس، يحوّل الأفكار إلى مهارات تخدم مهام المتدربين ومواءمة استراتيجيات الأعمال مع استراتيجيات تقنية المعلومات الحديثة.',
-    heroCtaCourses:'استكشف الدورات', heroCtaBooks:'المؤلفات',
+    heroCtaCourses:'الدورات المنفذة', heroCtaBooks:'المؤلفات',
     statCourses:'دورة تدريبية', statUae:'جهة في الإمارات',
     statRegion:'جهة في السعودية وعُمان والسودان وغيرها', statNat:'جنسية من المتدربين',
     statYears:'عامًا في التدريب والتطوير', statBooks:'كتب منشورة',
@@ -15,15 +15,10 @@ const I18N = {
     aboutP1:'منذ عام ٢٠٠٩ وأنا مقيم في دولة الإمارات العربية المتحدة، وعلى مدى ١٧ عامًا في مجال التدريب والتطوير عملت مديرًا لفرع مركز تدريب ومحاضرًا في العلوم الإدارية والتقنية. ما يميّز عملي هو الربط بين الدراسة التقنية والخبرة الإدارية، وهو من أهم مقومات التطوير واستشراف المستقبل.',
     aboutP2:'منذ عام ٢٠١٧ تفرغت للعمل محاضرًا مستقلًا، فقدّمت التدريب لأكثر من ٦٠ جهة داخل الإمارات — معظمها من القطاعات الحكومية — وأكثر من ٤٠ جهة في السعودية وعُمان والسودان وغيرها، لمتدربين من نحو ٤٩ جنسية، في أكثر من ٣٠٠ دورة تدريبية. العلوم التي أقدمها عملية وقابلة للقياس وفعّالة، تُستخلص أفكارها أثناء التدريب بما يناسب مهام المتدربين ومهاراتهم.',
     entitiesTitle:'جهات درّبت لديها',
-    entitiesLead:'نماذج من الجهات الحكومية والمؤسسات التي نفّذت لديها دورات تدريبية في الإمارات والسعودية وقطر وغيرها.',
+    entitiesLead:'الجهات الحكومية والمؤسسات والشركات التي نفّذت لديها دورات تدريبية في الإمارات والسعودية وقطر وعُمان والسودان وغيرها.',
     coursesTitle:'الدورات المنفذة',
-    coursesLead:'أحدث ١٥٦ دورة مدرجة في السيرة الذاتية (٢٠١٧–٢٠٢٦) من أصل أكثر من ٣٠٠ دورة منفذة. ابحث أو صفِّ حسب السنة والمجال والجهة.',
-    searchLabel:'بحث', searchPh:'ابحث عن دورة أو جهة…',
-    filterYear:'السنة', filterCat:'المجال', filterEntity:'الجهة',
-    allYears:'كل السنوات', allCats:'كل المجالات', allEntities:'كل الجهات',
-    moreBtn:'عرض المزيد',
-    resultText:(n,total)=>`عرض ${n} من ${total} دورة`,
-    noResults:'لا توجد دورات مطابقة لبحثك.',
+    coursesLead:'قائمة بأحدث ١٥٦ دورة مدرجة في السيرة الذاتية (٢٠١٧–٢٠٢٦) من أصل أكثر من ٣٠٠ دورة منفذة، مرتبة من الأحدث إلى الأقدم ومجمعة حسب السنة.',
+    courseCount:(n)=>`${n} دورة`,
     booksTitle:'المؤلفات',
     booksLead:'سبعة كتب في الذكاء الاصطناعي وإدارة المشاريع والإنتاجية والتفكير الإبداعي، متاحة على أمازون.',
     amazonBtn:'على أمازون',
@@ -33,8 +28,7 @@ const I18N = {
     contactTitle:'تواصل',
     contactLead:'لطلبات التدريب والاستشارات والمحاضرات، يسعدني تواصلكم عبر البريد الإلكتروني أو لينكدإن.',
     emailLabel:'البريد الإلكتروني',
-    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل',
-    cats:{ai:'الذكاء الاصطناعي',data:'البيانات والتقارير',pm:'إدارة المشاريع',it:'تقنية المعلومات',leadership:'القيادة والإدارة'}
+    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل'
   },
   en: {
     brand:'Engr. Ahmed El-Shahat', navAbout:'About', navCourses:'Courses', navBooks:'Books',
@@ -43,7 +37,7 @@ const I18N = {
     heroName:'Engr. Ahmed El-Shahat',
     heroRole:'Artificial Intelligence · Technology Innovation · Expert Systems · IT Project Management · Modern Reporting · Professional Leadership',
     heroLead:'I bridge technical study and administrative experience to deliver practical, measurable training that turns ideas into skills aligned with trainees’ tasks and with modern IT and business strategies.',
-    heroCtaCourses:'Explore Courses', heroCtaBooks:'Books',
+    heroCtaCourses:'Courses Delivered', heroCtaBooks:'Books',
     statCourses:'Training courses', statUae:'Entities in the UAE',
     statRegion:'Entities in Saudi Arabia, Oman, Sudan & beyond', statNat:'Trainee nationalities',
     statYears:'Years in training & development', statBooks:'Published books',
@@ -51,15 +45,10 @@ const I18N = {
     aboutP1:'I have been based in the United Arab Emirates since 2009. Over 17 years in training and development, I have worked as a training-center branch manager and a lecturer in administrative and technical sciences. My distinguishing strength is linking technical study with administrative experience — one of the most important foundations for future development and foresight.',
     aboutP2:'Since 2017 I have worked full-time as a freelance lecturer, delivering training to more than 60 entities within the UAE — mostly government sectors — and more than 40 entities in Saudi Arabia, Oman, Sudan and elsewhere, for trainees of about 49 nationalities across more than 300 training courses. The knowledge I present is practical, measurable and effective, extrapolated during training to match trainees’ tasks and skills.',
     entitiesTitle:'Organizations I Have Trained',
-    entitiesLead:'A selection of government bodies and institutions where I have delivered training courses in the UAE, Saudi Arabia, Qatar and beyond.',
+    entitiesLead:'Government bodies, institutions and companies where I have delivered training courses in the UAE, Saudi Arabia, Qatar, Oman, Sudan and beyond.',
     coursesTitle:'Courses Delivered',
-    coursesLead:'The latest 156 courses listed in my CV (2017–2026), out of more than 300 delivered. Search or filter by year, field and organization.',
-    searchLabel:'Search', searchPh:'Search for a course or organization…',
-    filterYear:'Year', filterCat:'Field', filterEntity:'Organization',
-    allYears:'All years', allCats:'All fields', allEntities:'All organizations',
-    moreBtn:'Show more',
-    resultText:(n,total)=>`Showing ${n} of ${total} courses`,
-    noResults:'No courses match your search.',
+    coursesLead:'A list of the latest 156 courses in my CV (2017–2026), out of more than 300 delivered, ordered from newest to oldest and grouped by year.',
+    courseCount:(n)=>`${n} دورة`,
     booksTitle:'Books',
     booksLead:'Seven books on artificial intelligence, project management, productivity and creative thinking, available on Amazon.',
     amazonBtn:'View on Amazon',
@@ -69,8 +58,7 @@ const I18N = {
     contactTitle:'Contact',
     contactLead:'For training, consultancy and lecture requests, I would be pleased to hear from you by email or LinkedIn.',
     emailLabel:'Email',
-    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert',
-    cats:{ai:'Artificial Intelligence',data:'Data & Reporting',pm:'Project Management',it:'Information Technology',leadership:'Leadership & Management'}
+    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert'
   }
 };
 
@@ -80,24 +68,78 @@ const EXPERTISE = {
 };
 
 const LOGOS = [
-  {img:'assets/logos/etisalat-academy.png', ar:'أكاديمية اتصالات (e&)', en:'Etisalat Academy by e&'},
-  {img:'assets/logos/moi-uae.jpg', ar:'وزارة الداخلية — الإمارات', en:'UAE Ministry of Interior'},
-  {img:'assets/logos/mod-uae.jpg', ar:'وزارة الدفاع — الإمارات', en:'UAE Ministry of Defence'},
-  {img:'assets/logos/abu-dhabi-police.png', ar:'شرطة أبوظبي', en:'Abu Dhabi Police'},
-  {img:'assets/logos/icp.png', ar:'الهيئة الاتحادية للهوية والجنسية', en:'Federal Authority for Identity & Citizenship (ICP)'},
-  {img:'assets/logos/aramco.png', ar:'أرامكو السعودية', en:'Saudi Aramco'},
-  {img:'assets/logos/ashghal.png', ar:'أشغال — قطر', en:'Ashghal — Qatar'},
-  {img:'assets/logos/dha.png', ar:'هيئة الصحة بدبي', en:'Dubai Health Authority'},
-  {img:'assets/logos/dewa.png', ar:'هيئة كهرباء ومياه دبي', en:'DEWA'},
-  {img:'assets/logos/rta.jpg', ar:'هيئة الطرق والمواصلات — دبي', en:'RTA Dubai'},
-  {img:'assets/logos/dubai-land.jpg', ar:'دائرة الأراضي والأملاك — دبي', en:'Dubai Land Department'},
-  {img:'assets/logos/ministry-of-justice.png', ar:'وزارة العدل — الإمارات', en:'UAE Ministry of Justice'},
-  {img:'assets/logos/zakat-fund.png', ar:'صندوق الزكاة', en:'Zakat Fund'},
-  {img:'assets/logos/sharjah-islamic-bank.png', ar:'مصرف الشارقة الإسلامي', en:'Sharjah Islamic Bank'},
-  {text:true, ar:'المجلس الأعلى للأمن الوطني', en:'Supreme Council for National Security (UAE)'},
-  {text:true, ar:'مدينة الملك عبدالله الطبية — الرياض', en:'King Abdullah Medical City — Riyadh'},
-  {text:true, ar:'جامعة محمد بن زايد للعلوم الإنسانية', en:'Mohamed bin Zayed University for Humanities'},
-  {text:true, ar:'كابسارك — السعودية', en:'KAPSARC — Saudi Arabia'}
+  {img:'assets/logos/etisalat-academy.png', ar:"أكاديمية اتصالات (e&)", en:"Etisalat Academy by e&"},
+  {img:'assets/logos/moi-uae.jpg', ar:"وزارة الداخلية — الإمارات", en:"UAE Ministry of Interior"},
+  {img:'assets/logos/mod-uae.jpg', ar:"وزارة الدفاع — الإمارات", en:"UAE Ministry of Defence"},
+  {img:'assets/logos/abu-dhabi-police.png', ar:"شرطة أبوظبي", en:"Abu Dhabi Police"},
+  {img:'assets/logos/icp.png', ar:"الهيئة الاتحادية للهوية والجنسية", en:"Federal Authority for Identity & Citizenship (ICP)"},
+  {img:'assets/logos/supreme-council-national-security-uae.jpg', ar:"المجلس الأعلى للأمن الوطني", en:"Supreme Council for National Security (UAE)"},
+  {img:'assets/logos/uae-presidential-court.png', ar:"ديوان الرئاسة — الإمارات", en:"UAE Presidential Court"},
+  {img:'assets/logos/ministry-of-justice.png', ar:"وزارة العدل — الإمارات", en:"UAE Ministry of Justice"},
+  {img:'assets/logos/uae-ministry-of-economy.png', ar:"وزارة الاقتصاد — الإمارات", en:"UAE Ministry of Economy"},
+  {img:'assets/logos/uae-ministry-of-education.jpg', ar:"وزارة التربية والتعليم — الإمارات", en:"UAE Ministry of Education"},
+  {img:'assets/logos/uae-mohap.jpg', ar:"وزارة الصحة ووقاية المجتمع", en:"UAE Ministry of Health & Prevention"},
+  {img:'assets/logos/uae-awqaf.jpg', ar:"الهيئة العامة للشؤون الإسلامية والأوقاف", en:"General Authority of Islamic Affairs & Endowments"},
+  {img:'assets/logos/fta-uae.png', ar:"الهيئة الاتحادية للضرائب", en:"UAE Federal Tax Authority"},
+  {img:'assets/logos/gpssa.jpg', ar:"الهيئة العامة للمعاشات والتأمينات الاجتماعية", en:"General Pension & Social Security Authority"},
+  {img:'assets/logos/tdra-uae.png', ar:"هيئة تنظيم الاتصالات والحكومة الرقمية", en:"TDRA — UAE"},
+  {img:'assets/logos/uae-media-council.jpg', ar:"مجلس الإمارات للإعلام", en:"UAE Media Council"},
+  {img:'assets/logos/emirates-red-crescent.jpg', ar:"الهلال الأحمر الإماراتي", en:"Emirates Red Crescent"},
+  {img:'assets/logos/zakat-fund.png', ar:"صندوق الزكاة", en:"Zakat Fund"},
+  {img:'assets/logos/abu-dhabi-judicial-department.png', ar:"دائرة القضاء — أبوظبي", en:"Abu Dhabi Judicial Department"},
+  {img:'assets/logos/abu-dhabi-finance.png', ar:"دائرة المالية — أبوظبي", en:"Abu Dhabi Department of Finance"},
+  {img:'assets/logos/adaa.jpg', ar:"جهاز أبوظبي للمحاسبة", en:"Abu Dhabi Accountability Authority"},
+  {img:'assets/logos/al-dhafra-municipality.jpg', ar:"بلدية منطقة الظفرة", en:"Al Dhafra Region Municipality"},
+  {img:'assets/logos/al-ain-municipality.png', ar:"بلدية مدينة العين", en:"Al Ain Municipality"},
+  {img:'assets/logos/abu-dhabi-chamber.png', ar:"غرفة أبوظبي", en:"Abu Dhabi Chamber"},
+  {img:'assets/logos/seha.jpg', ar:"صحة أبوظبي (SEHA)", en:"SEHA — Abu Dhabi Health Services"},
+  {img:'assets/logos/danat-al-emarat-hospital.jpg', ar:"مستشفى دانة الإمارات", en:"Danat Al Emarat Hospital"},
+  {img:'assets/logos/mbzuh.jpg', ar:"جامعة محمد بن زايد للعلوم الإنسانية", en:"Mohamed bin Zayed University for Humanities"},
+  {img:'assets/logos/sawaed-employment.jpg', ar:"سواعد للتوظيف", en:"Sawaed Employment"},
+  {text:true, ar:"ديوان ممثل الحاكم — منطقة الظفرة", en:"Ruler's Representative Court — Al Dhafra"},
+  {img:'assets/logos/dha.png', ar:"هيئة الصحة بدبي", en:"Dubai Health Authority"},
+  {img:'assets/logos/dewa.png', ar:"هيئة كهرباء ومياه دبي", en:"DEWA"},
+  {img:'assets/logos/rta.jpg', ar:"هيئة الطرق والمواصلات — دبي", en:"RTA Dubai"},
+  {img:'assets/logos/dubai-land.jpg', ar:"دائرة الأراضي والأملاك — دبي", en:"Dubai Land Department"},
+  {img:'assets/logos/dubai-legal-affairs.jpg', ar:"دائرة الشؤون القانونية — دبي", en:"Dubai Legal Affairs Department"},
+  {img:'assets/logos/dubai-world-trade-centre.jpg', ar:"مركز دبي التجاري العالمي", en:"Dubai World Trade Centre"},
+  {img:'assets/logos/dubai-investments.png', ar:"دبي للاستثمار", en:"Dubai Investments"},
+  {img:'assets/logos/islamic-information-center-dubai.png', ar:"مركز المعلومات الإسلامي — دبي", en:"Islamic Information Center — Dubai"},
+  {img:'assets/logos/sharjah-islamic-bank.png', ar:"مصرف الشارقة الإسلامي", en:"Sharjah Islamic Bank"},
+  {img:'assets/logos/sharjah-economic-development.png', ar:"دائرة التنمية الاقتصادية — الشارقة", en:"Sharjah Economic Development Department"},
+  {img:'assets/logos/sharjah-hr.jpg', ar:"دائرة الموارد البشرية — الشارقة", en:"Sharjah Directorate of Human Resources"},
+  {img:'assets/logos/ajman-police.jpg', ar:"شرطة عجمان", en:"Ajman Police"},
+  {img:'assets/logos/ajman-transport-authority.jpg', ar:"هيئة النقل — عجمان", en:"Ajman Transport Authority"},
+  {img:'assets/logos/ajman-finance.png', ar:"دائرة المالية — عجمان", en:"Ajman Department of Finance"},
+  {img:'assets/logos/rak-police.jpg', ar:"شرطة رأس الخيمة", en:"Ras Al Khaimah Police"},
+  {img:'assets/logos/rak-transport-authority.jpg', ar:"هيئة رأس الخيمة للمواصلات", en:"RAK Transport Authority"},
+  {img:'assets/logos/umm-al-quwain-municipality.png', ar:"بلدية أم القيوين", en:"Umm Al Quwain Municipality"},
+  {text:true, ar:"المجلس التنفيذي — أم القيوين", en:"Umm Al Quwain Executive Council"},
+  {img:'assets/logos/aramco.png', ar:"أرامكو السعودية", en:"Saudi Aramco"},
+  {img:'assets/logos/saudi-ministry-of-finance.jpg', ar:"وزارة المالية — السعودية", en:"Saudi Ministry of Finance"},
+  {img:'assets/logos/saudi-ministry-of-commerce.png', ar:"وزارة التجارة — السعودية", en:"Saudi Ministry of Commerce"},
+  {img:'assets/logos/saudi-mcit.png', ar:"وزارة الاتصالات وتقنية المعلومات — السعودية", en:"Saudi Ministry of Communications & IT"},
+  {img:'assets/logos/saudi-ministry-of-housing.jpg', ar:"وزارة الإسكان — السعودية", en:"Saudi Ministry of Housing"},
+  {img:'assets/logos/etec-saudi.png', ar:"هيئة تقويم التعليم والتدريب", en:"Education & Training Evaluation Commission"},
+  {img:'assets/logos/tadawul.jpg', ar:"تداول السعودية", en:"Saudi Tadawul"},
+  {img:'assets/logos/kapsarc.jpg', ar:"كابسارك", en:"KAPSARC"},
+  {img:'assets/logos/royal-commission-jubail-yanbu.png', ar:"الهيئة الملكية للجبيل وينبع", en:"Royal Commission for Jubail & Yanbu"},
+  {img:'assets/logos/saudi-electricity-company.png', ar:"الشركة السعودية للكهرباء", en:"Saudi Electricity Company"},
+  {img:'assets/logos/riyadh-municipality.png', ar:"أمانة منطقة الرياض", en:"Riyadh Municipality"},
+  {img:'assets/logos/eastern-province-municipality.png', ar:"أمانة المنطقة الشرقية", en:"Eastern Province Municipality"},
+  {img:'assets/logos/king-abdullah-medical-city.png', ar:"مدينة الملك عبدالله الطبية", en:"King Abdullah Medical City"},
+  {text:true, ar:"مشروات — السعودية", en:"Mashroat — Saudi Arabia"},
+  {img:'assets/logos/ashghal.png', ar:"أشغال — قطر", en:"Ashghal — Qatar"},
+  {img:'assets/logos/central-bank-of-oman.jpg', ar:"البنك المركزي العماني", en:"Central Bank of Oman"},
+  {img:'assets/logos/petrofac.png', ar:"بتروفاك", en:"Petrofac"},
+  {img:'assets/logos/petroleum-services-company-kuwait.png', ar:"الشركة الكويتية للخدمات البترولية", en:"Petroleum Services Company — Kuwait"},
+  {img:'assets/logos/omdurman-national-bank.jpg', ar:"بنك أم درمان الوطني", en:"Omdurman National Bank"},
+  {img:'assets/logos/sudan-ministry-petroleum.jpg', ar:"وزارة النفط والغاز — السودان", en:"Sudan Ministry of Petroleum & Gas"},
+  {img:'assets/logos/midwestern-oil-gas.png', ar:"Midwestern Oil & Gas — نيجيريا", en:"Midwestern Oil & Gas — Nigeria"},
+  {img:'assets/logos/chalhoub-group.png', ar:"مجموعة شلهوب", en:"Chalhoub Group"},
+  {img:'assets/logos/khatib-alami.png', ar:"خطيب وعلمي", en:"Khatib & Alami"},
+  {img:'assets/logos/skm-air-conditioning.jpg', ar:"SKM للتكييف", en:"SKM Air Conditioning"},
+  {img:'assets/logos/al-mubarakah-foundation.jpg', ar:"مؤسسة المباركة", en:"Al Mubarakah Foundation"}
 ];
 
 const BOOKS = [
@@ -185,47 +227,34 @@ const CPD = [
 ];
 
 let lang = 'ar';
-const PAGE = 24;
-let shown = PAGE;
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-function filteredCourses(){
-  const q = $('#courseSearch').value.trim().toLowerCase();
-  const y = $('#filterYear').value, c = $('#filterCat').value, e = $('#filterEntity').value;
-  return window.COURSES.filter(x =>
-    (!y || String(x.y) === y) && (!c || x.c === c) && (!e || x.e === e) &&
-    (!q || (x.t + ' ' + x.d).toLowerCase().includes(q)));
+const MONTHS = {jan:1,feb:2,mar:3,apr:4,may:5,jun:6,june:6,jul:7,july:7,aug:8,sep:9,sept:9,oct:10,nov:11,dec:12};
+function courseTime(x){
+  const m = String(x.date || '').toLowerCase().match(/([a-z]+)/);
+  return x.y * 100 + (m ? (MONTHS[m[1]] || 0) : 0);
 }
 
 function renderCourses(){
-  const list = filteredCourses();
   const t = I18N[lang];
-  $('#resultCount').textContent = list.length ? t.resultText(Math.min(shown, list.length), list.length) : t.noResults;
-  $('#courseGrid').innerHTML = list.slice(0, shown).map(x => `
-    <article class="course-card">
-      <h3 dir="ltr" style="text-align:start">${esc(x.t)}</h3>
-      <p class="course-detail" dir="ltr" style="text-align:start">${esc(x.d)}</p>
-      <div class="course-meta">
-        <span class="badge">${esc(t.cats[x.c] || x.c)}</span>
-        ${x.date ? `<span class="badge badge-date">${esc(x.date)}</span>` : ''}
-      </div>
-    </article>`).join('');
-  $('#moreBtn').style.display = list.length > shown ? '' : 'none';
-}
-
-function fillFilters(){
-  const t = I18N[lang];
-  const years = [...new Set(window.COURSES.map(x => x.y))].sort((a,b) => b - a);
-  const entities = [...new Set(window.COURSES.map(x => x.e))].sort();
-  const keep = id => $(id).value;
-  const [ky, kc, ke] = [keep('#filterYear'), keep('#filterCat'), keep('#filterEntity')];
-  $('#filterYear').innerHTML = `<option value="">${t.allYears}</option>` + years.map(y => `<option>${y}</option>`).join('');
-  $('#filterCat').innerHTML = `<option value="">${t.allCats}</option>` +
-    Object.entries(t.cats).map(([k,v]) => `<option value="${k}">${v}</option>`).join('');
-  $('#filterEntity').innerHTML = `<option value="">${t.allEntities}</option>` + entities.map(e => `<option>${esc(e)}</option>`).join('');
-  $('#filterYear').value = ky; $('#filterCat').value = kc; $('#filterEntity').value = ke;
+  const sorted = [...window.COURSES].sort((a,b) => courseTime(b) - courseTime(a));
+  const years = [...new Set(sorted.map(x => x.y))].sort((a,b) => b - a);
+  $('#courseList').innerHTML = years.map((y, i) => {
+    const list = sorted.filter(x => x.y === y);
+    return `
+    <details class="course-year"${i === 0 ? ' open' : ''}>
+      <summary><span>${y}</span><span class="course-year-count">${esc(t.courseCount(list.length))}</span></summary>
+      <ol class="course-list">
+        ${list.map(x => `
+        <li class="course-item">
+          <h3 dir="ltr" style="text-align:start">${esc(x.t)}</h3>
+          ${x.d ? `<p class="course-detail" dir="ltr" style="text-align:start">${esc(x.d)}</p>` : ''}
+        </li>`).join('')}
+      </ol>
+    </details>`;
+  }).join('');
 }
 
 function renderStatic(){
@@ -263,16 +292,12 @@ function applyLang(next){
     const v = t[el.dataset.i18n];
     if (typeof v === 'string') el.textContent = v;
   });
-  document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t[el.dataset.i18nPh] || ''; });
   $('#langToggle').textContent = lang === 'ar' ? 'English' : 'العربية';
-  fillFilters(); renderStatic(); renderCourses();
+  renderStatic(); renderCourses();
   try { localStorage.setItem('site-lang', lang); } catch (e) {}
 }
 
 $('#langToggle').addEventListener('click', () => applyLang(lang === 'ar' ? 'en' : 'ar'));
-['courseSearch','filterYear','filterCat','filterEntity'].forEach(id =>
-  document.getElementById(id).addEventListener('input', () => { shown = PAGE; renderCourses(); }));
-$('#moreBtn').addEventListener('click', () => { shown += PAGE; renderCourses(); });
 $('#year').textContent = new Date().getFullYear();
 
 let saved = null;

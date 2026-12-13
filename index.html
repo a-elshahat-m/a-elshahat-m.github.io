@@ -17,7 +17,7 @@
 </head>
 <body>
 <header class="nav" id="top">
-  <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">A</span><span data-i18n="brand">م. أحمد الشحات</span></a>
+  <a class="brand" href="#top"><img class="brand-photo" src="assets/portrait.jpg" alt="" width="40" height="40"><span data-i18n="brand">م. أحمد الشحات</span></a>
   <nav class="nav-links" aria-label="Main">
     <a href="#about" data-i18n="navAbout">نبذة</a>
     <a href="#courses" data-i18n="navCourses">الدورات</a>
@@ -31,16 +31,20 @@
 <section class="hero">
   <div class="hero-inner">
     <div class="hero-text">
-      <p class="eyebrow" data-i18n="heroEyebrow">خبير تدريب مستقل · مقيم في الإمارات منذ ٢٠٠٩</p>
-      <h1 data-i18n="heroName">م. أحمد الشحات</h1>
+      <div class="hero-identity">
+        <img class="hero-avatar" src="assets/portrait.jpg" alt="م. أحمد الشحات" width="112" height="112">
+        <div>
+          <p class="eyebrow" data-i18n="heroEyebrow">خبير تدريب مستقل · مقيم في الإمارات منذ ٢٠٠٩</p>
+          <h1 data-i18n="heroName">م. أحمد الشحات</h1>
+        </div>
+      </div>
       <p class="hero-role" data-i18n="heroRole">الذكاء الاصطناعي · الابتكار التقني · النظم الخبيرة · إدارة مشاريع تقنية المعلومات · التقارير الحديثة · القيادات المهنية</p>
       <p class="hero-lead" data-i18n="heroLead">أربط بين الدراسة التقنية والخبرة الإدارية لأقدّم تدريبًا عمليًا قابلًا للقياس، يحوّل الأفكار إلى مهارات تخدم مهام المتدربين ومواءمة استراتيجيات الأعمال مع استراتيجيات تقنية المعلومات الحديثة.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#courses" data-i18n="heroCtaCourses">استكشف الدورات</a>
+        <a class="btn btn-primary" href="#courses" data-i18n="heroCtaCourses">الدورات المنفذة</a>
         <a class="btn btn-ghost" href="#books" data-i18n="heroCtaBooks">المؤلفات</a>
       </div>
     </div>
-    <figure class="hero-photo"><img src="assets/portrait.jpg" alt="م. أحمد الشحات" width="800" height="1067"></figure>
   </div>
   <div class="stats" role="list">
     <div class="stat" role="listitem"><strong>300+</strong><span data-i18n="statCourses">دورة تدريبية</span></div>
@@ -61,23 +65,15 @@
 </section>
 <section class="section section-alt" id="entities">
   <h2 data-i18n="entitiesTitle">جهات درّبت لديها</h2>
-  <p class="section-lead" data-i18n="entitiesLead">نماذج من الجهات الحكومية والمؤسسات التي نفّذت لديها دورات تدريبية في الإمارات والسعودية وقطر وغيرها.</p>
+  <p class="section-lead" data-i18n="entitiesLead">الجهات الحكومية والمؤسسات والشركات التي نفّذت لديها دورات تدريبية في الإمارات والسعودية وقطر وعُمان والسودان وغيرها.</p>
   <div class="logo-grid" id="logoGrid"></div>
 </section>
 <section id="courses" class="section">
   <h2 data-i18n="coursesTitle">الدورات المنفذة</h2>
-  <p class="section-lead" data-i18n="coursesLead">أحدث ١٥٦ دورة مدرجة في السيرة الذاتية (٢٠١٧–٢٠٢٦) من أصل أكثر من ٣٠٠ دورة منفذة. ابحث أو صفِّ حسب السنة والمجال والجهة.</p>
-  <div class="filters">
-    <label class="filter-search"><span class="sr-only" data-i18n="searchLabel">بحث</span>
-      <input id="courseSearch" type="search" data-i18n-ph="searchPh" placeholder="ابحث عن دورة أو جهة…"></label>
-    <label><span data-i18n="filterYear">السنة</span><select id="filterYear"></select></label>
-    <label><span data-i18n="filterCat">المجال</span><select id="filterCat"></select></label>
-    <label><span data-i18n="filterEntity">الجهة</span><select id="filterEntity"></select></label>
-  </div>
-  <p class="result-count" id="resultCount" aria-live="polite"></p>
-  <div class="course-grid" id="courseGrid"></div>
-  <div class="more-wrap"><button id="moreBtn" class="btn btn-primary" type="button" data-i18n="moreBtn">عرض المزيد</button></div>
+  <p class="section-lead" data-i18n="coursesLead">قائمة بأحدث ١٥٦ دورة مدرجة في السيرة الذاتية (٢٠١٧–٢٠٢٦) من أصل أكثر من ٣٠٠ دورة منفذة، مرتبة من الأحدث إلى الأقدم ومجمعة حسب السنة.</p>
+  <div class="course-years" id="courseList"></div>
 </section>
+<!-- Future section: honors & course photos (to be added when materials arrive). Add its nav link beside Books. -->
 <section id="books" class="section section-alt">
   <h2 data-i18n="booksTitle">المؤلفات</h2>
   <p class="section-lead" data-i18n="booksLead">سبعة كتب في الذكاء الاصطناعي وإدارة المشاريع والإنتاجية والتفكير الإبداعي، متاحة على أمازون.</p>
