@@ -13,8 +13,8 @@ img{max-width:100%}
   padding:.65rem clamp(1rem,4vw,3rem);background:rgba(16,42,54,.96);color:#fff;backdrop-filter:blur(6px)}
 .brand{display:flex;align-items:center;gap:.6rem;color:#fff;text-decoration:none;font-weight:800;font-size:1.05rem;white-space:nowrap}
 .brand-photo{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--lime);flex:none}
-.nav-links{display:flex;gap:1.1rem;margin-inline-start:auto;flex-wrap:wrap}
-.nav-links a{color:#dcebe8;text-decoration:none;font-weight:600;font-size:.95rem}
+.nav-links{display:flex;gap:.85rem;margin-inline-start:auto;flex-wrap:wrap}
+.nav-links a{color:#dcebe8;text-decoration:none;font-weight:600;font-size:.9rem;white-space:nowrap}
 .nav-links a:hover{color:var(--lime)}
 .lang-btn{border:1.5px solid var(--lime);background:transparent;color:var(--lime);border-radius:999px;
   padding:.3rem 1rem;font:inherit;font-weight:700;cursor:pointer;white-space:nowrap}
@@ -38,7 +38,7 @@ img{max-width:100%}
 .stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:.9rem .6rem;text-align:center}
 .stat strong{display:block;font-size:1.7rem;color:var(--lime);line-height:1.2}
 .stat span{font-size:.85rem;color:#dcebe8}
-.section{max-width:1180px;margin:auto;padding:clamp(2.4rem,6vw,4rem) clamp(1rem,4vw,2rem)}
+.section{scroll-margin-top:76px;max-width:1180px;margin:auto;padding:clamp(2.4rem,6vw,4rem) clamp(1rem,4vw,2rem)}
 .section-alt{max-width:none;background:#eef4f2}
 .section-alt>*{max-width:1180px;margin-inline:auto}
 .section h2{font-size:clamp(1.6rem,3.4vw,2.2rem);color:var(--navy);margin:0 0 .6rem;font-weight:900}

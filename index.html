@@ -19,10 +19,13 @@
 <header class="nav" id="top">
   <a class="brand" href="#top"><img class="brand-photo" src="assets/portrait.jpg" alt="" width="40" height="40"><span data-i18n="brand">م. أحمد الشحات</span></a>
   <nav class="nav-links" aria-label="Main">
-    <a href="#about" data-i18n="navAbout">نبذة</a>
+    <a href="#journey" data-i18n="navJourney">المسيرة المهنية</a>
+    <a href="#accreditations" data-i18n="navAccreditations">الاعتمادات</a>
+    <a href="#research" data-i18n="navResearch">الأبحاث العلمية المنشورة</a>
+    <a href="#about" data-i18n="navAbout">نبذة عني</a>
+    <a href="#entities" data-i18n="navEntities">جهات درّبت لديها</a>
     <a href="#courses" data-i18n="navCourses">الدورات</a>
     <a href="#books" data-i18n="navBooks">المؤلفات</a>
-    <a href="#academic" data-i18n="navAcademic">المسيرة الأكاديمية</a>
     <a href="#contact" data-i18n="navContact">تواصل</a>
   </nav>
   <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">English</button>
@@ -34,7 +37,7 @@
       <div class="hero-identity">
         <img class="hero-avatar" src="assets/portrait.jpg" alt="م. أحمد الشحات" width="112" height="112">
         <div>
-          <p class="eyebrow" data-i18n="heroEyebrow">خبير تدريب مستقل · مقيم في الإمارات منذ ٢٠٠٩</p>
+          <p class="eyebrow" data-i18n="heroEyebrow">خبير تدريب مستقل</p>
           <h1 data-i18n="heroName">م. أحمد الشحات</h1>
         </div>
       </div>
@@ -55,42 +58,46 @@
     <div class="stat" role="listitem"><strong>7</strong><span data-i18n="statBooks">كتب منشورة</span></div>
   </div>
 </section>
-<section id="about" class="section">
-  <h2 data-i18n="aboutTitle">نبذة</h2>
+<section id="journey" class="section">
+  <h2 data-i18n="journeyTitle">المسيرة المهنية</h2>
+  <h3 data-i18n="eduTitle">التعليم والمسار المهني</h3>
+  <ol class="timeline" id="timeline"></ol>
+</section>
+<section id="accreditations" class="section section-alt">
+  <h2 data-i18n="accTitle">الاعتمادات</h2>
+  <ul class="plain-list" id="accreditationsList"></ul>
+  <h3 data-i18n="cpdTitle">تطوير مهني حديث (٢٠٢٦)</h3>
+  <ul class="plain-list" id="cpd"></ul>
+</section>
+<section id="research" class="section">
+  <h2 data-i18n="researchTitle">الأبحاث العالمية المنشورة</h2>
+  <ul class="plain-list" id="researchList"></ul>
+</section>
+<section id="about" class="section section-alt">
+  <h2 data-i18n="aboutTitle">نبذة عني</h2>
   <div class="about-grid">
     <p data-i18n="aboutP1">منذ عام ٢٠٠٩ وأنا مقيم في دولة الإمارات العربية المتحدة، وعلى مدى ١٧ عامًا في مجال التدريب والتطوير عملت مديرًا لفرع مركز تدريب ومحاضرًا في العلوم الإدارية والتقنية. ما يميّز عملي هو الربط بين الدراسة التقنية والخبرة الإدارية، وهو من أهم مقومات التطوير واستشراف المستقبل.</p>
     <p data-i18n="aboutP2">منذ عام ٢٠١٧ تفرغت للعمل محاضرًا مستقلًا، فقدّمت التدريب لأكثر من ٦٠ جهة داخل الإمارات — معظمها من القطاعات الحكومية — وأكثر من ٤٠ جهة في السعودية وعُمان والسودان وغيرها، لمتدربين من نحو ٤٩ جنسية، في أكثر من ٣٠٠ دورة تدريبية. العلوم التي أقدمها عملية وقابلة للقياس وفعّالة، تُستخلص أفكارها أثناء التدريب بما يناسب مهام المتدربين ومهاراتهم.</p>
   </div>
   <ul class="chips" id="expertiseChips" aria-label="Expertise"></ul>
 </section>
-<section class="section section-alt" id="entities">
+<section class="section" id="entities">
   <h2 data-i18n="entitiesTitle">جهات درّبت لديها</h2>
   <p class="section-lead" data-i18n="entitiesLead">الجهات الحكومية والمؤسسات والشركات التي نفّذت لديها دورات تدريبية في الإمارات والسعودية وقطر وعُمان والسودان وغيرها.</p>
   <div class="logo-grid" id="logoGrid"></div>
 </section>
-<section id="courses" class="section">
+<section id="courses" class="section section-alt">
   <h2 data-i18n="coursesTitle">الدورات المنفذة</h2>
   <p class="section-lead" data-i18n="coursesLead">قائمة بأحدث ١٥٦ دورة مدرجة في السيرة الذاتية (٢٠١٧–٢٠٢٦) من أصل أكثر من ٣٠٠ دورة منفذة، مرتبة من الأحدث إلى الأقدم ومجمعة حسب السنة.</p>
   <div class="course-years" id="courseList"></div>
 </section>
 <!-- Future section: honors & course photos (to be added when materials arrive). Add its nav link beside Books. -->
-<section id="books" class="section section-alt">
+<section id="books" class="section">
   <h2 data-i18n="booksTitle">المؤلفات</h2>
   <p class="section-lead" data-i18n="booksLead">سبعة كتب في الذكاء الاصطناعي وإدارة المشاريع والإنتاجية والتفكير الإبداعي، متاحة على أمازون.</p>
   <div class="book-grid" id="bookGrid"></div>
 </section>
-<section id="academic" class="section">
-  <h2 data-i18n="academicTitle">المسيرة الأكاديمية والمهنية</h2>
-  <div class="academic-grid">
-    <div><h3 data-i18n="eduTitle">التعليم والمسار المهني</h3><ol class="timeline" id="timeline"></ol></div>
-    <div>
-      <h3 data-i18n="accTitle">الاعتمادات</h3><ul class="plain-list" id="accreditations"></ul>
-      <h3 data-i18n="researchTitle">أبحاث منشورة</h3><ul class="plain-list" id="research"></ul>
-      <h3 data-i18n="cpdTitle">تطوير مهني حديث (٢٠٢٦)</h3><ul class="plain-list" id="cpd"></ul>
-    </div>
-  </div>
-</section>
-<section id="contact" class="section section-contact">
+<section id="contact" class="section section-alt section-contact">
   <h2 data-i18n="contactTitle">تواصل</h2>
   <p class="section-lead" data-i18n="contactLead">لطلبات التدريب والاستشارات والمحاضرات، يسعدني تواصلكم عبر البريد الإلكتروني أو لينكدإن.</p>
   <div class="contact-cards">

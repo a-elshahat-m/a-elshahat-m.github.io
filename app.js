@@ -1,9 +1,10 @@
 'use strict';
 const I18N = {
   ar: {
-    brand:'م. أحمد الشحات', navAbout:'نبذة', navCourses:'الدورات', navBooks:'المؤلفات',
-    navAcademic:'المسيرة الأكاديمية', navContact:'تواصل',
-    heroEyebrow:'خبير تدريب مستقل · مقيم في الإمارات منذ ٢٠٠٩',
+    brand:'م. أحمد الشحات', navJourney:'المسيرة المهنية', navAccreditations:'الاعتمادات',
+    navResearch:'الأبحاث العلمية المنشورة', navAbout:'نبذة عني', navEntities:'جهات درّبت لديها',
+    navCourses:'الدورات', navBooks:'المؤلفات', navContact:'تواصل',
+    heroEyebrow:'خبير تدريب مستقل',
     heroName:'م. أحمد الشحات',
     heroRole:'الذكاء الاصطناعي · الابتكار التقني · النظم الخبيرة · إدارة مشاريع تقنية المعلومات · التقارير الحديثة · القيادات المهنية',
     heroLead:'أربط بين الدراسة التقنية والخبرة الإدارية لأقدّم تدريبًا عمليًا قابلًا للقياس، يحوّل الأفكار إلى مهارات تخدم مهام المتدربين ومواءمة استراتيجيات الأعمال مع استراتيجيات تقنية المعلومات الحديثة.',
@@ -11,7 +12,7 @@ const I18N = {
     statCourses:'دورة تدريبية', statUae:'جهة في الإمارات',
     statRegion:'جهة في السعودية وعُمان والسودان وغيرها', statNat:'جنسية من المتدربين',
     statYears:'عامًا في التدريب والتطوير', statBooks:'كتب منشورة',
-    aboutTitle:'نبذة',
+    aboutTitle:'نبذة عني',
     aboutP1:'منذ عام ٢٠٠٩ وأنا مقيم في دولة الإمارات العربية المتحدة، وعلى مدى ١٧ عامًا في مجال التدريب والتطوير عملت مديرًا لفرع مركز تدريب ومحاضرًا في العلوم الإدارية والتقنية. ما يميّز عملي هو الربط بين الدراسة التقنية والخبرة الإدارية، وهو من أهم مقومات التطوير واستشراف المستقبل.',
     aboutP2:'منذ عام ٢٠١٧ تفرغت للعمل محاضرًا مستقلًا، فقدّمت التدريب لأكثر من ٦٠ جهة داخل الإمارات — معظمها من القطاعات الحكومية — وأكثر من ٤٠ جهة في السعودية وعُمان والسودان وغيرها، لمتدربين من نحو ٤٩ جنسية، في أكثر من ٣٠٠ دورة تدريبية. العلوم التي أقدمها عملية وقابلة للقياس وفعّالة، تُستخلص أفكارها أثناء التدريب بما يناسب مهام المتدربين ومهاراتهم.',
     entitiesTitle:'جهات درّبت لديها',
@@ -22,18 +23,19 @@ const I18N = {
     booksTitle:'المؤلفات',
     booksLead:'سبعة كتب في الذكاء الاصطناعي وإدارة المشاريع والإنتاجية والتفكير الإبداعي، متاحة على أمازون.',
     amazonBtn:'على أمازون',
-    academicTitle:'المسيرة الأكاديمية والمهنية',
+    journeyTitle:'المسيرة المهنية',
     eduTitle:'التعليم والمسار المهني', accTitle:'الاعتمادات',
-    researchTitle:'أبحاث منشورة', cpdTitle:'تطوير مهني حديث (٢٠٢٦)',
+    researchTitle:'الأبحاث العالمية المنشورة', cpdTitle:'تطوير مهني حديث (٢٠٢٦)',
     contactTitle:'تواصل',
     contactLead:'لطلبات التدريب والاستشارات والمحاضرات، يسعدني تواصلكم عبر البريد الإلكتروني أو لينكدإن.',
     emailLabel:'البريد الإلكتروني',
     footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل'
   },
   en: {
-    brand:'Engr. Ahmed El-Shahat', navAbout:'About', navCourses:'Courses', navBooks:'Books',
-    navAcademic:'Academic Journey', navContact:'Contact',
-    heroEyebrow:'Freelance Training Expert · Based in the UAE since 2009',
+    brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
+    navResearch:'Published Scientific Research', navAbout:'About Me', navEntities:'Organizations',
+    navCourses:'Courses', navBooks:'Books', navContact:'Contact',
+    heroEyebrow:'Freelance Training Expert',
     heroName:'Engr. Ahmed El-Shahat',
     heroRole:'Artificial Intelligence · Technology Innovation · Expert Systems · IT Project Management · Modern Reporting · Professional Leadership',
     heroLead:'I bridge technical study and administrative experience to deliver practical, measurable training that turns ideas into skills aligned with trainees’ tasks and with modern IT and business strategies.',
@@ -41,7 +43,7 @@ const I18N = {
     statCourses:'Training courses', statUae:'Entities in the UAE',
     statRegion:'Entities in Saudi Arabia, Oman, Sudan & beyond', statNat:'Trainee nationalities',
     statYears:'Years in training & development', statBooks:'Published books',
-    aboutTitle:'About',
+    aboutTitle:'About Me',
     aboutP1:'I have been based in the United Arab Emirates since 2009. Over 17 years in training and development, I have worked as a training-center branch manager and a lecturer in administrative and technical sciences. My distinguishing strength is linking technical study with administrative experience — one of the most important foundations for future development and foresight.',
     aboutP2:'Since 2017 I have worked full-time as a freelance lecturer, delivering training to more than 60 entities within the UAE — mostly government sectors — and more than 40 entities in Saudi Arabia, Oman, Sudan and elsewhere, for trainees of about 49 nationalities across more than 300 training courses. The knowledge I present is practical, measurable and effective, extrapolated during training to match trainees’ tasks and skills.',
     entitiesTitle:'Organizations I Have Trained',
@@ -52,9 +54,9 @@ const I18N = {
     booksTitle:'Books',
     booksLead:'Seven books on artificial intelligence, project management, productivity and creative thinking, available on Amazon.',
     amazonBtn:'View on Amazon',
-    academicTitle:'Academic & Professional Journey',
+    journeyTitle:'Professional Journey',
     eduTitle:'Education & Career Path', accTitle:'Accreditations',
-    researchTitle:'Published Research', cpdTitle:'Recent Professional Development (2026)',
+    researchTitle:'Published International Research', cpdTitle:'Recent Professional Development (2026)',
     contactTitle:'Contact',
     contactLead:'For training, consultancy and lecture requests, I would be pleased to hear from you by email or LinkedIn.',
     emailLabel:'Email',
@@ -96,7 +98,7 @@ const LOGOS = [
   {img:'assets/logos/danat-al-emarat-hospital.jpg', ar:"مستشفى دانة الإمارات", en:"Danat Al Emarat Hospital"},
   {img:'assets/logos/mbzuh.jpg', ar:"جامعة محمد بن زايد للعلوم الإنسانية", en:"Mohamed bin Zayed University for Humanities"},
   {img:'assets/logos/sawaed-employment.jpg', ar:"سواعد للتوظيف", en:"Sawaed Employment"},
-  {text:true, ar:"ديوان ممثل الحاكم — منطقة الظفرة", en:"Ruler's Representative Court — Al Dhafra"},
+  {img:'assets/logos/rulers-representative-court-al-dhafra.jpg', ar:"ديوان ممثل الحاكم — منطقة الظفرة", en:"Ruler's Representative Court — Al Dhafra Region"},
   {img:'assets/logos/dha.png', ar:"هيئة الصحة بدبي", en:"Dubai Health Authority"},
   {img:'assets/logos/dewa.png', ar:"هيئة كهرباء ومياه دبي", en:"DEWA"},
   {img:'assets/logos/rta.jpg', ar:"هيئة الطرق والمواصلات — دبي", en:"RTA Dubai"},
@@ -114,7 +116,7 @@ const LOGOS = [
   {img:'assets/logos/rak-police.jpg', ar:"شرطة رأس الخيمة", en:"Ras Al Khaimah Police"},
   {img:'assets/logos/rak-transport-authority.jpg', ar:"هيئة رأس الخيمة للمواصلات", en:"RAK Transport Authority"},
   {img:'assets/logos/umm-al-quwain-municipality.png', ar:"بلدية أم القيوين", en:"Umm Al Quwain Municipality"},
-  {text:true, ar:"المجلس التنفيذي — أم القيوين", en:"Umm Al Quwain Executive Council"},
+  {img:'assets/logos/umm-al-quwain-municipality.png', ar:"المجلس التنفيذي — أم القيوين", en:"Umm Al Quwain Executive Council"},
   {img:'assets/logos/aramco.png', ar:"أرامكو السعودية", en:"Saudi Aramco"},
   {img:'assets/logos/saudi-ministry-of-finance.jpg', ar:"وزارة المالية — السعودية", en:"Saudi Ministry of Finance"},
   {img:'assets/logos/saudi-ministry-of-commerce.png', ar:"وزارة التجارة — السعودية", en:"Saudi Ministry of Commerce"},
@@ -128,7 +130,7 @@ const LOGOS = [
   {img:'assets/logos/riyadh-municipality.png', ar:"أمانة منطقة الرياض", en:"Riyadh Municipality"},
   {img:'assets/logos/eastern-province-municipality.png', ar:"أمانة المنطقة الشرقية", en:"Eastern Province Municipality"},
   {img:'assets/logos/king-abdullah-medical-city.png', ar:"مدينة الملك عبدالله الطبية", en:"King Abdullah Medical City"},
-  {text:true, ar:"مشروات — السعودية", en:"Mashroat — Saudi Arabia"},
+  {img:'assets/logos/mashroat-saudi.png', ar:"مشروعات — السعودية", en:"Mashroat — Saudi Arabia"},
   {img:'assets/logos/ashghal.png', ar:"أشغال — قطر", en:"Ashghal — Qatar"},
   {img:'assets/logos/central-bank-of-oman.jpg', ar:"البنك المركزي العماني", en:"Central Bank of Oman"},
   {img:'assets/logos/petrofac.png', ar:"بتروفاك", en:"Petrofac"},
@@ -274,8 +276,8 @@ function renderStatic(){
     </article>`).join('');
   $('#timeline').innerHTML = TIMELINE.map(x => `
     <li><div class="when">${esc(x.when)}</div><div class="what">${esc(x[lang].w)}</div><div class="where">${esc(x[lang].wh)}</div></li>`).join('');
-  $('#accreditations').innerHTML = ACCREDITATIONS.map(x => `<li>${esc(x[lang])}</li>`).join('');
-  $('#research').innerHTML = RESEARCH.map(r =>
+  $('#accreditationsList').innerHTML = ACCREDITATIONS.map(x => `<li>${esc(x[lang])}</li>`).join('');
+  $('#researchList').innerHTML = RESEARCH.map(r =>
     `<li><a href="${r.url}" target="_blank" rel="noopener" dir="ltr" style="display:inline-block;text-align:start">${esc(r.t)}</a><br><span dir="ltr" style="display:inline-block;text-align:start">${esc(r.j)}</span></li>`).join('');
   $('#cpd').innerHTML = CPD.map(x => `<li dir="ltr" style="text-align:start">${esc(x)}</li>`).join('');
 }
