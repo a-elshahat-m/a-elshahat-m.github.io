@@ -314,7 +314,7 @@ function renderGallery(){
   const end = Math.min(galleryShown + step, ACTIVITY_COUNT);
   let html = '';
   for (let i = galleryShown + 1; i <= end; i++)
-    html += `<button class="gallery-item" type="button" data-i="${i}"><img src="${activitySrc(i)}" alt="" loading="lazy"></button>`;
+    html += `<button class="gallery-item" type="button" data-i="${i}"><img src="${activitySrc(i)}" alt="Training activity photo" loading="lazy"></button>`;
   $('#gallery').insertAdjacentHTML('beforeend', html);
   galleryShown = end;
   $('#galleryMore').style.display = galleryShown >= ACTIVITY_COUNT ? 'none' : '';

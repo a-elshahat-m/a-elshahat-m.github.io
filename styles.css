@@ -131,3 +131,6 @@ html[dir="ltr"] .course-year:not([open]) summary::after{transform:rotate(90deg)}
 .lb-next{inset-inline-end:14px;top:50%}
 .lb-count{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);color:#dcebe8;font-weight:700}
 @media (max-width:520px){.gallery{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}}
+
+.section{scroll-margin-top:110px}
+.lb-count{direction:ltr}
