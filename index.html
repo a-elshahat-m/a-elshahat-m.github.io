@@ -25,6 +25,7 @@
     <a href="#about" data-i18n="navAbout">نبذة عني</a>
     <a href="#entities" data-i18n="navEntities">جهات درّبت لديها</a>
     <a href="#courses" data-i18n="navCourses">الدورات</a>
+    <a href="#activities" data-i18n="navActivities">نشاطات تدريبية</a>
     <a href="#books" data-i18n="navBooks">المؤلفات</a>
     <a href="#contact" data-i18n="navContact">تواصل</a>
   </nav>
@@ -91,13 +92,18 @@
   <p class="section-lead" data-i18n="coursesLead">قائمة بأحدث ١٥٦ دورة مدرجة في السيرة الذاتية (٢٠١٧–٢٠٢٦) من أصل أكثر من ٣٠٠ دورة منفذة، مرتبة من الأحدث إلى الأقدم ومجمعة حسب السنة.</p>
   <div class="course-years" id="courseList"></div>
 </section>
-<!-- Future section: honors & course photos (to be added when materials arrive). Add its nav link beside Books. -->
-<section id="books" class="section">
+<section id="activities" class="section">
+  <h2 data-i18n="activitiesTitle">نشاطات تدريبية</h2>
+  <p class="section-lead" data-i18n="activitiesLead">صور من الدورات والبرامج التدريبية التي نفّذتها لدى جهات حكومية ومؤسسات وشركات، مرتبة من الأحدث إلى الأقدم. اضغط أي صورة لعرضها بحجم أكبر.</p>
+  <div class="gallery" id="gallery"></div>
+  <div class="gallery-more"><button id="galleryMore" class="more-btn" type="button" data-i18n="showMore">عرض المزيد من الصور</button></div>
+</section>
+<section id="books" class="section section-alt">
   <h2 data-i18n="booksTitle">المؤلفات</h2>
   <p class="section-lead" data-i18n="booksLead">سبعة كتب في الذكاء الاصطناعي وإدارة المشاريع والإنتاجية والتفكير الإبداعي، متاحة على أمازون.</p>
   <div class="book-grid" id="bookGrid"></div>
 </section>
-<section id="contact" class="section section-alt section-contact">
+<section id="contact" class="section section-contact">
   <h2 data-i18n="contactTitle">تواصل</h2>
   <p class="section-lead" data-i18n="contactLead">لطلبات التدريب والاستشارات والمحاضرات، يسعدني تواصلكم عبر البريد الإلكتروني أو لينكدإن.</p>
   <div class="contact-cards">
@@ -106,6 +112,7 @@
   </div>
 </section>
 </main>
+<div class="lightbox" id="lightbox" hidden><button class="lb-close" id="lbClose" type="button" aria-label="Close">×</button><button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous">‹</button><img id="lbImg" alt=""><button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next">›</button><div class="lb-count" id="lbCount"></div></div>
 <footer class="footer"><p>© <span id="year"></span> <span data-i18n="footerName">م. أحمد الشحات</span> · <span data-i18n="footerRole">خبير تدريب مستقل</span></p></footer>
 <script src="data.js"></script>
 <script src="app.js"></script>

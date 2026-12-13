@@ -3,7 +3,7 @@ const I18N = {
   ar: {
     brand:'م. أحمد الشحات', navJourney:'المسيرة المهنية', navAccreditations:'الاعتمادات',
     navResearch:'الأبحاث العلمية المنشورة', navAbout:'نبذة عني', navEntities:'جهات درّبت لديها',
-    navCourses:'الدورات', navBooks:'المؤلفات', navContact:'تواصل',
+    navCourses:'الدورات', navActivities:'نشاطات تدريبية', navBooks:'المؤلفات', navContact:'تواصل',
     heroEyebrow:'خبير تدريب مستقل',
     heroName:'م. أحمد الشحات',
     heroRole:'الذكاء الاصطناعي · الابتكار التقني · النظم الخبيرة · إدارة مشاريع تقنية المعلومات · التقارير الحديثة · القيادات المهنية',
@@ -20,6 +20,9 @@ const I18N = {
     coursesTitle:'الدورات المنفذة',
     coursesLead:'قائمة بأحدث ١٥٦ دورة مدرجة في السيرة الذاتية (٢٠١٧–٢٠٢٦) من أصل أكثر من ٣٠٠ دورة منفذة، مرتبة من الأحدث إلى الأقدم ومجمعة حسب السنة.',
     courseCount:(n)=>`${n} دورة`,
+    activitiesTitle:'نشاطات تدريبية',
+    activitiesLead:'صور من الدورات والبرامج التدريبية التي نفّذتها لدى جهات حكومية ومؤسسات وشركات، مرتبة من الأحدث إلى الأقدم. اضغط أي صورة لعرضها بحجم أكبر.',
+    showMore:'عرض المزيد من الصور',
     booksTitle:'المؤلفات',
     booksLead:'سبعة كتب في الذكاء الاصطناعي وإدارة المشاريع والإنتاجية والتفكير الإبداعي، متاحة على أمازون.',
     amazonBtn:'على أمازون',
@@ -34,7 +37,7 @@ const I18N = {
   en: {
     brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
     navResearch:'Published Scientific Research', navAbout:'About Me', navEntities:'Organizations',
-    navCourses:'Courses', navBooks:'Books', navContact:'Contact',
+    navCourses:'Courses', navActivities:'Training Activities', navBooks:'Books', navContact:'Contact',
     heroEyebrow:'Freelance Training Expert',
     heroName:'Engr. Ahmed El-Shahat',
     heroRole:'Artificial Intelligence · Technology Innovation · Expert Systems · IT Project Management · Modern Reporting · Professional Leadership',
@@ -51,6 +54,9 @@ const I18N = {
     coursesTitle:'Courses Delivered',
     coursesLead:'A list of the latest 156 courses in my CV (2017–2026), out of more than 300 delivered, ordered from newest to oldest and grouped by year.',
     courseCount:(n)=>`${n} دورة`,
+    activitiesTitle:'Training Activities',
+    activitiesLead:'Photos from training courses and programs I have delivered for government bodies, institutions and companies, ordered from newest to oldest. Click any photo to view it larger.',
+    showMore:'Show more photos',
     booksTitle:'Books',
     booksLead:'Seven books on artificial intelligence, project management, productivity and creative thinking, available on Amazon.',
     amazonBtn:'View on Amazon',
@@ -298,6 +304,45 @@ function applyLang(next){
   renderStatic(); renderCourses();
   try { localStorage.setItem('site-lang', lang); } catch (e) {}
 }
+
+
+const ACTIVITY_COUNT = 350;
+let galleryShown = 0, lbIndex = 0;
+function activitySrc(i){ return 'assets/activities/a' + String(i).padStart(3,'0') + '.jpg'; }
+function renderGallery(){
+  const step = 60;
+  const end = Math.min(galleryShown + step, ACTIVITY_COUNT);
+  let html = '';
+  for (let i = galleryShown + 1; i <= end; i++)
+    html += `<button class="gallery-item" type="button" data-i="${i}"><img src="${activitySrc(i)}" alt="" loading="lazy"></button>`;
+  $('#gallery').insertAdjacentHTML('beforeend', html);
+  galleryShown = end;
+  $('#galleryMore').style.display = galleryShown >= ACTIVITY_COUNT ? 'none' : '';
+}
+function openLightbox(i){
+  lbIndex = i;
+  $('#lbImg').src = activitySrc(i);
+  $('#lbCount').textContent = i + ' / ' + ACTIVITY_COUNT;
+  $('#lightbox').hidden = false;
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox(){ $('#lightbox').hidden = true; document.body.style.overflow = ''; }
+$('#gallery').addEventListener('click', e => {
+  const b = e.target.closest('.gallery-item');
+  if (b) openLightbox(+b.dataset.i);
+});
+$('#galleryMore').addEventListener('click', renderGallery);
+$('#lbClose').addEventListener('click', closeLightbox);
+$('#lbPrev').addEventListener('click', () => openLightbox(lbIndex > 1 ? lbIndex - 1 : ACTIVITY_COUNT));
+$('#lbNext').addEventListener('click', () => openLightbox(lbIndex < ACTIVITY_COUNT ? lbIndex + 1 : 1));
+$('#lightbox').addEventListener('click', e => { if (e.target.id === 'lightbox') closeLightbox(); });
+document.addEventListener('keydown', e => {
+  if ($('#lightbox').hidden) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') $('#lbNext').click();
+  if (e.key === 'ArrowRight') $('#lbPrev').click();
+});
+renderGallery();
 
 $('#langToggle').addEventListener('click', () => applyLang(lang === 'ar' ? 'en' : 'ar'));
 $('#year').textContent = new Date().getFullYear();
