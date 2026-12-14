@@ -175,3 +175,6 @@ html,body{overflow-x:hidden}
 .btn{min-height:44px;display:inline-flex;align-items:center}
 
 .cert-gallery .gallery-item img{aspect-ratio:4/3;object-fit:contain;background:#fff}
+
+#homeBtn{position:fixed;bottom:1.1rem;inset-inline-start:1.1rem;z-index:60;min-height:48px;padding:.6rem 1.1rem;border-radius:999px;border:none;background:var(--navy);color:#fff;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 8px 20px rgba(10,31,51,.35);opacity:0;pointer-events:none;transition:opacity .25s}
+#homeBtn.show{opacity:1;pointer-events:auto}

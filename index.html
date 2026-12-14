@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261214k">
+<link rel="stylesheet" href="styles.css?v=20261214l">
 <style>
 .tabbar{position:sticky;top:57px;z-index:49;display:flex;gap:.45rem;overflow-x:auto;padding:.6rem .8rem;background:var(--navy);scrollbar-width:none}
 .tabbar::-webkit-scrollbar{display:none}
@@ -137,10 +137,11 @@ main .section.tab-active{display:block}
 </section>
 </main>
 <div class="lightbox" id="lightbox" hidden><button class="lb-close" id="lbClose" type="button" aria-label="Close">×</button><button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous">‹</button><img id="lbImg" alt=""><button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next">›</button><div class="lb-count" id="lbCount"></div></div>
+<button id="homeBtn" type="button" data-i18n="homeBtn">⌂ الرئيسية</button>
 <button id="toTop" type="button" aria-label="Back to top">↑</button>
 <footer class="footer"><p>© <span id="year"></span> <span data-i18n="footerName">م. أحمد الشحات</span> · <span data-i18n="footerRole">خبير تدريب مستقل</span></p></footer>
-<script src="data.js?v=20261214k"></script>
-<script src="app.js?v=20261214k"></script>
+<script src="data.js?v=20261214l"></script>
+<script src="app.js?v=20261214l"></script>
 <script>
 (function(){
   var ids=['about','journey','accreditations','research','books','entities','courses','activities','certificates','contact'];
@@ -158,6 +159,7 @@ main .section.tab-active{display:block}
     if(id==='activities' && window.loadGalleryOnce) window.loadGalleryOnce();
     if(id==='certificates' && window.loadCertOnce) window.loadCertOnce();
     try{localStorage.setItem('site-tab',id);}catch(e){}
+    document.getElementById('homeBtn').classList.toggle('show',id!=='about');
     if(scroll) document.querySelector('.tabbar').scrollIntoView({behavior:'smooth'});
   }
   btns.forEach(function(b,i){
@@ -178,6 +180,7 @@ main .section.tab-active{display:block}
   var toTop=document.getElementById('toTop');
   window.addEventListener('scroll',function(){toTop.classList.toggle('show',window.scrollY>700);},{passive:true});
   toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  document.getElementById('homeBtn').addEventListener('click',function(){history.replaceState(null,'','#about');show('about',false);window.scrollTo({top:0,behavior:'smooth'});});
 })();
 </script>
 </body>

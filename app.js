@@ -8,7 +8,7 @@ const I18N = {
     heroName:'م. أحمد الشحات',
     heroRole:'الذكاء الاصطناعي · الابتكار التقني · النظم الخبيرة · إدارة مشاريع تقنية المعلومات · التقارير الحديثة · القيادات المهنية',
     heroLead:'أربط بين الدراسة التقنية والخبرة الإدارية لأقدّم تدريبًا عمليًا قابلًا للقياس، يحوّل الأفكار إلى مهارات تخدم مهام المتدربين ومواءمة استراتيجيات الأعمال مع استراتيجيات تقنية المعلومات الحديثة.',
-    cvAr:'تحميل السيرة الذاتية — عربي', cvEn:'Download CV — English', heroCtaCourses:'الدورات المنفذة', heroCtaBooks:'المؤلفات',
+    homeBtn:'⌂ الرئيسية', cvAr:'تحميل السيرة الذاتية — عربي', cvEn:'Download CV — English', heroCtaCourses:'الدورات المنفذة', heroCtaBooks:'المؤلفات',
     statCourses:'دورة تدريبية', statUae:'جهة في الإمارات',
     statRegion:'جهة في السعودية وعُمان والسودان وغيرها', statNat:'جنسية من المتدربين',
     statYears:'عامًا في التدريب والتطوير', statBooks:'كتب منشورة',
@@ -35,7 +35,7 @@ const I18N = {
   },
   en: {
     brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
-    navResearch:'Published Scientific Research', navAbout:'About Me', navEntities:'Organizations',
+    navResearch:'Published Scientific Research', navAbout:'About Me', homeBtn:'⌂ Home', navEntities:'Organizations',
     navCourses:'Courses', navActivities:'Training Activities', navCertificates:'Certificates', certTitle:'Certificates of Appreciation', certLead:'Certificates of appreciation and recognition I have received from the government bodies, institutions and companies I have trained for.', certEmpty:'Certificate photos will be added here soon.', navBooks:'Books', navContact:'Contact',
     heroEyebrow:'Freelance Training Expert', fieldsTitle:'Training Fields',
     heroName:'Engr. Ahmed El-Shahat',
