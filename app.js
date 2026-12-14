@@ -3,7 +3,7 @@ const I18N = {
   ar: {
     brand:'م. أحمد الشحات', navJourney:'المسيرة المهنية', navAccreditations:'الاعتمادات',
     navResearch:'الأبحاث العلمية المنشورة', navAbout:'نبذة عني', navEntities:'جهات درّبت لديها',
-    navCourses:'الدورات', navActivities:'نشاطات تدريبية', navCertificates:'شهادات التكريم', certTitle:'شهادات التقدير والتكريم', certLead:'شهادات التقدير والتكريم التي حصلت عليها من الجهات الحكومية والمؤسسات والشركات التي درّبت لديها.', certEmpty:'سيتم إضافة صور الشهادات هنا قريبًا.', navBooks:'المؤلفات', navContact:'تواصل',
+    navCourses:'الدورات', navActivities:'نشاطات تدريبية', navServices:'خدماتي', servicesTitle:'خدماتي', servicesLead:'برامج تدريبية واستشارية مصممة لاحتياجات الجهات الحكومية والمؤسسات والشركات، حضوريًا أو عن بُعد، بخبرة تتجاوز ١٧ عامًا وأكثر من ٣٠٠ دورة منفذة.', audienceTitle:'لمن أقدم خدماتي؟', processTitle:'كيف نعمل معًا؟', servicesCta:'تواصل لطلب برنامج تدريبي', navCertificates:'شهادات التكريم', certTitle:'شهادات التقدير والتكريم', certLead:'شهادات التقدير والتكريم التي حصلت عليها من الجهات الحكومية والمؤسسات والشركات التي درّبت لديها.', certEmpty:'سيتم إضافة صور الشهادات هنا قريبًا.', navBooks:'المؤلفات', navContact:'تواصل',
     heroEyebrow:'خبير تدريب مستقل', fieldsTitle:'مجالات التدريب',
     heroName:'م. أحمد الشحات',
     heroRole:'الذكاء الاصطناعي · الابتكار التقني · النظم الخبيرة · إدارة مشاريع تقنية المعلومات · التقارير الحديثة · القيادات المهنية',
@@ -36,7 +36,7 @@ const I18N = {
   en: {
     brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
     navResearch:'Published Scientific Research', navAbout:'About Me', homeBtn:'⌂ Home', navEntities:'Organizations',
-    navCourses:'Courses', navActivities:'Training Activities', navCertificates:'Certificates', certTitle:'Certificates of Appreciation', certLead:'Certificates of appreciation and recognition I have received from the government bodies, institutions and companies I have trained for.', certEmpty:'Certificate photos will be added here soon.', navBooks:'Books', navContact:'Contact',
+    navCourses:'Courses', navActivities:'Training Activities', navServices:'Services', servicesTitle:'My Services', servicesLead:'Training and consulting programmes tailored to government bodies, institutions and companies, in person or remotely, with over 17 years of experience and more than 300 courses delivered.', audienceTitle:'Who do I serve?', processTitle:'How do we work together?', servicesCta:'Contact me to request a programme', navCertificates:'Certificates', certTitle:'Certificates of Appreciation', certLead:'Certificates of appreciation and recognition I have received from the government bodies, institutions and companies I have trained for.', certEmpty:'Certificate photos will be added here soon.', navBooks:'Books', navContact:'Contact',
     heroEyebrow:'Freelance Training Expert', fieldsTitle:'Training Fields',
     heroName:'Engr. Ahmed El-Shahat',
     heroRole:'Artificial Intelligence · Technology Innovation · Expert Systems · IT Project Management · Modern Reporting · Professional Leadership',
@@ -133,7 +133,7 @@ const LOGOS = [
   {img:'assets/logos/saudi-electricity-company.png', ar:"الشركة السعودية للكهرباء", en:"Saudi Electricity Company"},
   {img:'assets/logos/riyadh-municipality.png', ar:"أمانة منطقة الرياض", en:"Riyadh Municipality"},
   {img:'assets/logos/eastern-province-municipality.png', ar:"أمانة المنطقة الشرقية", en:"Eastern Province Municipality"},
-  {img:'assets/logos/king-abdullah-medical-city.png', ar:"مدينة الملك عبدالله الطبية", en:"King Abdullah Medical City"},
+  {img:'assets/logos/king-abdullah-medical-city.png', ar:"مدينة الملك عبدالله الطبية — الرياض", en:"King Abdullah Medical City — Riyadh"},
   {img:'assets/logos/mashroat-saudi.png', ar:"مشروعات — السعودية", en:"Mashroat — Saudi Arabia"},
   {img:'assets/logos/ashghal.png', ar:"أشغال — قطر", en:"Ashghal — Qatar"},
   {img:'assets/logos/central-bank-of-oman.jpg', ar:"البنك المركزي العماني", en:"Central Bank of Oman"},
@@ -263,7 +263,27 @@ function renderCourses(){
   }).join('');
 }
 
+
+const SERVICES = [
+ {icon:'🤖', ar:['الذكاء الاصطناعي والنظم الخبيرة','برامج تطبيقية في توظيف أدوات الذكاء الاصطناعي التوليدي والوعي باستخدامها بمسؤولية وأمان في بيئة العمل.'], en:['AI & Expert Systems','Practical programmes on using generative AI tools and applying them responsibly and safely at work.']},
+ {icon:'🚀', ar:['الابتكار التقني والتحول الرقمي','تأهيل الفرق والقيادات لقيادة مبادرات التحول الرقمي وتبني التقنيات الحديثة بثقة.'], en:['Technology Innovation & Digital Transformation','Preparing teams and leaders to lead digital transformation initiatives and adopt modern technologies with confidence.']},
+ {icon:'📊', ar:['البيانات والتقارير ولوحات المؤشرات','إعداد التقارير الحديثة ولوحات المؤشرات وتحليل البيانات لدعم اتخاذ القرار.'], en:['Data, Reports & Dashboards','Modern reporting, dashboards and data analysis to support decision-making.']},
+ {icon:'🗂️', ar:['إدارة مشاريع تقنية المعلومات','أدوات وأساليب عملية لتخطيط مشاريع تقنية المعلومات ومتابعتها وإنجازها.'], en:['IT Project Management','Practical tools and methods to plan, track and deliver IT projects.']},
+ {icon:'👔', ar:['القيادات المهنية وإدارة المكاتب','تطوير مهارات القيادات والإداريين في الإدارة الحديثة وتنظيم العمل المؤسسي.'], en:['Professional Leadership & Office Management','Developing leaders and administrators in modern management and institutional work organisation.']},
+ {icon:'🎓', ar:['تصميم البرامج وتقييم التدريب','تصميم برامج تدريبية مصممة خصيصًا لاحتياج الجهة، مع تقييم مخرجات التعلم وقياس الأثر.'], en:['Training Design & Assessment','Tailored training programme design, with learning-outcome assessment and impact measurement.']}
+];
+const AUDIENCE = {ar:['الجهات الحكومية','المؤسسات والهيئات','الشركات','القيادات والمديرون','الفرق التقنية والإدارية'],
+ en:['Government bodies','Institutions & authorities','Companies','Leaders & managers','Technical & administrative teams']};
+const PROCESS = {ar:[['١. فهم الاحتياج','مناقشة أهداف الجهة والفئة المستهدفة.'],['٢. تصميم البرنامج','محتوى وتطبيقات عملية مناسبة لبيئة العمل.'],['٣. التنفيذ','حضوريًا أو عن بُعد، بتفاعل وتطبيقات.'],['٤. التقييم','قياس مخرجات التعلم ورضا المشاركين.']],
+ en:[['1. Understand the need','Discuss the organisation goals and target audience.'],['2. Design the programme','Content and practical applications suited to the workplace.'],['3. Deliver','In person or remotely, interactive and hands-on.'],['4. Evaluate','Measure learning outcomes and participant satisfaction.']]};
+function renderServices(){
+  $('#servicesGrid').innerHTML = SERVICES.map(s => `<article class="service-card"><div class="service-icon">${s.icon}</div><h3>${esc(s[lang][0])}</h3><p>${esc(s[lang][1])}</p></article>`).join('');
+  $('#audienceChips').innerHTML = AUDIENCE[lang].map(x => `<span class="chip">${esc(x)}</span>`).join('');
+  $('#processSteps').innerHTML = PROCESS[lang].map(x => `<div class="step"><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join('');
+}
+
 function renderStatic(){
+  renderServices();
   $('#expertiseChips').innerHTML = EXPERTISE[lang].map(x => `<li>${esc(x)}</li>`).join('');
   $('#logoGrid').innerHTML = LOGOS.map(l => l.text
     ? `<figure class="logo-card"><span class="logo-text">${esc(l[lang])}</span></figure>`

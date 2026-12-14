@@ -178,3 +178,16 @@ html,body{overflow-x:hidden}
 
 #homeBtn{position:fixed;bottom:1.1rem;inset-inline-start:1.1rem;z-index:60;min-height:48px;padding:.6rem 1.1rem;border-radius:999px;border:none;background:var(--navy);color:#fff;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 8px 20px rgba(10,31,51,.35);opacity:0;pointer-events:none;transition:opacity .25s}
 #homeBtn.show{opacity:1;pointer-events:auto}
+
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:1.2rem}
+.service-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.service-icon{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,var(--teal),var(--lime));display:grid;place-items:center;font-size:1.6rem}
+.service-card h3{color:var(--navy);margin:.8rem 0 .3rem}
+.service-card p{color:var(--muted);line-height:1.85;margin:0}
+.audience-box{margin-top:1.4rem;background:var(--navy);color:#fff;border-radius:var(--radius);padding:1.4rem}
+.audience-box h3{margin:0 0 .9rem}
+.audience-box .chips{display:flex;flex-wrap:wrap;gap:.6rem}
+.audience-box .chip{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:.45rem 1rem}
+.audience-box .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.9rem}
+.audience-box .step{background:rgba(255,255,255,.08);border-radius:14px;padding:1rem;line-height:1.8}
+.audience-box .step b{color:var(--lime);display:block}
