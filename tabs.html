@@ -15,13 +15,23 @@
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261214d">
 <style>
-.tabbar{position:sticky;top:64px;z-index:49;display:flex;gap:.45rem;overflow-x:auto;padding:.6rem .8rem;background:var(--navy);scrollbar-width:none}
+.tabbar{position:sticky;top:57px;z-index:49;display:flex;gap:.45rem;overflow-x:auto;padding:.6rem .8rem;background:var(--navy);scrollbar-width:none}
 .tabbar::-webkit-scrollbar{display:none}
 .tabbar button{flex:none;border:1.5px solid rgba(76,195,255,.55);background:transparent;color:#dbe9f7;border-radius:999px;padding:.35rem 1rem;font:inherit;font-weight:700;font-size:.92rem;cursor:pointer;white-space:nowrap}
 .tabbar button.active{background:var(--teal);border-color:var(--teal);color:#fff}
 main .section{display:none}
 main .section.tab-active{display:block}
 .hero-cta{display:none}
+@media (max-width:760px){
+.hero{padding-top:1.2rem}
+.hero-avatar{width:76px;height:76px}
+.hero h1{font-size:1.9rem}
+.hero-lead{display:none}
+.hero-chips li{font-size:.8rem;padding:.15rem .7rem}
+.stats{grid-template-columns:repeat(3,1fr)}
+.stat strong{font-size:1.25rem}
+.stat span{font-size:.72rem}
+}
 </style>
 </head>
 <body>
@@ -30,17 +40,6 @@ main .section.tab-active{display:block}
   
   <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">English</button>
 </header>
-<nav class="tabbar" aria-label="Sections">
-    <button type="button" data-tab="journey" data-i18n="navJourney">المسيرة المهنية</button>
-    <button type="button" data-tab="accreditations" data-i18n="navAccreditations">الاعتمادات</button>
-    <button type="button" data-tab="research" data-i18n="navResearch">الأبحاث العلمية المنشورة</button>
-    <button type="button" data-tab="about" data-i18n="navAbout">نبذة عني</button>
-    <button type="button" data-tab="entities" data-i18n="navEntities">جهات درّبت لديها</button>
-    <button type="button" data-tab="courses" data-i18n="navCourses">الدورات</button>
-    <button type="button" data-tab="activities" data-i18n="navActivities">نشاطات تدريبية</button>
-    <button type="button" data-tab="books" data-i18n="navBooks">المؤلفات</button>
-    <button type="button" data-tab="contact" data-i18n="navContact">تواصل</button>
-  </nav>
 
 <main>
 <section class="hero">
@@ -71,6 +70,17 @@ main .section.tab-active{display:block}
     <div class="stat" role="listitem"><strong>7</strong><span data-i18n="statBooks">كتب منشورة</span></div>
   </div>
 </section>
+<nav class="tabbar" aria-label="Sections">
+    <button type="button" data-tab="journey" data-i18n="navJourney">المسيرة المهنية</button>
+    <button type="button" data-tab="accreditations" data-i18n="navAccreditations">الاعتمادات</button>
+    <button type="button" data-tab="research" data-i18n="navResearch">الأبحاث العلمية المنشورة</button>
+    <button type="button" data-tab="about" data-i18n="navAbout">نبذة عني</button>
+    <button type="button" data-tab="entities" data-i18n="navEntities">جهات درّبت لديها</button>
+    <button type="button" data-tab="courses" data-i18n="navCourses">الدورات</button>
+    <button type="button" data-tab="activities" data-i18n="navActivities">نشاطات تدريبية</button>
+    <button type="button" data-tab="books" data-i18n="navBooks">المؤلفات</button>
+    <button type="button" data-tab="contact" data-i18n="navContact">تواصل</button>
+  </nav>
 <section id="journey" class="section">
   <h2 data-i18n="journeyTitle">المسيرة المهنية</h2>
   <h3 data-i18n="eduTitle">التعليم والمسار المهني</h3>
