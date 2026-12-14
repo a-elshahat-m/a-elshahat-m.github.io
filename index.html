@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261214p">
+<link rel="stylesheet" href="styles.css?v=20261214q">
 <style>
 .tabbar{position:sticky;top:57px;z-index:49;display:flex;gap:.45rem;overflow-x:auto;padding:.6rem .8rem;background:var(--navy);scrollbar-width:none}
 .tabbar::-webkit-scrollbar{display:none}
@@ -85,6 +85,7 @@ main .section.tab-active{display:block}
     <button type="button" role="tab" aria-selected="false" data-tab="courses" data-i18n="navCourses">الدورات</button>
     <button type="button" role="tab" aria-selected="false" data-tab="activities" data-i18n="navActivities">نشاطات تدريبية</button>
     <button type="button" role="tab" aria-selected="false" data-tab="certificates" data-i18n="navCertificates">شهادات التكريم</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="videos" data-i18n="navVideos">فيديوهات</button>
     <button type="button" role="tab" aria-selected="false" data-tab="contact" data-i18n="navContact">تواصل</button>
   </nav>
 <section id="about" class="section section-alt">
@@ -148,6 +149,15 @@ main .section.tab-active{display:block}
   <p class="section-lead" data-i18n="certLead">شهادات التقدير والتكريم التي حصلت عليها من الجهات الحكومية والمؤسسات والشركات التي درّبت لديها.</p>
   <div class="gallery cert-gallery" id="certGallery"></div>
 </section>
+<section id="videos" class="section section-alt">
+  <h2 data-i18n="videosTitle">فيديوهات تعليمية</h2>
+  <p class="section-lead" data-i18n="videosLead">فيديوهات تدريبية قصيرة من قناتي على يوتيوب Learn-2-Be، تبدأ بكورس «الأمان الرقمي للصغار» للأعمار من ٧ إلى ١٤ عامًا.</p>
+  <div class="video-links">
+    <a class="btn btn-primary" href="https://www.youtube.com/playlist?list=PLOGDeQH11y1c" target="_blank" rel="noopener" data-i18n="playlistBtn">قائمة تشغيل الكورس على يوتيوب</a>
+    <a class="btn btn-ghost btn-ghost-dark" href="https://www.youtube.com/@Learn-2-Be" target="_blank" rel="noopener" data-i18n="channelBtn">قناة Learn-2-Be على يوتيوب</a>
+  </div>
+  <div class="video-grid" id="videoGrid"></div>
+</section>
 <section id="contact" class="section section-contact">
   <h2 data-i18n="contactTitle">تواصل</h2>
   <p class="section-lead" data-i18n="contactLead">لطلبات التدريب والاستشارات والمحاضرات، يسعدني تواصلكم عبر البريد الإلكتروني أو لينكدإن.</p>
@@ -165,11 +175,11 @@ main .section.tab-active{display:block}
 <button id="homeBtn" type="button" data-i18n="homeBtn">⌂ الرئيسية</button>
 <button id="toTop" type="button" aria-label="Back to top">↑</button>
 <footer class="footer"><p>© <span id="year"></span> <span data-i18n="footerName">م. أحمد الشحات</span> · <span data-i18n="footerRole">خبير تدريب مستقل</span></p><p id="visitCounter" style="display:none;margin-top:.35rem;font-size:.9rem;opacity:.85">👁 <span data-i18n="visitsLabel">زيارات الموقع</span>: <strong id="visitCount">…</strong></p></footer><script>fetch("https://a-elshahat-m.goatcounter.com/counter/TOTAL.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){document.getElementById("visitCount").textContent=d.count;document.getElementById("visitCounter").style.display="block"}).catch(function(){})</script>
-<script src="data.js?v=20261214p"></script>
-<script src="app.js?v=20261214p"></script>
+<script src="data.js?v=20261214q"></script>
+<script src="app.js?v=20261214q"></script>
 <script>
 (function(){
-  var ids=['about','services','journey','accreditations','research','books','entities','courses','activities','certificates','contact'];
+  var ids=['about','services','journey','accreditations','research','books','entities','courses','activities','certificates','videos','contact'];
   var btns=[].slice.call(document.querySelectorAll('.tabbar button'));
   function show(id,scroll){
     if(ids.indexOf(id)<0) id='about';

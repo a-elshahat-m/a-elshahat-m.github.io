@@ -3,7 +3,7 @@ const I18N = {
   ar: {
     brand:'م. أحمد الشحات', navJourney:'المسيرة المهنية', navAccreditations:'الاعتمادات',
     navResearch:'الأبحاث العلمية المنشورة', navAbout:'نبذة عني', navEntities:'جهات درّبت لديها',
-    navCourses:'الدورات', navActivities:'نشاطات تدريبية', navServices:'خدماتي', servicesTitle:'خدماتي', servicesLead:'برامج تدريبية واستشارية مصممة لاحتياجات الجهات الحكومية والمؤسسات والشركات، حضوريًا أو عن بُعد، بخبرة تتجاوز ١٧ عامًا وأكثر من ٣٠٠ دورة منفذة.', audienceTitle:'لمن أقدم خدماتي؟', processTitle:'كيف نعمل معًا؟', servicesCta:'تواصل لطلب برنامج تدريبي', navCertificates:'شهادات التكريم', certTitle:'شهادات التقدير والتكريم', certLead:'شهادات التقدير والتكريم التي حصلت عليها من الجهات الحكومية والمؤسسات والشركات التي درّبت لديها.', certEmpty:'سيتم إضافة صور الشهادات هنا قريبًا.', navBooks:'المؤلفات', navContact:'تواصل',
+    navCourses:'الدورات', navActivities:'نشاطات تدريبية', navServices:'خدماتي', servicesTitle:'خدماتي', servicesLead:'برامج تدريبية واستشارية مصممة لاحتياجات الجهات الحكومية والمؤسسات والشركات، حضوريًا أو عن بُعد، بخبرة تتجاوز ١٧ عامًا وأكثر من ٣٠٠ دورة منفذة.', audienceTitle:'لمن أقدم خدماتي؟', processTitle:'كيف نعمل معًا؟', servicesCta:'تواصل لطلب برنامج تدريبي', navCertificates:'شهادات التكريم', certTitle:'شهادات التقدير والتكريم', certLead:'شهادات التقدير والتكريم التي حصلت عليها من الجهات الحكومية والمؤسسات والشركات التي درّبت لديها.', certEmpty:'سيتم إضافة صور الشهادات هنا قريبًا.', navBooks:'المؤلفات', navContact:'تواصل', navVideos:'فيديوهات', videosTitle:'فيديوهات تعليمية', videosLead:'فيديوهات تدريبية قصيرة من قناتي على يوتيوب Learn-2-Be، تبدأ بكورس «الأمان الرقمي للصغار» للأعمار من ٧ إلى ١٤ عامًا.', playlistBtn:'قائمة تشغيل الكورس على يوتيوب', channelBtn:'قناة Learn-2-Be على يوتيوب', watchBtn:'شاهد على يوتيوب',
     heroEyebrow:'خبير تدريب مستقل', fieldsTitle:'مجالات التدريب',
     heroName:'م. أحمد الشحات',
     heroRole:'الذكاء الاصطناعي · الابتكار التقني · النظم الخبيرة · إدارة مشاريع تقنية المعلومات · التقارير الحديثة · القيادات المهنية',
@@ -36,7 +36,7 @@ const I18N = {
   en: {
     brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
     navResearch:'Published Scientific Research', navAbout:'About Me', homeBtn:'⌂ Home', navEntities:'Organizations',
-    navCourses:'Courses', navActivities:'Training Activities', navServices:'Services', servicesTitle:'My Services', servicesLead:'Training and consulting programmes tailored to government bodies, institutions and companies, in person or remotely, with over 17 years of experience and more than 300 courses delivered.', audienceTitle:'Who do I serve?', processTitle:'How do we work together?', servicesCta:'Contact me to request a programme', navCertificates:'Certificates', certTitle:'Certificates of Appreciation', certLead:'Certificates of appreciation and recognition I have received from the government bodies, institutions and companies I have trained for.', certEmpty:'Certificate photos will be added here soon.', navBooks:'Books', navContact:'Contact',
+    navCourses:'Courses', navActivities:'Training Activities', navServices:'Services', servicesTitle:'My Services', servicesLead:'Training and consulting programmes tailored to government bodies, institutions and companies, in person or remotely, with over 17 years of experience and more than 300 courses delivered.', audienceTitle:'Who do I serve?', processTitle:'How do we work together?', servicesCta:'Contact me to request a programme', navCertificates:'Certificates', certTitle:'Certificates of Appreciation', certLead:'Certificates of appreciation and recognition I have received from the government bodies, institutions and companies I have trained for.', certEmpty:'Certificate photos will be added here soon.', navBooks:'Books', navContact:'Contact', navVideos:'Videos', videosTitle:'Educational Videos', videosLead:'Short training videos from my YouTube channel Learn-2-Be, starting with the “Digital Safety for Kids” course for ages 7 to 14.', playlistBtn:'Course playlist on YouTube', channelBtn:'Learn-2-Be channel on YouTube', watchBtn:'Watch on YouTube',
     heroEyebrow:'Freelance Training Expert', fieldsTitle:'Training Fields',
     heroName:'Engr. Ahmed El-Shahat',
     heroRole:'Artificial Intelligence · Technology Innovation · Expert Systems · IT Project Management · Modern Reporting · Professional Leadership',
@@ -282,8 +282,29 @@ function renderServices(){
   $('#processSteps').innerHTML = PROCESS[lang].map(x => `<div class="step"><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join('');
 }
 
+
+const VIDEOS = [
+  {id:'gK_8ivtDyU8', dur:'2:26', ar:'ما الإنترنت؟ وما الذي يراه الآخرون عني؟', en:'What Is the Internet?'},
+  {id:'klIeaegSR6k', dur:'2:35', ar:'معلوماتي الخاصة', en:'My Private Information'},
+  {id:'NXAxNFjhdWo', dur:'2:38', ar:'كلمة المرور القوية', en:'A Strong Password'},
+  {id:'Fn1wVyqi7pc', dur:'2:30', ar:'الغرباء على الإنترنت', en:'Strangers on the Internet'},
+  {id:'rxXkrMmi1oQ', dur:'2:15', ar:'قبل أن أضغط', en:'Before I Click'}
+];
+function renderVideos(){
+  const nums = lang === 'ar' ? ['١','٢','٣','٤','٥'] : ['1','2','3','4','5'];
+  $('#videoGrid').innerHTML = VIDEOS.map((v,i) => `
+    <a class="video-card" href="https://youtu.be/${v.id}" target="_blank" rel="noopener">
+      <span class="video-thumb"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="${esc(v[lang])}" loading="lazy"><span class="video-num">${nums[i]}</span></span>
+      <span class="video-body">
+        <span class="video-title">${esc(v[lang])}</span>
+        <span class="video-meta"><span dir="ltr">⏱ ${v.dur}</span><span class="video-watch">▶ ${I18N[lang].watchBtn}</span></span>
+      </span>
+    </a>`).join('');
+}
+
 function renderStatic(){
   renderServices();
+  renderVideos();
   $('#expertiseChips').innerHTML = EXPERTISE[lang].map(x => `<li>${esc(x)}</li>`).join('');
   $('#logoGrid').innerHTML = LOGOS.map(l => l.text
     ? `<figure class="logo-card"><span class="logo-text">${esc(l[lang])}</span></figure>`
