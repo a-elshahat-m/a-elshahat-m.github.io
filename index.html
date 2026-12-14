@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261214f">
+<link rel="stylesheet" href="styles.css?v=20261214g">
 <style>
 .tabbar{position:sticky;top:57px;z-index:49;display:flex;gap:.45rem;overflow-x:auto;padding:.6rem .8rem;background:var(--navy);scrollbar-width:none}
 .tabbar::-webkit-scrollbar{display:none}
@@ -70,17 +70,17 @@ main .section.tab-active{display:block}
     <div class="stat" role="listitem"><strong>7</strong><span data-i18n="statBooks">كتب منشورة</span></div>
   </div>
 </section>
-<nav class="tabbar" aria-label="Sections">
-    <button type="button" data-tab="about" data-i18n="navAbout">نبذة عني</button>
-    <button type="button" data-tab="journey" data-i18n="navJourney">المسيرة المهنية</button>
-    <button type="button" data-tab="accreditations" data-i18n="navAccreditations">الاعتمادات</button>
-    <button type="button" data-tab="research" data-i18n="navResearch">الأبحاث العلمية المنشورة</button>
-    <button type="button" data-tab="entities" data-i18n="navEntities">جهات درّبت لديها</button>
-    <button type="button" data-tab="courses" data-i18n="navCourses">الدورات</button>
-    <button type="button" data-tab="activities" data-i18n="navActivities">نشاطات تدريبية</button>
-    <button type="button" data-tab="certificates" data-i18n="navCertificates">شهادات التكريم</button>
-    <button type="button" data-tab="books" data-i18n="navBooks">المؤلفات</button>
-    <button type="button" data-tab="contact" data-i18n="navContact">تواصل</button>
+<nav class="tabbar" role="tablist" aria-label="Sections">
+    <button type="button" role="tab" aria-selected="false" data-tab="about" data-i18n="navAbout">نبذة عني</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="journey" data-i18n="navJourney">المسيرة المهنية</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="accreditations" data-i18n="navAccreditations">الاعتمادات</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="research" data-i18n="navResearch">الأبحاث العلمية المنشورة</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="entities" data-i18n="navEntities">جهات درّبت لديها</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="courses" data-i18n="navCourses">الدورات</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="activities" data-i18n="navActivities">نشاطات تدريبية</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="certificates" data-i18n="navCertificates">شهادات التكريم</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="books" data-i18n="navBooks">المؤلفات</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="contact" data-i18n="navContact">تواصل</button>
   </nav>
 <section id="about" class="section section-alt">
   <h2 data-i18n="aboutTitle">نبذة عني</h2>
@@ -138,26 +138,46 @@ main .section.tab-active{display:block}
 </section>
 </main>
 <div class="lightbox" id="lightbox" hidden><button class="lb-close" id="lbClose" type="button" aria-label="Close">×</button><button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous">‹</button><img id="lbImg" alt=""><button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next">›</button><div class="lb-count" id="lbCount"></div></div>
+<button id="toTop" type="button" aria-label="Back to top">↑</button>
 <footer class="footer"><p>© <span id="year"></span> <span data-i18n="footerName">م. أحمد الشحات</span> · <span data-i18n="footerRole">خبير تدريب مستقل</span></p></footer>
-<script src="data.js?v=20261214f"></script>
-<script src="app.js?v=20261214f"></script>
+<script src="data.js?v=20261214g"></script>
+<script src="app.js?v=20261214g"></script>
 <script>
 (function(){
   var ids=['about','journey','accreditations','research','entities','courses','activities','certificates','books','contact'];
+  var btns=[].slice.call(document.querySelectorAll('.tabbar button'));
   function show(id,scroll){
     if(ids.indexOf(id)<0) id='about';
     ids.forEach(function(x){document.getElementById(x).classList.toggle('tab-active',x===id);});
-    document.querySelectorAll('.tabbar button').forEach(function(b){
-      var on=b.dataset.tab===id; b.classList.toggle('active',on);
+    btns.forEach(function(b){
+      var on=b.dataset.tab===id;
+      b.classList.toggle('active',on);
+      b.setAttribute('aria-selected',on?'true':'false');
+      b.tabIndex=on?0:-1;
       if(on) b.scrollIntoView({block:'nearest',inline:'center'});
     });
+    if(id==='activities' && window.loadGalleryOnce) window.loadGalleryOnce();
+    try{localStorage.setItem('site-tab',id);}catch(e){}
     if(scroll) document.querySelector('.tabbar').scrollIntoView({behavior:'smooth'});
   }
-  document.querySelectorAll('.tabbar button').forEach(function(b){
+  btns.forEach(function(b,i){
     b.addEventListener('click',function(){history.replaceState(null,'','#'+b.dataset.tab);show(b.dataset.tab,true);});
+    b.addEventListener('keydown',function(e){
+      var rtl=document.documentElement.dir==='rtl', n=null;
+      if(e.key==='ArrowRight') n=rtl?i-1:i+1;
+      if(e.key==='ArrowLeft') n=rtl?i+1:i-1;
+      if(e.key==='Home') n=0;
+      if(e.key==='End') n=btns.length-1;
+      if(n!==null){e.preventDefault();n=(n+btns.length)%btns.length;btns[n].focus();btns[n].click();}
+    });
   });
   window.addEventListener('hashchange',function(){show(location.hash.slice(1),true);});
-  show(location.hash.slice(1),false);
+  var start=location.hash.slice(1);
+  if(ids.indexOf(start)<0){try{start=localStorage.getItem('site-tab')||'about';}catch(e){start='about';}}
+  show(start,false);
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){toTop.classList.toggle('show',window.scrollY>700);},{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
 })();
 </script>
 </body>

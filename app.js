@@ -340,7 +340,7 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowLeft') $('#lbNext').click();
   if (e.key === 'ArrowRight') $('#lbPrev').click();
 });
-renderGallery();
+window.loadGalleryOnce=function(){ if(!galleryShown) renderGallery(); };
 
 $('#langToggle').addEventListener('click', () => applyLang(lang === 'ar' ? 'en' : 'ar'));
 $('#year').textContent = new Date().getFullYear();

@@ -161,3 +161,11 @@ html,body{overflow-x:hidden}
 @media (max-width:760px){.stats{grid-template-columns:repeat(3,1fr)}}
 
 .about-text{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.6rem;margin:0;text-align:justify;text-justify:inter-word;line-height:2}
+
+.tabbar{-webkit-mask-image:linear-gradient(to left,transparent,#000 28px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to left,transparent,#000 28px,#000 calc(100% - 28px),transparent)}
+.tabbar button{min-height:44px}
+.lang-btn,.more-btn{min-height:44px}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+#toTop{position:fixed;bottom:1.1rem;inset-inline-end:1.1rem;z-index:60;width:48px;height:48px;border-radius:50%;border:none;background:var(--teal);color:#fff;font-size:1.3rem;cursor:pointer;box-shadow:0 8px 20px rgba(10,31,51,.35);opacity:0;pointer-events:none;transition:opacity .25s}
+#toTop.show{opacity:1;pointer-events:auto}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
