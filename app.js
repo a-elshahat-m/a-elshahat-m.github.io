@@ -3,7 +3,7 @@ const I18N = {
   ar: {
     brand:'م. أحمد الشحات', navJourney:'المسيرة المهنية', navAccreditations:'الاعتمادات',
     navResearch:'الأبحاث العلمية المنشورة', navAbout:'نبذة عني', navEntities:'جهات درّبت لديها',
-    navCourses:'الدورات', navActivities:'نشاطات تدريبية', navBooks:'المؤلفات', navContact:'تواصل',
+    navCourses:'الدورات', navActivities:'نشاطات تدريبية', navCertificates:'شهادات التكريم', certTitle:'شهادات التقدير والتكريم', certLead:'شهادات التقدير والتكريم التي حصلت عليها من الجهات الحكومية والمؤسسات والشركات التي درّبت لديها.', certEmpty:'سيتم إضافة صور الشهادات هنا قريبًا.', navBooks:'المؤلفات', navContact:'تواصل',
     heroEyebrow:'خبير تدريب مستقل', fieldsTitle:'مجالات التدريب',
     heroName:'م. أحمد الشحات',
     heroRole:'الذكاء الاصطناعي · الابتكار التقني · النظم الخبيرة · إدارة مشاريع تقنية المعلومات · التقارير الحديثة · القيادات المهنية',
@@ -37,7 +37,7 @@ const I18N = {
   en: {
     brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
     navResearch:'Published Scientific Research', navAbout:'About Me', navEntities:'Organizations',
-    navCourses:'Courses', navActivities:'Training Activities', navBooks:'Books', navContact:'Contact',
+    navCourses:'Courses', navActivities:'Training Activities', navCertificates:'Certificates', certTitle:'Certificates of Appreciation', certLead:'Certificates of appreciation and recognition I have received from the government bodies, institutions and companies I have trained for.', certEmpty:'Certificate photos will be added here soon.', navBooks:'Books', navContact:'Contact',
     heroEyebrow:'Freelance Training Expert', fieldsTitle:'Training Fields',
     heroName:'Engr. Ahmed El-Shahat',
     heroRole:'Artificial Intelligence · Technology Innovation · Expert Systems · IT Project Management · Modern Reporting · Professional Leadership',

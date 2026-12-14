@@ -14,23 +14,33 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=20261214d">
+<style>
+.tabbar{position:sticky;top:57px;z-index:49;display:flex;gap:.45rem;overflow-x:auto;padding:.6rem .8rem;background:var(--navy);scrollbar-width:none}
+.tabbar::-webkit-scrollbar{display:none}
+.tabbar button{flex:none;border:1.5px solid rgba(76,195,255,.55);background:transparent;color:#dbe9f7;border-radius:999px;padding:.35rem 1rem;font:inherit;font-weight:700;font-size:.92rem;cursor:pointer;white-space:nowrap}
+.tabbar button.active{background:var(--teal);border-color:var(--teal);color:#fff}
+main .section{display:none}
+main .section.tab-active{display:block}
+.hero-cta{display:none}
+@media (max-width:760px){
+.hero{padding-top:1.2rem}
+.hero-avatar{width:76px;height:76px}
+.hero h1{font-size:1.9rem}
+.hero-lead{display:none}
+.hero-chips li{font-size:.8rem;padding:.15rem .7rem}
+.stats{grid-template-columns:repeat(3,1fr)}
+.stat strong{font-size:1.25rem}
+.stat span{font-size:.72rem}
+}
+</style>
 </head>
 <body>
 <header class="nav" id="top">
   <a class="brand" href="#top"><img class="brand-photo" src="assets/portrait.jpg" alt="" width="40" height="40"><span data-i18n="brand">م. أحمد الشحات</span></a>
-  <nav class="nav-links" aria-label="Main">
-    <a href="#journey" data-i18n="navJourney">المسيرة المهنية</a>
-    <a href="#accreditations" data-i18n="navAccreditations">الاعتمادات</a>
-    <a href="#research" data-i18n="navResearch">الأبحاث العلمية المنشورة</a>
-    <a href="#about" data-i18n="navAbout">نبذة عني</a>
-    <a href="#entities" data-i18n="navEntities">جهات درّبت لديها</a>
-    <a href="#courses" data-i18n="navCourses">الدورات</a>
-    <a href="#activities" data-i18n="navActivities">نشاطات تدريبية</a>
-    <a href="#books" data-i18n="navBooks">المؤلفات</a>
-    <a href="#contact" data-i18n="navContact">تواصل</a>
-  </nav>
+  
   <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">English</button>
 </header>
+
 <main>
 <section class="hero">
   <div class="hero-inner">
@@ -60,6 +70,25 @@
     <div class="stat" role="listitem"><strong>7</strong><span data-i18n="statBooks">كتب منشورة</span></div>
   </div>
 </section>
+<nav class="tabbar" aria-label="Sections">
+    <button type="button" data-tab="about" data-i18n="navAbout">نبذة عني</button>
+    <button type="button" data-tab="journey" data-i18n="navJourney">المسيرة المهنية</button>
+    <button type="button" data-tab="accreditations" data-i18n="navAccreditations">الاعتمادات</button>
+    <button type="button" data-tab="research" data-i18n="navResearch">الأبحاث العلمية المنشورة</button>
+    <button type="button" data-tab="entities" data-i18n="navEntities">جهات درّبت لديها</button>
+    <button type="button" data-tab="courses" data-i18n="navCourses">الدورات</button>
+    <button type="button" data-tab="activities" data-i18n="navActivities">نشاطات تدريبية</button>
+    <button type="button" data-tab="certificates" data-i18n="navCertificates">شهادات التكريم</button>
+    <button type="button" data-tab="books" data-i18n="navBooks">المؤلفات</button>
+    <button type="button" data-tab="contact" data-i18n="navContact">تواصل</button>
+  </nav>
+<section id="about" class="section section-alt">
+  <h2 data-i18n="aboutTitle">نبذة عني</h2>
+  <div class="about-grid">
+    <p data-i18n="aboutP1">منذ عام ٢٠٠٩ وأنا مقيم في دولة الإمارات العربية المتحدة، وعلى مدى ١٧ عامًا في مجال التدريب والتطوير عملت مديرًا لفرع مركز تدريب ومحاضرًا في العلوم الإدارية والتقنية. ما يميّز عملي هو الربط بين الدراسة التقنية والخبرة الإدارية، وهو من أهم مقومات التطوير واستشراف المستقبل.</p>
+    <p data-i18n="aboutP2">منذ عام ٢٠١٧ تفرغت للعمل محاضرًا مستقلًا، فقدّمت التدريب لأكثر من ٦٠ جهة داخل الإمارات — معظمها من القطاعات الحكومية — وأكثر من ٤٠ جهة في السعودية وعُمان والسودان وغيرها، لمتدربين من نحو ٤٩ جنسية، في أكثر من ٣٠٠ دورة تدريبية. العلوم التي أقدمها عملية وقابلة للقياس وفعّالة، تُستخلص أفكارها أثناء التدريب بما يناسب مهام المتدربين ومهاراتهم.</p>
+  </div>
+</section>
 <section id="journey" class="section">
   <h2 data-i18n="journeyTitle">المسيرة المهنية</h2>
   <h3 data-i18n="eduTitle">التعليم والمسار المهني</h3>
@@ -74,13 +103,6 @@
 <section id="research" class="section">
   <h2 data-i18n="researchTitle">الأبحاث العالمية المنشورة</h2>
   <ul class="plain-list" id="researchList"></ul>
-</section>
-<section id="about" class="section section-alt">
-  <h2 data-i18n="aboutTitle">نبذة عني</h2>
-  <div class="about-grid">
-    <p data-i18n="aboutP1">منذ عام ٢٠٠٩ وأنا مقيم في دولة الإمارات العربية المتحدة، وعلى مدى ١٧ عامًا في مجال التدريب والتطوير عملت مديرًا لفرع مركز تدريب ومحاضرًا في العلوم الإدارية والتقنية. ما يميّز عملي هو الربط بين الدراسة التقنية والخبرة الإدارية، وهو من أهم مقومات التطوير واستشراف المستقبل.</p>
-    <p data-i18n="aboutP2">منذ عام ٢٠١٧ تفرغت للعمل محاضرًا مستقلًا، فقدّمت التدريب لأكثر من ٦٠ جهة داخل الإمارات — معظمها من القطاعات الحكومية — وأكثر من ٤٠ جهة في السعودية وعُمان والسودان وغيرها، لمتدربين من نحو ٤٩ جنسية، في أكثر من ٣٠٠ دورة تدريبية. العلوم التي أقدمها عملية وقابلة للقياس وفعّالة، تُستخلص أفكارها أثناء التدريب بما يناسب مهام المتدربين ومهاراتهم.</p>
-  </div>
 </section>
 <section class="section" id="entities">
   <h2 data-i18n="entitiesTitle">جهات درّبت لديها</h2>
@@ -97,6 +119,12 @@
   <p class="section-lead" data-i18n="activitiesLead">صور من الدورات والبرامج التدريبية التي نفّذتها لدى جهات حكومية ومؤسسات وشركات.</p>
   <div class="gallery" id="gallery"></div>
   <div class="gallery-more"><button id="galleryMore" class="more-btn" type="button" data-i18n="showMore">عرض المزيد من الصور</button></div>
+</section>
+<section id="certificates" class="section">
+  <h2 data-i18n="certTitle">شهادات التقدير والتكريم</h2>
+  <p class="section-lead" data-i18n="certLead">شهادات التقدير والتكريم التي حصلت عليها من الجهات الحكومية والمؤسسات والشركات التي درّبت لديها.</p>
+  <div class="gallery" id="certGallery"></div>
+  <p class="section-lead" id="certEmpty" data-i18n="certEmpty">سيتم إضافة صور الشهادات هنا قريبًا.</p>
 </section>
 <section id="books" class="section section-alt">
   <h2 data-i18n="booksTitle">المؤلفات</h2>
@@ -116,5 +144,24 @@
 <footer class="footer"><p>© <span id="year"></span> <span data-i18n="footerName">م. أحمد الشحات</span> · <span data-i18n="footerRole">خبير تدريب مستقل</span></p></footer>
 <script src="data.js?v=20261214d"></script>
 <script src="app.js?v=20261214d"></script>
+<script>
+(function(){
+  var ids=['about','journey','accreditations','research','entities','courses','activities','certificates','books','contact'];
+  function show(id,scroll){
+    if(ids.indexOf(id)<0) id='about';
+    ids.forEach(function(x){document.getElementById(x).classList.toggle('tab-active',x===id);});
+    document.querySelectorAll('.tabbar button').forEach(function(b){
+      var on=b.dataset.tab===id; b.classList.toggle('active',on);
+      if(on) b.scrollIntoView({block:'nearest',inline:'center'});
+    });
+    if(scroll) document.querySelector('.tabbar').scrollIntoView({behavior:'smooth'});
+  }
+  document.querySelectorAll('.tabbar button').forEach(function(b){
+    b.addEventListener('click',function(){history.replaceState(null,'','#'+b.dataset.tab);show(b.dataset.tab,true);});
+  });
+  window.addEventListener('hashchange',function(){show(location.hash.slice(1),true);});
+  show(location.hash.slice(1),false);
+})();
+</script>
 </body>
 </html>
