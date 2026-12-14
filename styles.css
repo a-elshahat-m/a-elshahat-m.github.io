@@ -191,3 +191,5 @@ html,body{overflow-x:hidden}
 .audience-box .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.9rem}
 .audience-box .step{background:rgba(255,255,255,.08);border-radius:14px;padding:1rem;line-height:1.8}
 .audience-box .step b{color:var(--lime);display:block}
+
+.cert-fig{margin:0}.cert-fig figcaption{text-align:center;color:var(--muted);font-size:.82rem;margin-top:.35rem;line-height:1.5}

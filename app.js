@@ -319,7 +319,7 @@ function applyLang(next){
     if (typeof v === 'string') el.textContent = v;
   });
   $('#langToggle').textContent = lang === 'ar' ? 'English' : 'العربية';
-  renderStatic(); renderCourses();
+  renderStatic(); renderCourses(); if (certShown) renderCerts();
   try { localStorage.setItem('site-lang', lang); } catch (e) {}
 }
 
@@ -337,15 +337,17 @@ function renderGallery(){
   galleryShown = end;
   $('#galleryMore').style.display = galleryShown >= ACTIVITY_COUNT ? 'none' : '';
 }
-const CERT_COUNT = 55;
+const CERT_CAPTIONS = {"c001": {"ar": "شرطة عجمان — 2018", "en": "Ajman Police — 2018"}, "c002": {"ar": "مركز نيو دايركشن للتدريب — 2018", "en": "New Direction Training Centre — 2018"}, "c003": {"ar": "كلية الإمارات للتكنولوجيا — 2017", "en": "Emirates College of Technology — 2017"}, "c004": {"ar": "معهد بلوم للتدريب والاستشارات الإدارية — 2018", "en": "Bloom Training & Consulting — 2018"}, "c005": {"ar": "مركز كواترو للتدريب — 2009", "en": "Quattro Training Center — 2009"}, "c006": {"ar": "إلسيفير (Elsevier) — 2017", "en": "Elsevier — 2017"}, "c007": {"ar": "مؤسسة ICDL الخليج — 2015", "en": "ICDL GCC Foundation — 2015"}, "c008": {"ar": "معهد بلوم للتدريب والاستشارات الإدارية — 2018", "en": "Bloom Training & Consulting — 2018"}, "c009": {"ar": "مركز مصادر الإبداع للتدريب CSTC — 2019", "en": "CSTC Creative Sources Training Center — 2019"}, "c010": {"ar": "مركز مصادر الإبداع للتدريب CSTC", "en": "CSTC Creative Sources Training Center"}, "c011": {"ar": "معهد بلوم للتدريب والاستشارات الإدارية — 2018", "en": "Bloom Training & Consulting — 2018"}, "c012": {"ar": "مركز مصادر الإبداع للتدريب CSTC — 2019", "en": "CSTC Creative Sources Training Center — 2019"}, "c013": {"ar": "أركان للتدريب والبحوث والاستشارات الإدارية — 2024", "en": "Arkan for Training, Research & Management Consultancy — 2024"}, "c014": {"ar": "أركان للتدريب والبحوث والاستشارات الإدارية — 2023", "en": "Arkan for Training, Research & Management Consultancy — 2023"}, "c015": {"ar": "معهد بلوم للتدريب والاستشارات الإدارية — 2018", "en": "Bloom Training & Consulting — 2018"}, "c016": {"ar": "معهد المنهل للثقافة والكمبيوتر — 2024", "en": "Al Manhal Institute for Culture & Computer — 2024"}, "c017": {"ar": "مؤسسة التسويق المتكامل IMFND — 2016", "en": "Integrated Marketing Foundation (IMFND) — 2016"}, "c018": {"ar": "الرابطة الدولية للتدريب على الأعمال IBTA — 2011", "en": "International Business Training Association (IBTA) — 2011"}, "c019": {"ar": "دائرة الموارد البشرية — حكومة الشارقة — 2017", "en": "Department of Human Resources, Government of Sharjah — 2017"}, "c020": {"ar": "غراس للاستشارات الإدارية — 2019", "en": "Gharas Management Consulting — 2019"}, "c021": {"ar": "مؤهلات التدريب البريطانية TQUK — 2025", "en": "Training Qualifications UK (TQUK) — 2025"}, "c022": {"ar": "مركز مصادر الإبداع للتدريب CSTC — 2018", "en": "CSTC Creative Sources Training Center — 2018"}, "c023": {"ar": "المجلس التنفيذي — حكومة أم القيوين — 2019", "en": "Executive Council, Government of Umm Al Quwain — 2019"}, "c024": {"ar": "مركز نيو دايركشن للتدريب — 2018", "en": "New Direction Training Centre — 2018"}, "c025": {"ar": "داتابريكس وسيمبلي ليرن SkillUP — 2026", "en": "Databricks / Simplilearn SkillUP — 2026"}, "c026": {"ar": "مؤهلات التدريب البريطانية TQUK — 2025", "en": "Training Qualifications UK (TQUK) — 2025"}, "c027": {"ar": "الهيئة الاتحادية للهوية والجنسية والجمارك وأمن المنافذ — 2024", "en": "Federal Authority for Identity, Citizenship, Customs & Port Security — 2024"}, "c028": {"ar": "مؤسسة توطين للتدريب والاستشارات وآفاق المستقبل للتدريب — 2023", "en": "Tawteen Training & Consulting with Afaq Almustaqbal Training — 2023"}, "c029": {"ar": "دائرة الموارد البشرية — حكومة الشارقة — 2023", "en": "Department of Human Resources, Government of Sharjah — 2023"}, "c030": {"ar": "معهد أتوم للتدريب والاستشارات — 2023", "en": "ATOM Training and Consultancy Institute — 2023"}, "c031": {"ar": "جامعة فريي بروكسل VUB — برنامج Lead2 — 2022", "en": "Vrije Universiteit Brussel (VUB) — Lead2 MOOC — 2022"}, "c032": {"ar": "الخليجية المتحدة للتدريب — 2024", "en": "United Gulf Training — 2024"}, "c033": {"ar": "شركة رؤى للتدريب والاستشارات — 2023", "en": "Roaa for Training and Consulting — 2023"}, "c034": {"ar": "مركز الأعمال الأوروبي للتدريب والتطوير — 2023", "en": "European Business Center for Training & Development — 2023"}, "c035": {"ar": "سكولاريس للتدريب والتطوير — 2024", "en": "Scholaris Training & Development — 2024"}, "c036": {"ar": "أكاديمية جريت ليرننج — 2023", "en": "Great Learning Academy — 2023"}, "c037": {"ar": "مركز التعليم المستمر بكلية الإمارات للتكنولوجيا — 2022", "en": "Continuing Education Center, Emirates College of Technology — 2022"}, "c038": {"ar": "سكولاريس للتدريب والتطوير — 2024", "en": "Scholaris Training & Development — 2024"}, "c039": {"ar": "جامعة أداماس وبانتيك سوليوشنز — 2020", "en": "Adamas University with Pantech Solutions — 2020"}, "c040": {"ar": "فينسيس VINSYS — 2023", "en": "VINSYS — 2023"}, "c041": {"ar": "ميدل إيست ميديكال وناجل وشركاه — 2021", "en": "Middle East Medical / Nagel and Partners Ltd — 2021"}, "c042": {"ar": "أمازون ويب سيرفيسز AWS — Dev Day — 2020", "en": "Amazon Web Services (AWS) Dev Day — 2020"}, "c043": {"ar": "مركز نيو فيجن للتدريب — 2020", "en": "New Vision Training Center — 2020"}, "c044": {"ar": "معهد الخبراء العرب للتدريب والاستشارات — 2020", "en": "Arab Expert Institute for Training & Consultation — 2020"}, "c045": {"ar": "مركز هارفست للتدريب — 2018", "en": "Harvest Training Center — 2018"}, "c046": {"ar": "كور للاستشارات والتدريب — 2019", "en": "Core for Consulting and Training — 2019"}, "c047": {"ar": "الأكاديمية الدولية للتعليم والتدريب — 2018", "en": "International Academy for Education and Training — 2018"}, "c048": {"ar": "مركز نيو دايركشن للتدريب — 2018", "en": "New Direction Training Centre — 2018"}, "c049": {"ar": "القيادة العامة لشرطة عجمان — 2018", "en": "Ajman Police General Headquarters — 2018"}, "c050": {"ar": "مركز نيو دايركشن للتدريب — 2018", "en": "New Direction Training Centre — 2018"}, "c051": {"ar": "الهلال الأحمر الإماراتي — 2018", "en": "Emirates Red Crescent — 2018"}, "c052": {"ar": "الهلال الأحمر الإماراتي — 2017", "en": "Emirates Red Crescent — 2017"}, "c053": {"ar": "مركز نيو دايركشن للتدريب — 2018", "en": "New Direction Training Centre — 2018"}, "c054": {"ar": "شركة بترول أبوظبي الوطنية أدنوك — 2009", "en": "Abu Dhabi National Oil Company (ADNOC) — 2009"}, "c055": {"ar": "معهد بلوم للتدريب والاستشارات الإدارية — 2018", "en": "Bloom Training & Consulting — 2018"}};
+const CERT_LIST = Array.from({length:55},(_,i)=>i+1).filter(i=>i!==11 && i!==55);
+const CERT_COUNT = CERT_LIST.length;
 function certSrc(i){ return 'assets/certificates/c' + String(i).padStart(3,'0') + '.jpg'; }
 let certShown = false;
 function renderCerts(){
-  if (certShown) return; certShown = true;
-  let html = '';
-  for (let i = 1; i <= CERT_COUNT; i++)
-    html += `<button class="gallery-item" type="button" data-i="${i}"><img src="${certSrc(i)}" alt="Certificate of appreciation" loading="lazy"></button>`;
-  $('#certGallery').innerHTML = html;
+  certShown = true;
+  $('#certGallery').innerHTML = CERT_LIST.map((i,idx) => {
+    const cap = (CERT_CAPTIONS['c'+String(i).padStart(3,'0')]||{})[lang] || '';
+    return `<figure class="cert-fig"><button class="gallery-item" type="button" data-i="${idx+1}"><img src="${certSrc(i)}" alt="${esc(cap)}" loading="lazy"></button><figcaption>${esc(cap)}</figcaption></figure>`;
+  }).join('');
 }
 window.loadCertOnce = renderCerts;
 $('#certGallery').addEventListener('click', e => {
@@ -356,7 +358,7 @@ function openLightbox(i, mode){
   lbMode = mode || lbMode;
   const total = lbMode === 'certificates' ? CERT_COUNT : ACTIVITY_COUNT;
   lbIndex = i;
-  $('#lbImg').src = lbMode === 'certificates' ? certSrc(i) : activitySrc(i);
+  $('#lbImg').src = lbMode === 'certificates' ? certSrc(CERT_LIST[i-1]) : activitySrc(i);
   $('#lbCount').textContent = i + ' / ' + total;
   $('#lightbox').hidden = false;
   document.body.style.overflow = 'hidden';
