@@ -112,7 +112,7 @@ html[dir="ltr"] .course-year:not([open]) summary::after{transform:rotate(90deg)}
   .about-grid,.academic-grid{grid-template-columns:1fr}
   .nav{flex-wrap:wrap}.nav-links{order:3;width:100%;justify-content:center;margin:0}
 }
-@media (max-width:520px){.stats{grid-template-columns:repeat(2,1fr)}.hero-avatar{width:92px;height:92px}.logo-grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}}
+@media (max-width:520px){.stats{grid-template-columns:repeat(2,1fr)}.hero-avatar{width:92px;height:92px}.logo-grid{grid-template-columns:repeat(3,1fr);gap:.55rem}.logo-card{min-height:96px;padding:.6rem .35rem;gap:.35rem}.logo-card img{max-height:44px}.logo-card figcaption{font-size:.68rem;line-height:1.4}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.book-card{transition:none}}
 
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:.8rem}
@@ -134,3 +134,8 @@ html[dir="ltr"] .course-year:not([open]) summary::after{transform:rotate(90deg)}
 
 .section{scroll-margin-top:110px}
 .lb-count{direction:ltr}
+
+.hero-fields-title{font-size:1.05rem;font-weight:800;color:#c9e86a;margin:1.2rem 0 .2rem}
+.hero-chips{margin:.5rem 0 1.2rem}
+.hero-chips li{background:rgba(255,255,255,.08);color:#e7f0ed;border-color:rgba(255,255,255,.25)}
+@media (max-width:760px){.hero-chips{justify-content:center}}
