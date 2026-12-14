@@ -31,7 +31,7 @@ const I18N = {
     contactTitle:'تواصل',
     contactLead:'لطلبات التدريب والاستشارات والمحاضرات، يسعدني تواصلكم عبر البريد الإلكتروني أو لينكدإن.',
     emailLabel:'البريد الإلكتروني',
-    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل'
+    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل', visitsLabel:'زيارات الموقع'
   },
   en: {
     brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
@@ -64,7 +64,7 @@ const I18N = {
     contactTitle:'Contact',
     contactLead:'For training, consultancy and lecture requests, I would be pleased to hear from you by email or LinkedIn.',
     emailLabel:'Email',
-    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert'
+    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert', visitsLabel:'Site visits'
   }
 };
 
