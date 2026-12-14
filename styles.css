@@ -159,3 +159,5 @@ html,body{overflow-x:hidden}
 .stat{background:transparent;border:none;border-radius:0;padding:.2rem .3rem;text-align:center;align-items:center;justify-content:flex-start}
 .stat strong,.stat span{text-align:center}
 @media (max-width:760px){.stats{grid-template-columns:repeat(3,1fr)}}
+
+.about-text{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.6rem;margin:0;text-align:justify;text-justify:inter-word;line-height:2}

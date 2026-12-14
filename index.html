@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261214e">
+<link rel="stylesheet" href="styles.css?v=20261214f">
 <style>
 .tabbar{position:sticky;top:57px;z-index:49;display:flex;gap:.45rem;overflow-x:auto;padding:.6rem .8rem;background:var(--navy);scrollbar-width:none}
 .tabbar::-webkit-scrollbar{display:none}
@@ -84,10 +84,7 @@ main .section.tab-active{display:block}
   </nav>
 <section id="about" class="section section-alt">
   <h2 data-i18n="aboutTitle">نبذة عني</h2>
-  <div class="about-grid">
-    <p data-i18n="aboutP1">منذ عام ٢٠٠٩ وأنا مقيم في دولة الإمارات العربية المتحدة، وعلى مدى ١٧ عامًا في مجال التدريب والتطوير عملت مديرًا لفرع مركز تدريب ومحاضرًا في العلوم الإدارية والتقنية. ما يميّز عملي هو الربط بين الدراسة التقنية والخبرة الإدارية، وهو من أهم مقومات التطوير واستشراف المستقبل.</p>
-    <p data-i18n="aboutP2">منذ عام ٢٠١٧ تفرغت للعمل محاضرًا مستقلًا، فقدّمت التدريب لأكثر من ٦٠ جهة داخل الإمارات — معظمها من القطاعات الحكومية — وأكثر من ٤٠ جهة في السعودية وعُمان والسودان وغيرها، لمتدربين من نحو ٤٩ جنسية، في أكثر من ٣٠٠ دورة تدريبية. العلوم التي أقدمها عملية وقابلة للقياس وفعّالة، تُستخلص أفكارها أثناء التدريب بما يناسب مهام المتدربين ومهاراتهم.</p>
-  </div>
+  <p class="about-text" data-i18n="aboutP1">منذ عام ٢٠٠٩ وأنا مقيم في دولة الإمارات العربية المتحدة، وعلى مدى ١٧ عامًا في مجال التدريب والتطوير عملت مديرًا لفرع مركز تدريب ومحاضرًا في العلوم الإدارية والتقنية، وما يميّز عملي هو الربط بين الدراسة التقنية والخبرة الإدارية، وهو من أهم مقومات التطوير واستشراف المستقبل. ومنذ عام ٢٠١٧ تفرغت للعمل محاضرًا مستقلًا، فقدّمت التدريب لأكثر من ٦٠ جهة داخل الإمارات — معظمها من القطاعات الحكومية — وأكثر من ٤٠ جهة في السعودية وعُمان والسودان وغيرها، لمتدربين من نحو ٤٩ جنسية، في أكثر من ٣٠٠ دورة تدريبية، في مجالات الذكاء الاصطناعي والابتكار التقني والنظم الخبيرة وإدارة مشاريع تقنية المعلومات والبيانات الضخمة والتقارير ولوحات المؤشرات والتحول الرقمي والقيادات المهنية وإدارة المكاتب. العلوم التي أقدمها عملية وقابلة للقياس وفعّالة، تُستخلص أفكارها أثناء التدريب بما يناسب مهام المتدربين ومهاراتهم، ويواكب ذلك تأليفي سبعة كتب منشورة في الذكاء الاصطناعي وإدارة المشاريع والإنتاجية والتفكير الإبداعي، ونشر بحثين علميين في تطبيقات الهندسة الطبية الحيوية، وحصولي على اعتمادات مهنية دولية في التدريب والتقييم والقيادة الأكاديمية، بما يجعل التدريب الذي أقدمه مزيجًا من الخبرة الميدانية الطويلة والأساس العلمي والتأليف والبحث.</p>
 </section>
 <section id="journey" class="section">
   <h2 data-i18n="journeyTitle">المسيرة المهنية</h2>
@@ -142,8 +139,8 @@ main .section.tab-active{display:block}
 </main>
 <div class="lightbox" id="lightbox" hidden><button class="lb-close" id="lbClose" type="button" aria-label="Close">×</button><button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous">‹</button><img id="lbImg" alt=""><button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next">›</button><div class="lb-count" id="lbCount"></div></div>
 <footer class="footer"><p>© <span id="year"></span> <span data-i18n="footerName">م. أحمد الشحات</span> · <span data-i18n="footerRole">خبير تدريب مستقل</span></p></footer>
-<script src="data.js?v=20261214e"></script>
-<script src="app.js?v=20261214e"></script>
+<script src="data.js?v=20261214f"></script>
+<script src="app.js?v=20261214f"></script>
 <script>
 (function(){
   var ids=['about','journey','accreditations','research','entities','courses','activities','certificates','books','contact'];
