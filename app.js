@@ -288,10 +288,15 @@ const VIDEOS = [
   {id:'klIeaegSR6k', dur:'2:35', ar:'معلوماتي الخاصة', en:'My Private Information'},
   {id:'NXAxNFjhdWo', dur:'2:38', ar:'كلمة المرور القوية', en:'A Strong Password'},
   {id:'Fn1wVyqi7pc', dur:'2:30', ar:'الغرباء على الإنترنت', en:'Strangers on the Internet'},
-  {id:'rxXkrMmi1oQ', dur:'2:15', ar:'قبل أن أضغط', en:'Before I Click'}
+  {id:'rxXkrMmi1oQ', dur:'2:15', ar:'قبل أن أضغط', en:'Before I Click'},
+  {id:'VjlyGV3cEHM', dur:'2:21', ar:'وقت الشاشة والتوازن الرقمي', en:'Screen Time and Digital Balance'},
+  {id:'SM3uko0NyfY', dur:'2:26', ar:'إنشاء بريد إلكتروني آمن', en:'Creating a Safe Email'},
+  {id:'GzDTrRzEfL8', dur:'2:20', ar:'التحقق بخطوتين', en:'Two-Step Verification'},
+  {id:'RP4tjWu2Xx0', dur:'2:15', ar:'إعدادات الخصوصية في الألعاب والتطبيقات', en:'Privacy Settings in Games and Apps'},
+  {id:'xiOnYeM9lwY', dur:'2:14', ar:'الصور والفيديوهات: قبل النشر فكّر', en:'Photos and Videos: Think Before You Post'}
 ];
 function renderVideos(){
-  const nums = lang === 'ar' ? ['١','٢','٣','٤','٥'] : ['1','2','3','4','5'];
+  const nums = lang === 'ar' ? ['١','٢','٣','٤','٥','٦','٧','٨','٩','١٠'] : ['1','2','3','4','5','6','7','8','9','10'];
   $('#videoGrid').innerHTML = VIDEOS.map((v,i) => `
     <a class="video-card" href="https://youtu.be/${v.id}" target="_blank" rel="noopener">
       <span class="video-thumb"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="${esc(v[lang])}" loading="lazy"><span class="video-num">${nums[i]}</span></span>
