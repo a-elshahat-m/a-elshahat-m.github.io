@@ -173,3 +173,5 @@ html,body{overflow-x:hidden}
 .btn-ghost-dark{color:var(--teal-dark);border-color:var(--teal)}
 .contact-cv{justify-content:flex-start}
 .btn{min-height:44px;display:inline-flex;align-items:center}
+
+.cert-gallery .gallery-item img{aspect-ratio:4/3;object-fit:contain;background:#fff}

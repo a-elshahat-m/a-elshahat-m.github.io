@@ -305,7 +305,7 @@ function applyLang(next){
 
 
 const ACTIVITY_COUNT = 350;
-let galleryShown = 0, lbIndex = 0;
+let galleryShown = 0, lbIndex = 0, lbMode = 'activities';
 function activitySrc(i){ return 'assets/activities/a' + String(i).padStart(3,'0') + '.jpg'; }
 function renderGallery(){
   const step = 60;
@@ -317,22 +317,39 @@ function renderGallery(){
   galleryShown = end;
   $('#galleryMore').style.display = galleryShown >= ACTIVITY_COUNT ? 'none' : '';
 }
-function openLightbox(i){
+const CERT_COUNT = 55;
+function certSrc(i){ return 'assets/certificates/c' + String(i).padStart(3,'0') + '.jpg'; }
+let certShown = false;
+function renderCerts(){
+  if (certShown) return; certShown = true;
+  let html = '';
+  for (let i = 1; i <= CERT_COUNT; i++)
+    html += `<button class="gallery-item" type="button" data-i="${i}"><img src="${certSrc(i)}" alt="Certificate of appreciation" loading="lazy"></button>`;
+  $('#certGallery').innerHTML = html;
+}
+window.loadCertOnce = renderCerts;
+$('#certGallery').addEventListener('click', e => {
+  const b = e.target.closest('.gallery-item');
+  if (b) openLightbox(+b.dataset.i, 'certificates');
+});
+function openLightbox(i, mode){
+  lbMode = mode || lbMode;
+  const total = lbMode === 'certificates' ? CERT_COUNT : ACTIVITY_COUNT;
   lbIndex = i;
-  $('#lbImg').src = activitySrc(i);
-  $('#lbCount').textContent = i + ' / ' + ACTIVITY_COUNT;
+  $('#lbImg').src = lbMode === 'certificates' ? certSrc(i) : activitySrc(i);
+  $('#lbCount').textContent = i + ' / ' + total;
   $('#lightbox').hidden = false;
   document.body.style.overflow = 'hidden';
 }
 function closeLightbox(){ $('#lightbox').hidden = true; document.body.style.overflow = ''; }
 $('#gallery').addEventListener('click', e => {
   const b = e.target.closest('.gallery-item');
-  if (b) openLightbox(+b.dataset.i);
+  if (b) openLightbox(+b.dataset.i, 'activities');
 });
 $('#galleryMore').addEventListener('click', renderGallery);
 $('#lbClose').addEventListener('click', closeLightbox);
-$('#lbPrev').addEventListener('click', () => openLightbox(lbIndex > 1 ? lbIndex - 1 : ACTIVITY_COUNT));
-$('#lbNext').addEventListener('click', () => openLightbox(lbIndex < ACTIVITY_COUNT ? lbIndex + 1 : 1));
+$('#lbPrev').addEventListener('click', () => openLightbox(lbIndex > 1 ? lbIndex - 1 : (lbMode==='certificates'?CERT_COUNT:ACTIVITY_COUNT)));
+$('#lbNext').addEventListener('click', () => openLightbox(lbIndex < (lbMode==='certificates'?CERT_COUNT:ACTIVITY_COUNT) ? lbIndex + 1 : 1));
 $('#lightbox').addEventListener('click', e => { if (e.target.id === 'lightbox') closeLightbox(); });
 document.addEventListener('keydown', e => {
   if ($('#lightbox').hidden) return;
