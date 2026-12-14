@@ -141,3 +141,6 @@ html[dir="ltr"] .course-year:not([open]) summary::after{transform:rotate(90deg)}
 @media (max-width:760px){.hero-chips{justify-content:center}}
 
 @media (max-width:760px){.logo-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem}.logo-card{min-height:96px;padding:.6rem .35rem;gap:.35rem}.logo-card img{max-height:44px}.logo-card figcaption{font-size:.68rem;line-height:1.4}}
+
+.logo-card{margin:0;width:100%}
+@media (max-width:760px){.logo-card{border-radius:12px}}
