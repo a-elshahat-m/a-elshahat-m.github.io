@@ -154,3 +154,8 @@ html,body{overflow-x:hidden}
   .logo-card img{max-width:96%;max-height:48px}
   .nav{flex-wrap:wrap}
 }
+
+.stats{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:1.1rem .6rem;gap:1rem .4rem}
+.stat{background:transparent;border:none;border-radius:0;padding:.2rem .3rem;text-align:center;align-items:center;justify-content:flex-start}
+.stat strong,.stat span{text-align:center}
+@media (max-width:760px){.stats{grid-template-columns:repeat(3,1fr)}}
