@@ -1,7 +1,7 @@
 'use strict';
 const I18N = {
   ar: {
-    brand:'م. أحمد الشحات', navJourney:'المسيرة المهنية', navAccreditations:'الاعتمادات',
+    brand:'م. أحمد الشحات', navJourney:'المسيرة الأكاديمية والمهنية', navAccreditations:'الاعتمادات',
     navResearch:'الأبحاث العلمية المنشورة', navAbout:'نبذة عني', navEntities:'جهات درّبت لديها',
     navCourses:'الدورات', navActivities:'نشاطات تدريبية', navServices:'خدماتي', servicesTitle:'خدماتي', servicesLead:'برامج تدريبية واستشارية مصممة لاحتياجات الجهات الحكومية والمؤسسات والشركات، حضوريًا أو عن بُعد، بخبرة تتجاوز ١٧ عامًا وأكثر من ٣٠٠ دورة منفذة.', servicesCta:'تواصل لطلب برنامج تدريبي', navCertificates:'شهادات التكريم', navTestimonials:'تقييمات المتدربين', testimonialsTitle:'تقييمات المتدربين', testimonialsLead:'تقييمات كتبها المتدربون في استمارات تقييم الدورات التي نفّذتها لدى جهات حكومية ومؤسسات وشركات، مرتبة من الأحدث إلى الأقدم.', showMoreTestimonials:'عرض المزيد من التقييمات', traineeLabel:'متدرب', instructorScore:'تقييم المحاضر', certTitle:'شهادات التقدير والتكريم', certLead:'شهادات التقدير والتكريم التي حصلت عليها من الجهات الحكومية والمؤسسات والشركات التي درّبت لديها.', certEmpty:'سيتم إضافة صور الشهادات هنا قريبًا.', navBooks:'المؤلفات', navContact:'تواصل', navVideos:'فيديوهات', videosTitle:'فيديوهات تعليمية', videosLead:'فيديوهات تدريبية قصيرة من قناتي على يوتيوب Learn-2-Be، تبدأ بكورس «الأمان الرقمي للصغار» للأعمار من ٧ إلى ١٤ عامًا.', playlistBtn:'قائمة تشغيل الكورس على يوتيوب', channelBtn:'قناة Learn-2-Be على يوتيوب', watchBtn:'شاهد على يوتيوب',
     heroEyebrow:'خبير تدريب مستقل', fieldsTitle:'مجالات التدريب',
@@ -26,7 +26,7 @@ const I18N = {
     booksTitle:'المؤلفات',
     booksLead:'سبعة كتب في الذكاء الاصطناعي وإدارة المشاريع والإنتاجية والتفكير الإبداعي، متاحة على أمازون.',
     amazonBtn:'على أمازون',
-    journeyTitle:'المسيرة المهنية',
+    journeyTitle:'المسيرة الأكاديمية والمهنية',
     eduTitle:'التعليم والمسار المهني', accTitle:'الاعتمادات',
     researchTitle:'الأبحاث العلمية المنشورة', cpdTitle:'تطوير مهني حديث (٢٠٢٦)',
     contactTitle:'تواصل',
@@ -35,7 +35,7 @@ const I18N = {
     footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل', themeToDark:'تفعيل الوضع الليلي', themeToLight:'تفعيل الوضع النهاري', themeDarkTitle:'الوضع الليلي', themeLightTitle:'الوضع النهاري', socialLinkedin:'حساب لينكدإن', socialYoutube:'قناة يوتيوب Learn-2-Be', socialFacebook:'صفحة فيسبوك Learn to be', featuredTitle:'ماذا قال المتدربون؟', viewAllTestimonials:'عرض كل التقييمات (١٧٤)', statTestimonials:'تقييم متدرب موثق', statsTitle:'مسيرة بالأرقام'
   },
   en: {
-    brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
+    brand:'Engr. Ahmed El-Shahat', navJourney:'Academic & Professional Journey', navAccreditations:'Accreditations',
     navResearch:'Published Scientific Research', navAbout:'About Me', homeBtn:'⌂ Home', contactFab:'✉ Contact', navEntities:'Organizations',
     navCourses:'Courses', navActivities:'Training Activities', navServices:'Services', servicesTitle:'My Services', servicesLead:'Training and consulting programmes tailored to government bodies, institutions and companies, in person or remotely, with over 17 years of experience and more than 300 courses delivered.', servicesCta:'Contact me to request a programme', navCertificates:'Certificates', navTestimonials:'Trainee Testimonials', testimonialsTitle:'Trainee Testimonials', testimonialsLead:'Evaluations written by trainees on the course evaluation forms for programmes I delivered for government bodies, institutions and companies, ordered from newest to oldest.', showMoreTestimonials:'Show more testimonials', traineeLabel:'Trainee', instructorScore:'Instructor rating', certTitle:'Certificates of Appreciation', certLead:'Certificates of appreciation and recognition I have received from the government bodies, institutions and companies I have trained for.', certEmpty:'Certificate photos will be added here soon.', navBooks:'Books', navContact:'Contact', navVideos:'Videos', videosTitle:'Educational Videos', videosLead:'Short training videos from my YouTube channel Learn-2-Be, starting with the “Digital Safety for Kids” course for ages 7 to 14.', playlistBtn:'Course playlist on YouTube', channelBtn:'Learn-2-Be channel on YouTube', watchBtn:'Watch on YouTube',
     heroEyebrow:'Freelance Training Expert', fieldsTitle:'Training Fields',
@@ -60,7 +60,7 @@ const I18N = {
     booksTitle:'Books',
     booksLead:'Seven books on artificial intelligence, project management, productivity and creative thinking, available on Amazon.',
     amazonBtn:'View on Amazon',
-    journeyTitle:'Professional Journey',
+    journeyTitle:'Academic & Professional Journey',
     eduTitle:'Education & Career Path', accTitle:'Accreditations',
     researchTitle:'Published International Research', cpdTitle:'Recent Professional Development (2026)',
     contactTitle:'Contact',
