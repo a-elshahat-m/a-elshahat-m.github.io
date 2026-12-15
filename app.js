@@ -32,7 +32,7 @@ const I18N = {
     contactTitle:'تواصل',
     contactLead:'لطلبات التدريب والاستشارات والمحاضرات، يسعدني تواصلكم عبر البريد الإلكتروني أو لينكدإن.',
     emailLabel:'البريد الإلكتروني',
-    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل', visitsLabel:'زيارات الموقع', themeToDark:'تفعيل الوضع الليلي', themeToLight:'تفعيل الوضع النهاري', themeDarkTitle:'الوضع الليلي', themeLightTitle:'الوضع النهاري', featuredTitle:'ماذا قال المتدربون؟', viewAllTestimonials:'عرض كل التقييمات (١٧٤)', statTestimonials:'تقييم متدرب موثق', statsTitle:'مسيرة بالأرقام'
+    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل', themeToDark:'تفعيل الوضع الليلي', themeToLight:'تفعيل الوضع النهاري', themeDarkTitle:'الوضع الليلي', themeLightTitle:'الوضع النهاري', featuredTitle:'ماذا قال المتدربون؟', viewAllTestimonials:'عرض كل التقييمات (١٧٤)', statTestimonials:'تقييم متدرب موثق', statsTitle:'مسيرة بالأرقام'
   },
   en: {
     brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
@@ -66,7 +66,7 @@ const I18N = {
     contactTitle:'Contact',
     contactLead:'For training, consultancy and lecture requests, I would be pleased to hear from you by email or LinkedIn.',
     emailLabel:'Email',
-    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert', visitsLabel:'Site visits', themeToDark:'Switch to dark mode', themeToLight:'Switch to light mode', themeDarkTitle:'Dark mode', themeLightTitle:'Light mode', featuredTitle:'What Trainees Said', viewAllTestimonials:'View all testimonials (174)', statTestimonials:'Documented Trainee Testimonials', statsTitle:'Journey in Numbers'
+    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert', themeToDark:'Switch to dark mode', themeToLight:'Switch to light mode', themeDarkTitle:'Dark mode', themeLightTitle:'Light mode', featuredTitle:'What Trainees Said', viewAllTestimonials:'View all testimonials (174)', statTestimonials:'Documented Trainee Testimonials', statsTitle:'Journey in Numbers'
   }
 };
 
