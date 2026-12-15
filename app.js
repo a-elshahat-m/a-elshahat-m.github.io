@@ -580,7 +580,31 @@ $('#galleryMore').addEventListener('click', renderGallery);
 $('#lbClose').addEventListener('click', closeLightbox);
 $('#lbPrev').addEventListener('click', () => openLightbox(lbIndex > 1 ? lbIndex - 1 : (lbMode==='certificates'?CERT_COUNT:ACTIVITY_COUNT)));
 $('#lbNext').addEventListener('click', () => openLightbox(lbIndex < (lbMode==='certificates'?CERT_COUNT:ACTIVITY_COUNT) ? lbIndex + 1 : 1));
-$('#lightbox').addEventListener('click', e => { if (e.target.id === 'lightbox') closeLightbox(); });
+let lbTouchX = null, lbTouchY = null, lbSwipedAt = 0;
+$('#lightbox').addEventListener('touchstart', e => {
+  if (e.touches.length !== 1) { lbTouchX = null; return; }
+  lbTouchX = e.touches[0].clientX; lbTouchY = e.touches[0].clientY;
+}, {passive:true});
+$('#lightbox').addEventListener('touchmove', e => {
+  if (lbTouchX === null || e.touches.length !== 1) return;
+  const dx = e.touches[0].clientX - lbTouchX, dy = e.touches[0].clientY - lbTouchY;
+  if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) e.preventDefault();
+}, {passive:false});
+$('#lightbox').addEventListener('touchend', e => {
+  if (lbTouchX === null || !e.changedTouches.length) return;
+  const dx = e.changedTouches[0].clientX - lbTouchX, dy = e.changedTouches[0].clientY - lbTouchY;
+  lbTouchX = lbTouchY = null;
+  if (Math.abs(dx) < 40 || Math.abs(dx) <= Math.abs(dy)) return;
+  lbSwipedAt = Date.now();
+  const rtl = document.documentElement.dir === 'rtl';
+  const goNext = rtl ? dx > 0 : dx < 0;
+  const total = lbMode === 'certificates' ? CERT_COUNT : ACTIVITY_COUNT;
+  openLightbox(goNext ? (lbIndex < total ? lbIndex + 1 : 1) : (lbIndex > 1 ? lbIndex - 1 : total));
+}, {passive:true});
+$('#lightbox').addEventListener('click', e => {
+  if (Date.now() - lbSwipedAt < 400) { e.stopPropagation(); e.preventDefault(); return; }
+  if (e.target.id === 'lightbox') closeLightbox();
+}, true);
 document.addEventListener('keydown', e => {
   if ($('#lightbox').hidden) return;
   if (e.key === 'Escape') closeLightbox();
