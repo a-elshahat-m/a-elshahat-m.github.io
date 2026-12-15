@@ -79,6 +79,10 @@ html[dir="ltr"] .course-year:not([open]) summary::after{transform:rotate(90deg)}
 .book-body h3{margin:0;color:var(--navy);font-size:1.08rem;line-height:1.6}
 .book-meta{color:var(--teal-dark);font-weight:700;font-size:.85rem;margin:0}
 .book-desc{color:var(--muted);font-size:.9rem;line-height:1.85;margin:0;flex:1;text-align:start}
+.book-desc.clamped{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.book-desc-toggle{align-self:flex-start;background:none;border:none;padding:.15rem 0;margin:0;color:var(--teal);font:inherit;font-size:.88rem;font-weight:800;cursor:pointer;text-align:start}
+.book-desc-toggle:hover{color:var(--teal-dark);text-decoration:underline}
+.book-desc-toggle:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:4px}
 .book-link{align-self:flex-start;margin-top:.6rem;background:var(--navy);color:#fff;text-decoration:none;
   font-weight:800;border-radius:999px;padding:.45rem 1.3rem}
 .book-link:hover{background:var(--teal)}
@@ -262,6 +266,8 @@ html[data-theme="dark"] .contact-card{background:var(--card)}
 html[data-theme="dark"] .book-cover{background:linear-gradient(160deg,#14334f,#0f2a44)}
 html[data-theme="dark"] .book-link{background:var(--teal)}
 html[data-theme="dark"] .book-link:hover{background:var(--teal-dark);color:#06263f}
+html[data-theme="dark"] .book-desc-toggle{color:var(--lime)}
+html[data-theme="dark"] .book-desc-toggle:hover{color:#7fd4ff}
 html[data-theme="dark"] .timeline::before{background:#24507a}
 html[data-theme="dark"] .timeline li::before{border-color:#0b2238;box-shadow:0 0 0 2px #24507a}
 html[data-theme="dark"] .gallery-item{background:#14334f}

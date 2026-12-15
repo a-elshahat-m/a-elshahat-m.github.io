@@ -22,7 +22,7 @@ const I18N = {
     courseCount:(n)=>`${n} دورة`,
     activitiesTitle:'نشاطات تدريبية',
     activitiesLead:'صور من الدورات والبرامج التدريبية التي نفّذتها لدى جهات حكومية ومؤسسات وشركات.',
-    showMore:'عرض المزيد من الصور',
+    showMore:'عرض المزيد من الصور', descMore:'عرض المزيد', descLess:'عرض أقل',
     booksTitle:'المؤلفات',
     booksLead:'سبعة كتب في الذكاء الاصطناعي وإدارة المشاريع والإنتاجية والتفكير الإبداعي، متاحة على أمازون.',
     amazonBtn:'على أمازون',
@@ -56,7 +56,7 @@ const I18N = {
     courseCount:(n)=>`${n} دورة`,
     activitiesTitle:'Training Activities',
     activitiesLead:'Photos from training courses and programs I have delivered for government bodies, institutions and companies.',
-    showMore:'Show more photos',
+    showMore:'Show more photos', descMore:'Show more', descLess:'Show less',
     booksTitle:'Books',
     booksLead:'Seven books on artificial intelligence, project management, productivity and creative thinking, available on Amazon.',
     amazonBtn:'View on Amazon',
@@ -186,14 +186,14 @@ const BOOKS = [
        d:'Real management for the distinguished leader: an integrated view connecting the facets of administrative work.'}},
   {cover:'assets/books/B0C8GVQVKQ.jpg', url:'https://www.amazon.com/dp/B0C8GVQVKQ',
    ar:{t:'Excel Masters — الدوال والصيغ', m:'العربية · أمازون',
-       d:'إتقان دوال وصيغ إكسل من الأساسيات إلى الاحتراف، بأمثلة عملية من بيئة العمل.'},
+       d:'مجموعة مختارة من الأمثلة العملية للمستوى المتوسط فأعلى، تطبّق مجموعة كبيرة من المعادلات والصيغ والدوال الرياضية وتفسّر خطوة بخطوة كيفية تنفيذها على أمثلة واقعية، لا شرح الدالة فقط. وتتوزع الأمثلة على محاور منها: دوال البحث واستخراج البيانات (VLOOKUP وHLOOKUP وXLOOKUP وINDEX وMATCH وLOOKUP)، ودوال الوقت والتاريخ (١٨ دالة)، ودوال الحساب والعدّ (COUNT وCOUNTIF وCOUNTIFS وSUMIF وSUBTOTAL وAGGREGATE)، والقيم الفريدة والمكررة (UNIQUE وFILTER)، ودوال النصوص (TRIM وTEXT وLEFT وLOWER وUPPER وPROPER)، فضلًا عن الترتيب والتقريب والتنسيق الشرطي والمخططات الشريطية داخل الخلية (REPT) وتنبيهات انتهاء الصلاحية وحساب فرق الحضور والانصراف وغيرها.'},
    en:{t:'Excel Masters — Functions & Formulas', m:'Arabic · Amazon',
-       d:'Mastering Excel functions and formulas from basics to professional level, with practical workplace examples.'}},
+       d:'A selected set of practical examples for intermediate level and above, applying a large range of equations, formulas and mathematical functions and explaining step by step how to implement them on real-life examples, not merely explaining the function. The examples span several areas, including: lookup and data-extraction functions (VLOOKUP, HLOOKUP, XLOOKUP, INDEX, MATCH and LOOKUP); date and time functions (18 functions); calculation and counting functions (COUNT, COUNTIF, COUNTIFS, SUMIF, SUBTOTAL and AGGREGATE); unique and duplicate values (UNIQUE and FILTER); text functions (TRIM, TEXT, LEFT, LOWER, UPPER and PROPER); as well as sorting, rounding, conditional formatting, in-cell bar charts (REPT), expiry alerts, calculating attendance and departure time differences, and more.'}},
   {cover:'assets/books/B0C8GWRST2.jpg', url:'https://www.amazon.com/dp/B0C8GWRST2',
    ar:{t:'إنتاجية بلا حدود', m:'العربية · أمازون',
-       d:'تطوير وتعزيز إنتاجية الأفراد: ممارسات واستراتيجيات وتقنيات وأمثلة عملية.'},
+       d:'يوضح الكتاب الكثير من الأساليب والتقنيات والممارسات والأمثلة العملية التي تضمن زيادة إنتاجية الأفراد وتعزز أداء المهام الخاصة بهم، خاصة في هذا العالم المتسارع حيث يكون الوقت جوهرياً ولذا، فإن تعظيم الإنتاجية وتعزيزها أصبح جانباً حاسماً للنجاح الشخصي والمهني. يوفر الكتاب مجموعة شاملة من أفضل المحفزات العملية لزيادة وتعزيز الإنتاجية من خلال استراتيجيات قابلة للتنفيذ في عدة محاور رئيسية منها: الأهداف الذكية، تحديد الأولويات، تصنيف المهام، إدارة الوقت، بيئة العمل المحفزة، التركيز الكامل، المسؤولية العملية والحياة الشخصية والتوازن المطلوب بينهما.'},
    en:{t:'إنتاجية بلا حدود (Productivity Without Limits)', m:'Arabic · Amazon',
-       d:'Developing and enhancing individual productivity: practices, strategies, techniques and practical examples.'}}
+       d:'The book presents many methods, techniques, practices and practical examples that increase individual productivity and enhance task performance, especially in today\'s fast-paced world where time is essential; maximising and enhancing productivity has therefore become a decisive factor in personal and professional success. It offers a comprehensive set of practical motivators for raising and enhancing productivity through actionable strategies across several main axes, including: smart goals, prioritisation, task classification, time management, a motivating work environment, full focus, and practical responsibility, personal life and the balance required between them.'}}
 ];
 
 const TIMELINE = [
@@ -461,16 +461,20 @@ function renderStatic(){
   $('#logoGrid').innerHTML = LOGOS.map(l => l.text
     ? `<figure class="logo-card"><span class="logo-text">${esc(l[lang])}</span></figure>`
     : `<figure class="logo-card"><img src="${l.img}" alt="${esc(l[lang])}" loading="lazy"><figcaption>${esc(l[lang])}</figcaption></figure>`).join('');
-  $('#bookGrid').innerHTML = BOOKS.map(b => `
+  $('#bookGrid').innerHTML = BOOKS.map((b,i) => {
+    const longDesc = b[lang].d.length > 180;
+    return `
     <article class="book-card">
       <div class="book-cover"><img src="${b.cover}" alt="${esc(b[lang].t)}" loading="lazy"></div>
       <div class="book-body">
         <h3>${esc(b[lang].t)}</h3>
         <p class="book-meta">${esc(b[lang].m)}</p>
-        <p class="book-desc">${esc(b[lang].d)}</p>
+        <p class="book-desc${longDesc ? ' clamped' : ''}" id="bookDesc${i}">${esc(b[lang].d)}</p>
+        ${longDesc ? `<button type="button" class="book-desc-toggle" aria-expanded="false" aria-controls="bookDesc${i}">${I18N[lang].descMore}</button>` : ''}
         <a class="book-link" href="${b.url}" target="_blank" rel="noopener">${I18N[lang].amazonBtn}</a>
       </div>
-    </article>`).join('');
+    </article>`;
+  }).join('');
   $('#timeline').innerHTML = TIMELINE.map(x => `
     <li><div class="when">${esc(x.when)}</div><div class="what">${esc(x[lang].w)}</div><div class="where">${esc(x[lang].wh)}</div></li>`).join('');
   $('#accreditationsList').innerHTML = ACCREDITATIONS.map(x => `<li>${esc(x[lang])}</li>`).join('');
@@ -479,6 +483,17 @@ function renderStatic(){
   $('#cpd').innerHTML = CPD.map(x => `<li dir="ltr" style="text-align:start">${esc(x)}</li>`).join('');
 }
 
+
+$('#bookGrid').addEventListener('click', e => {
+  const btn = e.target.closest('.book-desc-toggle');
+  if (!btn) return;
+  const desc = document.getElementById(btn.getAttribute('aria-controls'));
+  if (!desc) return;
+  const expanded = btn.getAttribute('aria-expanded') === 'true';
+  desc.classList.toggle('clamped', expanded);
+  btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+  btn.textContent = expanded ? I18N[lang].descMore : I18N[lang].descLess;
+});
 
 function currentTheme(){ return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'; }
 function updateThemeBtn(){
