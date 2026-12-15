@@ -294,3 +294,14 @@ html[data-theme="dark"] ::selection{background:var(--teal);color:#fff}
   .featured-quote{font-size:.88rem;line-height:1.75}
 }
 html[data-theme="dark"] .featured-card h4{color:#eaf3fc}
+
+/* ===== Training field groups (hero) ===== */
+.field-groups{display:flex;flex-direction:column;gap:.85rem;margin:.6rem 0 1.2rem;text-align:start}
+.field-group{border-inline-start:4px solid var(--lime);padding-inline-start:.9rem}
+.field-group h3{margin:0;color:#fff;font-size:1.02rem;font-weight:900;line-height:1.5}
+.field-group p{margin:.1rem 0 0;color:#cfe4f7;font-size:.95rem;line-height:1.75}
+@media (max-width:760px){
+  .field-groups{gap:.7rem}
+  .field-group h3{font-size:.96rem}
+  .field-group p{font-size:.88rem}
+}

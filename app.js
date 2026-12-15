@@ -69,8 +69,16 @@ const I18N = {
 };
 
 const EXPERTISE = {
-  ar:['الذكاء الاصطناعي','النظم الخبيرة','الابتكار التقني','إدارة مشاريع تقنية المعلومات','البيانات الضخمة','التقارير ولوحات المؤشرات','التحول الرقمي','القيادات المهنية','إدارة المكاتب'],
-  en:['Artificial Intelligence','Expert Systems','Technology Innovation','IT Project Management','Big Data','Reporting & Dashboards','Digital Transformation','Professional Leadership','Office Management']
+  ar:[
+    {t:'التقنية والذكاء', items:['الذكاء الاصطناعي','النظم الخبيرة','الابتكار التقني','التحول الرقمي']},
+    {t:'البيانات والمشاريع', items:['البيانات الضخمة','التقارير ولوحات المؤشرات','إدارة مشاريع تقنية المعلومات']},
+    {t:'القيادة والإدارة', items:['القيادات المهنية','إدارة المكاتب']}
+  ],
+  en:[
+    {t:'Technology & Intelligence', items:['Artificial Intelligence','Expert Systems','Technology Innovation','Digital Transformation']},
+    {t:'Data & Projects', items:['Big Data','Reporting & Dashboards','IT Project Management']},
+    {t:'Leadership & Management', items:['Professional Leadership','Office Management']}
+  ]
 };
 
 const LOGOS = [
@@ -342,7 +350,7 @@ function renderVideos(){
 function renderStatic(){
   renderServices();
   renderVideos();
-  $('#expertiseChips').innerHTML = EXPERTISE[lang].map(x => `<li>${esc(x)}</li>`).join('');
+  $('#expertiseChips').innerHTML = EXPERTISE[lang].map(g => `<div class="field-group"><h3>${esc(g.t)}</h3><p>${g.items.map(esc).join(' · ')}</p></div>`).join('');
   $('#logoGrid').innerHTML = LOGOS.map(l => l.text
     ? `<figure class="logo-card"><span class="logo-text">${esc(l[lang])}</span></figure>`
     : `<figure class="logo-card"><img src="${l.img}" alt="${esc(l[lang])}" loading="lazy"><figcaption>${esc(l[lang])}</figcaption></figure>`).join('');
