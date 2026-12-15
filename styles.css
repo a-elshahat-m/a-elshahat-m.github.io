@@ -235,6 +235,19 @@ html[data-theme="dark"] .service-examples strong{color:var(--lime)}
 .theme-btn{border:1.5px solid var(--lime);background:transparent;color:var(--lime);border-radius:999px;
   min-width:44px;min-height:44px;padding:.3rem .7rem;font:inherit;font-size:1.05rem;line-height:1;cursor:pointer}
 .theme-btn:hover{background:var(--lime);color:var(--navy)}
+.social-icons{display:flex;align-items:center;gap:.35rem}
+.social-icon{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border:1.5px solid rgba(76,195,255,.55);border-radius:50%;color:#dbe9f7;text-decoration:none;flex:none}
+.social-icon svg{width:18px;height:18px;fill:currentColor}
+.social-icon:hover,.social-icon:focus-visible{background:var(--lime);border-color:var(--lime);color:var(--navy)}
+.social-icon:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media (max-width:560px){
+  .nav{gap:.5rem;padding-inline:.6rem}
+  .brand span{display:none}
+  .nav-actions{gap:.4rem}
+  .social-icon{width:36px;height:36px}
+  .theme-btn{min-width:40px;min-height:40px;padding:.3rem .55rem}
+  .lang-btn{min-height:40px;padding:.3rem .7rem}
+}
 html[data-theme="dark"]{
   --ink:#e8f1f9; --muted:#a9bfd2; --bg:#081827; --card:#0f2a44; --line:#1e3f5c;
   --teal-dark:#5db9ff; color-scheme:dark;

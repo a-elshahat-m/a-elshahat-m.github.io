@@ -32,7 +32,7 @@ const I18N = {
     contactTitle:'تواصل',
     contactLead:'لطلبات التدريب والاستشارات والمحاضرات، يسعدني تواصلكم عبر البريد الإلكتروني أو لينكدإن.',
     emailLabel:'البريد الإلكتروني',
-    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل', themeToDark:'تفعيل الوضع الليلي', themeToLight:'تفعيل الوضع النهاري', themeDarkTitle:'الوضع الليلي', themeLightTitle:'الوضع النهاري', featuredTitle:'ماذا قال المتدربون؟', viewAllTestimonials:'عرض كل التقييمات (١٧٤)', statTestimonials:'تقييم متدرب موثق', statsTitle:'مسيرة بالأرقام'
+    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل', themeToDark:'تفعيل الوضع الليلي', themeToLight:'تفعيل الوضع النهاري', themeDarkTitle:'الوضع الليلي', themeLightTitle:'الوضع النهاري', socialLinkedin:'حساب لينكدإن', socialYoutube:'قناة يوتيوب Learn-2-Be', socialFacebook:'صفحة فيسبوك Learn to be', featuredTitle:'ماذا قال المتدربون؟', viewAllTestimonials:'عرض كل التقييمات (١٧٤)', statTestimonials:'تقييم متدرب موثق', statsTitle:'مسيرة بالأرقام'
   },
   en: {
     brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
@@ -66,7 +66,7 @@ const I18N = {
     contactTitle:'Contact',
     contactLead:'For training, consultancy and lecture requests, I would be pleased to hear from you by email or LinkedIn.',
     emailLabel:'Email',
-    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert', themeToDark:'Switch to dark mode', themeToLight:'Switch to light mode', themeDarkTitle:'Dark mode', themeLightTitle:'Light mode', featuredTitle:'What Trainees Said', viewAllTestimonials:'View all testimonials (174)', statTestimonials:'Documented Trainee Testimonials', statsTitle:'Journey in Numbers'
+    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert', themeToDark:'Switch to dark mode', themeToLight:'Switch to light mode', themeDarkTitle:'Dark mode', themeLightTitle:'Light mode', socialLinkedin:'LinkedIn profile', socialYoutube:'Learn-2-Be YouTube channel', socialFacebook:'Learn to be Facebook page', featuredTitle:'What Trainees Said', viewAllTestimonials:'View all testimonials (174)', statTestimonials:'Documented Trainee Testimonials', statsTitle:'Journey in Numbers'
   }
 };
 
@@ -524,6 +524,10 @@ function applyLang(next){
     const v = t[el.dataset.i18n];
     if (typeof v === 'string') el.textContent = v;
   });
+  document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+    const v = t[el.dataset.i18nAria];
+    if (typeof v === 'string') el.setAttribute('aria-label', v);
+  });
   $('#langToggle').textContent = lang === 'ar' ? 'English' : 'العربية';
   updateThemeBtn();
   renderStatic(); renderCourses(); renderFeatured(); if (certShown) renderCerts(); if (testimonialsShown) { const n = testimonialsShown; renderTestimonials(true); while (testimonialsShown < n) renderTestimonials(false); }
@@ -534,7 +538,7 @@ function applyLang(next){
 const ACTIVITY_LIST = Array.from({length:350},(_,i)=>i+1).filter(i=>i!==48&&i!==293);
 const ACTIVITY_COUNT = ACTIVITY_LIST.length;
 let galleryShown = 0, lbIndex = 0, lbMode = 'activities';
-function activitySrc(i){ return 'assets/activities/a' + String(i).padStart(3,'0') + '.jpg' + ((i===232||i===234) ? '?v=20261216p' : ''); }
+function activitySrc(i){ return 'assets/activities/a' + String(i).padStart(3,'0') + '.jpg' + ((i===232||i===234) ? '?v=20261216q' : ''); }
 function renderGallery(){
   const step = 60;
   const end = Math.min(galleryShown + step, ACTIVITY_COUNT);
