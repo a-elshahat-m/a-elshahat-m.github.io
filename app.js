@@ -325,16 +325,21 @@ function renderTestimonials(reset){
   $('#testimonialsMore').style.display = testimonialsShown >= TESTIMONIALS.length ? 'none' : '';
 }
 window.loadTestimonialsOnce = function(){ if (!testimonialsShown) renderTestimonials(false); };
-const FEATURED_TESTIMONIALS = [37, 1, null, 12, 120, 165];
+const FEATURED_TESTIMONIALS = [0, 37, 1, null, 12, 120, 165];
 function renderFeatured(){
   const ar = lang === 'ar';
   const special = ["الأرشفة الرقمية والحفظ الإلكتروني للبيانات","Digital Archiving and Electronic Data Preservation",2023,"وزارة العدل – الإمارات","UAE Ministry of Justice",null,"«لا يوجد، فالدورة ممتازة»","“Nothing to add — the course is excellent.”",null,null];
   $('#featuredGrid').innerHTML = FEATURED_TESTIMONIALS.map(i => {
     const x = i === null ? special : TESTIMONIALS[i];
-    const course = ar ? x[0] : x[1], org = ar ? x[3] : x[4], quote = ar ? x[6] : x[7];
+    const course = ar ? x[0] : x[1], org = ar ? x[3] : x[4];
+    const quote = i === 0
+      ? (ar ? 'وصف المشاركون المدرب بأنه حريص على أن يفهم الجميع وألا يشعر أحد بأنه متأخر عن البقية، بشرح واضح وبسيط وأسلوب ممتع، حتى كتب أحدهم: «فوق التقييم».' : 'Participants described the instructor as keen that everyone understands and that no one feels left behind, with clear, simple and enjoyable explanations — one simply wrote: \u2018Above evaluation.\u2019')
+      : (ar ? x[6] : x[7]);
+    const logos = i === 0 && Array.isArray(x[5]) ? `<div class="featured-logos">${x[5].map(src => `<span class="featured-logo"><img src="${src}" alt="${esc(org)}" loading="lazy"></span>`).join('')}</div>` : '';
+    const name = Array.isArray(x[9]) ? (ar ? x[9][0] : x[9][1]) : x[9];
     const year = x[2] ? ' · ' + (ar ? String(x[2]).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]) : x[2]) : '';
     const score = x[8] ? `<span class="featured-score">${ar ? String(x[8]).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]) + '٪' : x[8] + '%'} · ${I18N[lang].instructorScore}</span>` : '';
-    return `<article class="featured-card"><h4>${esc(course)}<span class="testimonial-year">${year}</span></h4><p class="featured-org">${esc(org)}</p>${score}<p class="featured-quote">${esc(quote)}</p><p class="testimonial-name">${esc(x[9] || I18N[lang].traineeLabel)}</p></article>`;
+    return `<article class="featured-card">${logos}<h4>${esc(course)}<span class="testimonial-year">${year}</span></h4><p class="featured-org">${esc(org)}</p>${score}<p class="featured-quote">${esc(quote)}</p><p class="testimonial-name">${esc(name || I18N[lang].traineeLabel)}</p></article>`;
   }).join('');
 }
 $('#testimonialsMore').addEventListener('click', () => renderTestimonials(false));
