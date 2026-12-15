@@ -9,8 +9,9 @@ const I18N = {
     heroRole:'الذكاء الاصطناعي · الابتكار التقني · النظم الخبيرة · إدارة مشاريع تقنية المعلومات · التقارير الحديثة · القيادات المهنية',
     heroLead:'أربط بين الدراسة التقنية والخبرة الإدارية لأقدّم تدريبًا عمليًا قابلًا للقياس، يحوّل الأفكار إلى مهارات تخدم مهام المتدربين ومواءمة استراتيجيات الأعمال مع استراتيجيات تقنية المعلومات الحديثة.',
     homeBtn:'⌂ الرئيسية', cvAr:'تحميل السيرة الذاتية — عربي', cvEn:'Download CV — English', heroCtaCourses:'الدورات المنفذة', heroCtaBooks:'المؤلفات',
-    statCourses:'دورة تدريبية', statUae:'جهة في الإمارات',
-    statRegion:'جهة في السعودية وعُمان والسودان وغيرها', statNat:'جنسية من المتدربين',
+    statYearsNum:'١٧', statCoursesNum:'+٣٠٠', statUaeNum:'+٦٠', statRegionNum:'+٤٠', statTestimonialsNum:'١٧٣', statBooksNum:'٧',
+    statCourses:'دورة تدريبية', statUae:'جهة إماراتية',
+    statRegion:'جهة خليجية وإقليمية',
     statYears:'عامًا في التدريب والتطوير', statBooks:'كتب منشورة',
     aboutTitle:'نبذة عني',
     aboutP1:'منذ عام ٢٠٠٩ وأنا مقيم في دولة الإمارات العربية المتحدة، وعلى مدى ١٧ عامًا في مجال التدريب والتطوير عملت مديرًا لفرع مركز تدريب ومحاضرًا في العلوم الإدارية والتقنية، وما يميّز عملي هو الربط بين الدراسة التقنية والخبرة الإدارية، وهو من أهم مقومات التطوير واستشراف المستقبل. ومنذ عام ٢٠١٧ تفرغت للعمل محاضرًا مستقلًا، فقدّمت التدريب لأكثر من ٦٠ جهة داخل الإمارات — معظمها من القطاعات الحكومية — وأكثر من ٤٠ جهة في السعودية وعُمان والسودان وغيرها، لمتدربين من نحو ٤٩ جنسية، في أكثر من ٣٠٠ دورة تدريبية، في مجالات الذكاء الاصطناعي والابتكار التقني والنظم الخبيرة وإدارة مشاريع تقنية المعلومات والبيانات الضخمة والتقارير ولوحات المؤشرات والتحول الرقمي والقيادات المهنية وإدارة المكاتب. العلوم التي أقدمها عملية وقابلة للقياس وفعّالة، تُستخلص أفكارها أثناء التدريب بما يناسب مهام المتدربين ومهاراتهم، ويواكب ذلك تأليفي سبعة كتب منشورة في الذكاء الاصطناعي وإدارة المشاريع والإنتاجية والتفكير الإبداعي، ونشر بحثين علميين في تطبيقات الهندسة الطبية الحيوية، وحصولي على اعتمادات مهنية دولية في التدريب والتقييم والقيادة الأكاديمية، بما يجعل التدريب الذي أقدمه مزيجًا من الخبرة الميدانية الطويلة والأساس العلمي والتأليف والبحث.',
@@ -31,7 +32,7 @@ const I18N = {
     contactTitle:'تواصل',
     contactLead:'لطلبات التدريب والاستشارات والمحاضرات، يسعدني تواصلكم عبر البريد الإلكتروني أو لينكدإن.',
     emailLabel:'البريد الإلكتروني',
-    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل', visitsLabel:'زيارات الموقع', themeToDark:'تفعيل الوضع الليلي', themeToLight:'تفعيل الوضع النهاري', themeDarkTitle:'الوضع الليلي', themeLightTitle:'الوضع النهاري', featuredTitle:'ماذا قال المتدربون؟', viewAllTestimonials:'عرض كل التقييمات (١٧٣)', statTestimonials:'١٧٣ تقييم متدرب موثق', statsTitle:'مسيرة بالأرقام'
+    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل', visitsLabel:'زيارات الموقع', themeToDark:'تفعيل الوضع الليلي', themeToLight:'تفعيل الوضع النهاري', themeDarkTitle:'الوضع الليلي', themeLightTitle:'الوضع النهاري', featuredTitle:'ماذا قال المتدربون؟', viewAllTestimonials:'عرض كل التقييمات (١٧٣)', statTestimonials:'تقييم متدرب موثق', statsTitle:'مسيرة بالأرقام'
   },
   en: {
     brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
@@ -42,9 +43,10 @@ const I18N = {
     heroRole:'Artificial Intelligence · Technology Innovation · Expert Systems · IT Project Management · Modern Reporting · Professional Leadership',
     heroLead:'I bridge technical study and administrative experience to deliver practical, measurable training that turns ideas into skills aligned with trainees’ tasks and with modern IT and business strategies.',
     heroCtaCourses:'Courses Delivered', heroCtaBooks:'Books',
-    statCourses:'Training courses', statUae:'Entities in the UAE',
-    statRegion:'Entities in Saudi Arabia, Oman, Sudan & beyond', statNat:'Trainee nationalities',
-    statYears:'Years in training & development', statBooks:'Published books',
+    statYearsNum:'17', statCoursesNum:'300+', statUaeNum:'60+', statRegionNum:'40+', statTestimonialsNum:'173', statBooksNum:'7',
+    statCourses:'Training Courses', statUae:'UAE Entities',
+    statRegion:'Gulf & Regional Entities',
+    statYears:'Years in Training & Development', statBooks:'Published Books',
     aboutTitle:'About Me',
     aboutP1:"I have lived in the United Arab Emirates since 2009, and over 17 years in training and development I have worked as a training-centre branch manager and a lecturer in management and technical sciences. What distinguishes my work is linking technical study with management experience, one of the most important foundations of development and foresight. Since 2017 I have worked as a freelance lecturer, delivering training to more than 60 entities in the UAE — mostly in the government sector — and more than 40 entities in Saudi Arabia, Oman, Sudan and elsewhere, to trainees of some 49 nationalities, across more than 300 training courses in artificial intelligence, technology innovation, expert systems, IT project management, big data, reporting and dashboards, digital transformation, professional leadership and office management. The subjects I teach are practical, measurable and effective, with ideas drawn out during training to suit trainees' tasks and skills. Alongside this, I have authored seven published books on artificial intelligence, project management, productivity and creative thinking, published two scientific papers on biomedical engineering applications, and earned international professional accreditations in training, assessment and academic leadership — making the training I deliver a blend of long field experience, scientific grounding, authorship and research.",
     entitiesTitle:'Organizations I Have Trained',
@@ -64,7 +66,7 @@ const I18N = {
     contactTitle:'Contact',
     contactLead:'For training, consultancy and lecture requests, I would be pleased to hear from you by email or LinkedIn.',
     emailLabel:'Email',
-    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert', visitsLabel:'Site visits', themeToDark:'Switch to dark mode', themeToLight:'Switch to light mode', themeDarkTitle:'Dark mode', themeLightTitle:'Light mode', featuredTitle:'What Trainees Said', viewAllTestimonials:'View all testimonials (173)', statTestimonials:'173 documented trainee testimonials', statsTitle:'Journey in Numbers'
+    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert', visitsLabel:'Site visits', themeToDark:'Switch to dark mode', themeToLight:'Switch to light mode', themeDarkTitle:'Dark mode', themeLightTitle:'Light mode', featuredTitle:'What Trainees Said', viewAllTestimonials:'View all testimonials (173)', statTestimonials:'Documented Trainee Testimonials', statsTitle:'Journey in Numbers'
   }
 };
 

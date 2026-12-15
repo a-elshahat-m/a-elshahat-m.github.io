@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261215l">
+<link rel="stylesheet" href="styles.css?v=20261215m">
 <style>
 .tabbar{position:sticky;top:57px;z-index:49;display:flex;gap:.45rem;overflow-x:auto;padding:.6rem .8rem;background:var(--navy);scrollbar-width:none}
 .tabbar::-webkit-scrollbar{display:none}
@@ -79,13 +79,12 @@ main .section.tab-active{display:block}
   </div>
   <h2 class="stats-title" data-i18n="statsTitle">مسيرة بالأرقام</h2>
   <div class="stats" role="list">
-    <div class="stat" role="listitem"><strong>300+</strong><span data-i18n="statCourses">دورة تدريبية</span></div>
-    <div class="stat" role="listitem"><strong>60+</strong><span data-i18n="statUae">جهة في الإمارات</span></div>
-    <div class="stat" role="listitem"><strong>40+</strong><span data-i18n="statRegion">جهة في السعودية وعُمان والسودان وغيرها</span></div>
-    <div class="stat" role="listitem"><strong>49</strong><span data-i18n="statNat">جنسية من المتدربين</span></div>
-    <div class="stat" role="listitem"><strong>17</strong><span data-i18n="statYears">عامًا في التدريب والتطوير</span></div>
-    <div class="stat" role="listitem"><strong>7</strong><span data-i18n="statBooks">كتب منشورة</span></div>
-    <div class="stats-strip" data-i18n="statTestimonials">١٧٣ تقييم متدرب موثق</div>
+    <div class="stat" role="listitem"><strong data-i18n="statYearsNum">١٧</strong><span data-i18n="statYears">عامًا في التدريب والتطوير</span></div>
+    <div class="stat" role="listitem"><strong data-i18n="statCoursesNum">+٣٠٠</strong><span data-i18n="statCourses">دورة تدريبية</span></div>
+    <div class="stat" role="listitem"><strong data-i18n="statUaeNum">+٦٠</strong><span data-i18n="statUae">جهة إماراتية</span></div>
+    <div class="stat" role="listitem"><strong data-i18n="statRegionNum">+٤٠</strong><span data-i18n="statRegion">جهة خليجية وإقليمية</span></div>
+    <div class="stat stat-featured" role="listitem"><strong data-i18n="statTestimonialsNum">١٧٣</strong><span data-i18n="statTestimonials">تقييم متدرب موثق</span></div>
+    <div class="stat" role="listitem"><strong data-i18n="statBooksNum">٧</strong><span data-i18n="statBooks">كتب منشورة</span></div>
   </div>
 </section>
 <nav class="tabbar" role="tablist" aria-label="Sections">
@@ -199,8 +198,8 @@ main .section.tab-active{display:block}
 <button id="homeBtn" type="button" data-i18n="homeBtn">⌂ الرئيسية</button>
 <button id="toTop" type="button" aria-label="Back to top">↑</button>
 <footer class="footer"><p>© <span id="year"></span> <span data-i18n="footerName">م. أحمد الشحات</span> · <span data-i18n="footerRole">خبير تدريب مستقل</span></p><p id="visitCounter" style="display:none;margin-top:.35rem;font-size:.9rem;opacity:.85">👁 <span data-i18n="visitsLabel">زيارات الموقع</span>: <strong id="visitCount">…</strong></p></footer><script>fetch("https://a-elshahat-m.goatcounter.com/counter/TOTAL.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){document.getElementById("visitCount").textContent=d.count;document.getElementById("visitCounter").style.display="block"}).catch(function(){})</script>
-<script src="data.js?v=20261215l"></script>
-<script src="app.js?v=20261215l"></script>
+<script src="data.js?v=20261215m"></script>
+<script src="app.js?v=20261215m"></script>
 <script>
 (function(){
   var ids=['about','services','journey','accreditations','research','books','entities','courses','activities','certificates','testimonials','videos','contact'];
