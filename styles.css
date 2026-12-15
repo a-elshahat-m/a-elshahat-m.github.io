@@ -305,3 +305,9 @@ html[data-theme="dark"] .featured-card h4{color:#eaf3fc}
   .field-group h3{font-size:.96rem}
   .field-group p{font-size:.88rem}
 }
+
+/* ===== Stats title ===== */
+.stats-title{max-width:1180px;margin:2.6rem auto 0;text-align:center;color:#fff;font-size:1.35rem;font-weight:900;line-height:1.5}
+.stats-title::after{content:"";display:block;width:64px;height:4px;border-radius:999px;background:var(--lime);margin:.45rem auto 0}
+.stats-title + .stats{margin-top:1.1rem}
+@media (max-width:760px){.stats-title{font-size:1.15rem;margin-top:2rem}}

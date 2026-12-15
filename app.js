@@ -31,7 +31,7 @@ const I18N = {
     contactTitle:'تواصل',
     contactLead:'لطلبات التدريب والاستشارات والمحاضرات، يسعدني تواصلكم عبر البريد الإلكتروني أو لينكدإن.',
     emailLabel:'البريد الإلكتروني',
-    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل', visitsLabel:'زيارات الموقع', themeToDark:'تفعيل الوضع الليلي', themeToLight:'تفعيل الوضع النهاري', themeDarkTitle:'الوضع الليلي', themeLightTitle:'الوضع النهاري', featuredTitle:'ماذا قال المتدربون؟', viewAllTestimonials:'عرض كل التقييمات (١٧٣)', statTestimonials:'١٧٣ تقييم متدرب موثق'
+    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل', visitsLabel:'زيارات الموقع', themeToDark:'تفعيل الوضع الليلي', themeToLight:'تفعيل الوضع النهاري', themeDarkTitle:'الوضع الليلي', themeLightTitle:'الوضع النهاري', featuredTitle:'ماذا قال المتدربون؟', viewAllTestimonials:'عرض كل التقييمات (١٧٣)', statTestimonials:'١٧٣ تقييم متدرب موثق', statsTitle:'مسيرة بالأرقام'
   },
   en: {
     brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
@@ -64,18 +64,18 @@ const I18N = {
     contactTitle:'Contact',
     contactLead:'For training, consultancy and lecture requests, I would be pleased to hear from you by email or LinkedIn.',
     emailLabel:'Email',
-    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert', visitsLabel:'Site visits', themeToDark:'Switch to dark mode', themeToLight:'Switch to light mode', themeDarkTitle:'Dark mode', themeLightTitle:'Light mode', featuredTitle:'What Trainees Said', viewAllTestimonials:'View all testimonials (173)', statTestimonials:'173 documented trainee testimonials'
+    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert', visitsLabel:'Site visits', themeToDark:'Switch to dark mode', themeToLight:'Switch to light mode', themeDarkTitle:'Dark mode', themeLightTitle:'Light mode', featuredTitle:'What Trainees Said', viewAllTestimonials:'View all testimonials (173)', statTestimonials:'173 documented trainee testimonials', statsTitle:'Journey in Numbers'
   }
 };
 
 const EXPERTISE = {
   ar:[
-    {t:'التقنية والذكاء', items:['الذكاء الاصطناعي','النظم الخبيرة','الابتكار التقني','التحول الرقمي']},
+    {t:'التقنية والذكاء الاصطناعي', items:['الذكاء الاصطناعي','النظم الخبيرة','الابتكار التقني','التحول الرقمي']},
     {t:'البيانات والمشاريع', items:['البيانات الضخمة','التقارير ولوحات المؤشرات','إدارة مشاريع تقنية المعلومات']},
     {t:'القيادة والإدارة', items:['القيادات المهنية','إدارة المكاتب']}
   ],
   en:[
-    {t:'Technology & Intelligence', items:['Artificial Intelligence','Expert Systems','Technology Innovation','Digital Transformation']},
+    {t:'Technology & Artificial Intelligence', items:['Artificial Intelligence','Expert Systems','Technology Innovation','Digital Transformation']},
     {t:'Data & Projects', items:['Big Data','Reporting & Dashboards','IT Project Management']},
     {t:'Leadership & Management', items:['Professional Leadership','Office Management']}
   ]
