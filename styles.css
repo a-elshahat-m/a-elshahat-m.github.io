@@ -135,7 +135,7 @@ html[dir="ltr"] .course-year:not([open]) summary::after{transform:rotate(90deg)}
 .section{scroll-margin-top:110px}
 .lb-count{direction:ltr}
 
-.hero-fields-title{font-size:1.05rem;font-weight:800;color:#4cc3ff;margin:1.2rem 0 .2rem}
+.hero-fields-title{font-size:1.05rem;font-weight:800;color:#4cc3ff;margin:1.2rem 0 .2rem;text-align:start}
 .hero-chips{margin:.5rem 0 1.2rem}
 .hero-chips li{background:rgba(255,255,255,.08);color:#e6eff8;border-color:rgba(255,255,255,.25)}
 @media (max-width:760px){.hero-chips{justify-content:center}}
