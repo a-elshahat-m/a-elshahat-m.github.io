@@ -369,3 +369,15 @@ html[dir="ltr"] .hero-banner-photo::after{background:linear-gradient(to left,tra
   .hero-banner .field-group p{font-size:.68rem;line-height:1.5}
   .hero .stats-title{margin-top:1.5rem}
 }
+
+/* ===== Light mode: white outside the banner, dark only in the tab bar ===== */
+html[data-theme="light"] .nav{background:rgba(255,255,255,.97);color:var(--navy);border-bottom:1px solid var(--line)}
+html[data-theme="light"] .brand{color:var(--navy)}
+html[data-theme="light"] .brand-photo{border-color:var(--teal)}
+html[data-theme="light"] .lang-btn,
+html[data-theme="light"] .theme-btn{border-color:var(--teal);color:var(--teal-dark)}
+html[data-theme="light"] .lang-btn:hover,
+html[data-theme="light"] .theme-btn:hover{background:var(--teal);color:#fff}
+html[data-theme="light"] .hero{background:#ffffff;color:var(--ink)}
+html[data-theme="light"] .stats-title{color:var(--navy)}
+html[data-theme="light"] .stats{background:#eef6fd;border:1px solid var(--line);box-shadow:0 6px 20px rgba(10,31,51,.06)}
