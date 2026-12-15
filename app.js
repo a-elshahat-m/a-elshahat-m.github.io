@@ -534,7 +534,7 @@ function applyLang(next){
 const ACTIVITY_LIST = Array.from({length:350},(_,i)=>i+1).filter(i=>i!==48&&i!==293);
 const ACTIVITY_COUNT = ACTIVITY_LIST.length;
 let galleryShown = 0, lbIndex = 0, lbMode = 'activities';
-function activitySrc(i){ return 'assets/activities/a' + String(i).padStart(3,'0') + '.jpg'; }
+function activitySrc(i){ return 'assets/activities/a' + String(i).padStart(3,'0') + '.jpg' + ((i===232||i===234) ? '?v=20261216p' : ''); }
 function renderGallery(){
   const step = 60;
   const end = Math.min(galleryShown + step, ACTIVITY_COUNT);
