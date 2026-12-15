@@ -78,7 +78,7 @@ html[dir="ltr"] .course-year:not([open]) summary::after{transform:rotate(90deg)}
 .book-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
 .book-body h3{margin:0;color:var(--navy);font-size:1.08rem;line-height:1.6}
 .book-meta{color:var(--teal-dark);font-weight:700;font-size:.85rem;margin:0}
-.book-desc{color:var(--muted);font-size:.93rem;margin:0;flex:1}
+.book-desc{color:var(--muted);font-size:.9rem;line-height:1.85;margin:0;flex:1;text-align:start}
 .book-link{align-self:flex-start;margin-top:.6rem;background:var(--navy);color:#fff;text-decoration:none;
   font-weight:800;border-radius:999px;padding:.45rem 1.3rem}
 .book-link:hover{background:var(--teal)}
