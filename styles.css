@@ -275,3 +275,22 @@ html[data-theme="dark"] .testimonial-year{color:var(--lime)}
 html[data-theme="dark"] #homeBtn{background:#0d2c49;border:1px solid rgba(76,195,255,.5)}
 html[data-theme="dark"] .footer{background:#071627}
 html[data-theme="dark"] ::selection{background:var(--teal);color:#fff}
+
+/* ===== Featured testimonials + stats strip ===== */
+.stats-strip{grid-column:1/-1;text-align:center;background:var(--lime);color:var(--navy);font-weight:900;
+  border-radius:999px;padding:.55rem 1rem;font-size:1.02rem}
+.featured-title{margin-top:2rem}
+.featured-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}
+.featured-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1rem 1.1rem;display:flex;flex-direction:column}
+.featured-card h4{margin:0;color:var(--navy);font-size:1rem;line-height:1.6}
+.featured-org{margin:.15rem 0 0;color:var(--muted);font-size:.88rem;font-weight:700}
+.featured-score{display:inline-block;align-self:flex-start;margin-top:.55rem;background:var(--teal);color:#fff;
+  font-weight:800;font-size:.82rem;border-radius:999px;padding:.15rem .8rem}
+.featured-quote{margin:.7rem 0 0;padding-top:.7rem;border-top:1px solid var(--line);line-height:1.85;flex:1}
+@media (max-width:760px){
+  .featured-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
+  .featured-card{padding:.8rem}
+  .featured-card h4{font-size:.9rem}
+  .featured-quote{font-size:.88rem;line-height:1.75}
+}
+html[data-theme="dark"] .featured-card h4{color:#eaf3fc}

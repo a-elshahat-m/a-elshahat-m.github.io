@@ -31,7 +31,7 @@ const I18N = {
     contactTitle:'تواصل',
     contactLead:'لطلبات التدريب والاستشارات والمحاضرات، يسعدني تواصلكم عبر البريد الإلكتروني أو لينكدإن.',
     emailLabel:'البريد الإلكتروني',
-    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل', visitsLabel:'زيارات الموقع', themeToDark:'تفعيل الوضع الليلي', themeToLight:'تفعيل الوضع النهاري', themeDarkTitle:'الوضع الليلي', themeLightTitle:'الوضع النهاري'
+    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل', visitsLabel:'زيارات الموقع', themeToDark:'تفعيل الوضع الليلي', themeToLight:'تفعيل الوضع النهاري', themeDarkTitle:'الوضع الليلي', themeLightTitle:'الوضع النهاري', featuredTitle:'ماذا قال المتدربون؟', viewAllTestimonials:'عرض كل التقييمات (١٧٣)', statTestimonials:'١٧٣ تقييم متدرب موثق'
   },
   en: {
     brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
@@ -64,7 +64,7 @@ const I18N = {
     contactTitle:'Contact',
     contactLead:'For training, consultancy and lecture requests, I would be pleased to hear from you by email or LinkedIn.',
     emailLabel:'Email',
-    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert', visitsLabel:'Site visits', themeToDark:'Switch to dark mode', themeToLight:'Switch to light mode', themeDarkTitle:'Dark mode', themeLightTitle:'Light mode'
+    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert', visitsLabel:'Site visits', themeToDark:'Switch to dark mode', themeToLight:'Switch to light mode', themeDarkTitle:'Dark mode', themeLightTitle:'Light mode', featuredTitle:'What Trainees Said', viewAllTestimonials:'View all testimonials (173)', statTestimonials:'173 documented trainee testimonials'
   }
 };
 
@@ -314,6 +314,18 @@ function renderTestimonials(reset){
   $('#testimonialsMore').style.display = testimonialsShown >= TESTIMONIALS.length ? 'none' : '';
 }
 window.loadTestimonialsOnce = function(){ if (!testimonialsShown) renderTestimonials(false); };
+const FEATURED_TESTIMONIALS = [36, 0, null, 11, 119, 164];
+function renderFeatured(){
+  const ar = lang === 'ar';
+  const special = ["الأرشفة الرقمية والحفظ الإلكتروني للبيانات","Digital Archiving and Electronic Data Preservation",2023,"وزارة العدل – الإمارات","UAE Ministry of Justice",null,"«لا يوجد، فالدورة ممتازة»","“Nothing to add — the course is excellent.”",null,null];
+  $('#featuredGrid').innerHTML = FEATURED_TESTIMONIALS.map(i => {
+    const x = i === null ? special : TESTIMONIALS[i];
+    const course = ar ? x[0] : x[1], org = ar ? x[3] : x[4], quote = ar ? x[6] : x[7];
+    const year = x[2] ? ' · ' + (ar ? String(x[2]).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]) : x[2]) : '';
+    const score = x[8] ? `<span class="featured-score">${ar ? String(x[8]).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]) + '٪' : x[8] + '%'} · ${I18N[lang].instructorScore}</span>` : '';
+    return `<article class="featured-card"><h4>${esc(course)}<span class="testimonial-year">${year}</span></h4><p class="featured-org">${esc(org)}</p>${score}<p class="featured-quote">${esc(quote)}</p><p class="testimonial-name">${esc(x[9] || I18N[lang].traineeLabel)}</p></article>`;
+  }).join('');
+}
 $('#testimonialsMore').addEventListener('click', () => renderTestimonials(false));
 function renderVideos(){
   const nums = lang === 'ar' ? ['١','٢','٣','٤','٥','٦','٧','٨','٩','١٠'] : ['1','2','3','4','5','6','7','8','9','10'];
@@ -384,7 +396,7 @@ function applyLang(next){
   });
   $('#langToggle').textContent = lang === 'ar' ? 'English' : 'العربية';
   updateThemeBtn();
-  renderStatic(); renderCourses(); if (certShown) renderCerts(); if (testimonialsShown) { const n = testimonialsShown; renderTestimonials(true); while (testimonialsShown < n) renderTestimonials(false); }
+  renderStatic(); renderCourses(); renderFeatured(); if (certShown) renderCerts(); if (testimonialsShown) { const n = testimonialsShown; renderTestimonials(true); while (testimonialsShown < n) renderTestimonials(false); }
   try { localStorage.setItem('site-lang', lang); } catch (e) {}
 }
 
