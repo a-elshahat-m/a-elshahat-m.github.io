@@ -8,7 +8,7 @@ const I18N = {
     heroName:'م. أحمد الشحات',
     heroRole:'الذكاء الاصطناعي · الابتكار التقني · النظم الخبيرة · إدارة مشاريع تقنية المعلومات · التقارير الحديثة · القيادات المهنية',
     heroLead:'أربط بين الدراسة التقنية والخبرة الإدارية لأقدّم تدريبًا عمليًا قابلًا للقياس، يحوّل الأفكار إلى مهارات تخدم مهام المتدربين ومواءمة استراتيجيات الأعمال مع استراتيجيات تقنية المعلومات الحديثة.',
-    homeBtn:'⌂ الرئيسية', cvAr:'تحميل السيرة الذاتية — عربي', cvEn:'Download CV — English', heroCtaCourses:'الدورات المنفذة', heroCtaBooks:'المؤلفات',
+    homeBtn:'⌂ الرئيسية', contactFab:'✉ تواصل', cvAr:'تحميل السيرة الذاتية — عربي', cvEn:'Download CV — English', heroCtaCourses:'الدورات المنفذة', heroCtaBooks:'المؤلفات',
     statYearsNum:'17', statCoursesNum:'300+', statUaeNum:'60+', statRegionNum:'40+', statTestimonialsNum:'174', statBooksNum:'7',
     statCourses:'دورة تدريبية', statUae:'جهة إماراتية',
     statRegion:'جهة خليجية وإقليمية',
@@ -36,7 +36,7 @@ const I18N = {
   },
   en: {
     brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
-    navResearch:'Published Scientific Research', navAbout:'About Me', homeBtn:'⌂ Home', navEntities:'Organizations',
+    navResearch:'Published Scientific Research', navAbout:'About Me', homeBtn:'⌂ Home', contactFab:'✉ Contact', navEntities:'Organizations',
     navCourses:'Courses', navActivities:'Training Activities', navServices:'Services', servicesTitle:'My Services', servicesLead:'Training and consulting programmes tailored to government bodies, institutions and companies, in person or remotely, with over 17 years of experience and more than 300 courses delivered.', audienceTitle:'Who do I serve?', processTitle:'How do we work together?', servicesCta:'Contact me to request a programme', navCertificates:'Certificates', navTestimonials:'Trainee Testimonials', testimonialsTitle:'Trainee Testimonials', testimonialsLead:'Evaluations written by trainees on the course evaluation forms for programmes I delivered for government bodies, institutions and companies, ordered from newest to oldest.', showMoreTestimonials:'Show more testimonials', traineeLabel:'Trainee', instructorScore:'Instructor rating', certTitle:'Certificates of Appreciation', certLead:'Certificates of appreciation and recognition I have received from the government bodies, institutions and companies I have trained for.', certEmpty:'Certificate photos will be added here soon.', navBooks:'Books', navContact:'Contact', navVideos:'Videos', videosTitle:'Educational Videos', videosLead:'Short training videos from my YouTube channel Learn-2-Be, starting with the “Digital Safety for Kids” course for ages 7 to 14.', playlistBtn:'Course playlist on YouTube', channelBtn:'Learn-2-Be channel on YouTube', watchBtn:'Watch on YouTube',
     heroEyebrow:'Freelance Training Expert', fieldsTitle:'Training Fields',
     heroName:'Engr. Ahmed El-Shahat',

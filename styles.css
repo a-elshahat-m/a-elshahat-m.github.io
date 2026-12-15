@@ -327,3 +327,10 @@ html[data-theme="dark"] .featured-logo{background:#f4f8fc;border-color:#24507a}
 
 .testimonial-logo.dual{flex-basis:124px;gap:6px}.testimonial-logo.dual img{max-width:calc(50% - 3px);max-height:56px}
 @media (max-width:520px){.testimonial-logo.dual{flex-basis:112px}}
+
+/* ===== Floating email contact (small) ===== */
+#contactFab{position:fixed;inset-inline-end:1.1rem;bottom:calc(1.1rem + 48px + .6rem + env(safe-area-inset-bottom,0px));z-index:60;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:.3rem .8rem;border-radius:999px;background:rgba(11,111,214,.94);color:#fff;text-decoration:none;font-size:.8rem;font-weight:700;line-height:1.2;box-shadow:0 4px 12px rgba(10,31,51,.25);border:1px solid rgba(76,195,255,.55)}
+#contactFab:hover{background:var(--teal-dark)}
+html[data-theme="dark"] #contactFab{background:rgba(13,44,73,.95);border-color:rgba(76,195,255,.6);color:#eaf3fc}
+html[data-theme="dark"] #contactFab:hover{background:#123a5f}
+@media (max-width:760px){#contactFab{inset-inline-end:.8rem;font-size:.78rem;padding:.28rem .7rem}}
