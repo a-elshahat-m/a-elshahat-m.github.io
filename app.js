@@ -311,7 +311,6 @@ const METHODOLOGY = {
     ],
     limitsTitle:'حدود واضحة',
     limits:'ما أقدمه: تقييم رد الفعل، وتقرير تنفيذ. ما لا أقدمه: لا أعد بقياس أثر وظيفي طويل المدى داخل البرنامج نفسه؛ قياس الأثر يحتاج ترتيبًا مسبقًا مع الجهة على مؤشرات محددة.',
-    record:'156 دورة موثقة بين 2017 و2026 في الإمارات والسعودية وعُمان والسودان وقطر، من أصل أكثر من 300 دورة.'
   },
   en:{
     eyebrow:'Work Methodology', title:'How do I design a training programme?',
@@ -336,7 +335,6 @@ const METHODOLOGY = {
     ],
     limitsTitle:'Clear Boundaries',
     limits:'What I provide: reaction evaluation and a delivery report. What I do not provide: I do not promise to measure long-term job impact within the programme itself; measuring impact requires prior arrangement with the organisation on specific indicators.',
-    record:'156 documented courses between 2017 and 2026 in the UAE, Saudi Arabia, Oman, Sudan and Qatar, out of more than 300 courses.'
   }
 };
 function renderMethodology(){
@@ -352,8 +350,7 @@ function renderMethodology(){
     <p class="method-intro">${esc(m.intro)}</p>
     ${stage(m.stages[0])}
     <div class="method-grid">${m.stages.slice(1).map(stage).join('')}</div>
-    <div class="method-limits"><strong>${esc(m.limitsTitle)}:</strong> ${esc(m.limits)}</div>
-    <p class="method-record">${esc(m.record)}</p>`;
+    <div class="method-limits"><strong>${esc(m.limitsTitle)}:</strong> ${esc(m.limits)}</div>`;
 }
 
 function renderServices(){
