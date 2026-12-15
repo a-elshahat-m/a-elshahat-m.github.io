@@ -9,7 +9,7 @@ const I18N = {
     heroRole:'الذكاء الاصطناعي · الابتكار التقني · النظم الخبيرة · إدارة مشاريع تقنية المعلومات · التقارير الحديثة · القيادات المهنية',
     heroLead:'أربط بين الدراسة التقنية والخبرة الإدارية لأقدّم تدريبًا عمليًا قابلًا للقياس، يحوّل الأفكار إلى مهارات تخدم مهام المتدربين ومواءمة استراتيجيات الأعمال مع استراتيجيات تقنية المعلومات الحديثة.',
     homeBtn:'⌂ الرئيسية', cvAr:'تحميل السيرة الذاتية — عربي', cvEn:'Download CV — English', heroCtaCourses:'الدورات المنفذة', heroCtaBooks:'المؤلفات',
-    statYearsNum:'١٧', statCoursesNum:'+٣٠٠', statUaeNum:'+٦٠', statRegionNum:'+٤٠', statTestimonialsNum:'١٧٣', statBooksNum:'٧',
+    statYearsNum:'17', statCoursesNum:'300+', statUaeNum:'60+', statRegionNum:'40+', statTestimonialsNum:'173', statBooksNum:'7',
     statCourses:'دورة تدريبية', statUae:'جهة إماراتية',
     statRegion:'جهة خليجية وإقليمية',
     statYears:'عامًا في التدريب والتطوير', statBooks:'كتب منشورة',

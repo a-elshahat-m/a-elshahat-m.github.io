@@ -312,3 +312,10 @@ html[data-theme="dark"] .featured-card h4{color:#eaf3fc}
 .stats-title::after{content:"";display:block;width:64px;height:4px;border-radius:999px;background:var(--lime);margin:.45rem 0 0}
 .stats-title + .stats{margin-top:1.1rem}
 @media (max-width:760px){.stats-title{font-size:1.15rem;margin-top:2rem}}
+
+/* ===== Stats: sky tiles with Latin numerals ===== */
+.stats{gap:.8rem}
+.stat{background:var(--lime);border:none;border-radius:14px;padding:.9rem .4rem;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;height:100%}
+.stat strong{color:var(--navy);direction:ltr;unicode-bidi:isolate}
+.stat span{color:var(--navy);font-weight:800}
+@media (max-width:760px){.stats{grid-template-columns:repeat(3,1fr);gap:.6rem}.stat{padding:.75rem .25rem}}
