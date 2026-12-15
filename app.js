@@ -325,7 +325,7 @@ function renderTestimonials(reset){
   $('#testimonialsMore').style.display = testimonialsShown >= TESTIMONIALS.length ? 'none' : '';
 }
 window.loadTestimonialsOnce = function(){ if (!testimonialsShown) renderTestimonials(false); };
-const FEATURED_TESTIMONIALS = [0, 37, 1, null, 12, 120, 165];
+const FEATURED_TESTIMONIALS = [0, 37, 1, null, 12, 120, 165, 64];
 function renderFeatured(){
   const ar = lang === 'ar';
   const special = ["الأرشفة الرقمية والحفظ الإلكتروني للبيانات","Digital Archiving and Electronic Data Preservation",2023,"وزارة العدل – الإمارات","UAE Ministry of Justice",null,"«لا يوجد، فالدورة ممتازة»","“Nothing to add — the course is excellent.”",null,null];
