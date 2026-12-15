@@ -275,13 +275,49 @@ function renderCourses(){
 
 
 const SERVICES = [
- {icon:'🤖', ar:['الذكاء الاصطناعي والنظم الخبيرة','برامج تطبيقية في توظيف أدوات الذكاء الاصطناعي التوليدي والوعي باستخدامها بمسؤولية وأمان في بيئة العمل.'], en:['AI & Expert Systems','Practical programmes on using generative AI tools and applying them responsibly and safely at work.']},
- {icon:'🚀', ar:['الابتكار التقني والتحول الرقمي','تأهيل الفرق والقيادات لقيادة مبادرات التحول الرقمي وتبني التقنيات الحديثة بثقة.'], en:['Technology Innovation & Digital Transformation','Preparing teams and leaders to lead digital transformation initiatives and adopt modern technologies with confidence.']},
- {icon:'📊', ar:['البيانات والتقارير ولوحات المؤشرات','إعداد التقارير الحديثة ولوحات المؤشرات وتحليل البيانات لدعم اتخاذ القرار.'], en:['Data, Reports & Dashboards','Modern reporting, dashboards and data analysis to support decision-making.']},
- {icon:'🗂️', ar:['إدارة مشاريع تقنية المعلومات','أدوات وأساليب عملية لتخطيط مشاريع تقنية المعلومات ومتابعتها وإنجازها.'], en:['IT Project Management','Practical tools and methods to plan, track and deliver IT projects.']},
- {icon:'👔', ar:['القيادات المهنية وإدارة المكاتب','تطوير مهارات القيادات والإداريين في الإدارة الحديثة وتنظيم العمل المؤسسي.'], en:['Professional Leadership & Office Management','Developing leaders and administrators in modern management and institutional work organisation.']},
- {icon:'🎓', ar:['تصميم البرامج وتقييم التدريب','تصميم برامج تدريبية مصممة خصيصًا لاحتياج الجهة، مع تقييم مخرجات التعلم وقياس الأثر.'], en:['Training Design & Assessment','Tailored training programme design, with learning-outcome assessment and impact measurement.']}
+ {icon:'🤖',
+  ar:{t:'الذكاء الاصطناعي والنظم الخبيرة', d:'برامج تطبيقية في توظيف أدوات الذكاء الاصطناعي التوليدي والوعي باستخدامها بمسؤولية وأمان في بيئة العمل.',
+      points:['صياغة البرومبتات وتوظيف الأدوات في مهام العمل اليومية','الوعي بالمخاطر: الخصوصية، والتحقق من المخرجات، وحدود الاعتماد على الأداة','تطبيقات عملية على مستندات وتقارير من بيئة عمل المشاركين'],
+      examples:'Artificial Intelligence (AI) for Business Professional (وزارة الدفاع، 2024) · برامج الشبكات العصبية وأنظمة الذكاء الاصطناعي في مشروع صدارة (وزارة الداخلية وأكاديمية اتصالات، 2025–2026)'},
+  en:{t:'AI & Expert Systems', d:'Practical programmes on using generative AI tools and applying them responsibly and safely at work.',
+      points:['Prompt writing and using the tools in everyday work tasks','Risk awareness: privacy, verifying outputs, and the limits of relying on the tool','Practical applications on documents and reports from the participants’ own work environment'],
+      examples:'Artificial Intelligence (AI) for Business Professional (Ministry of Defense, 2024) · Neural networks and AI systems programmes in the Sadara project (Ministry of Interior and Etisalat Academy, 2025–2026)'}},
+ {icon:'🚀',
+  ar:{t:'الابتكار التقني والتحول الرقمي', d:'تأهيل الفرق والقيادات لقيادة مبادرات التحول الرقمي وتبني التقنيات الحديثة بثقة.',
+      points:['قراءة التقنيات الناشئة وتقييم جدواها للجهة','إدارة التغيير المصاحب للتحول الرقمي','التفكير الإبداعي وحل المشكلات بأدوات عملية'],
+      examples:'Technology Integration for Business Success (دائرة المالية، أبوظبي، 2023) · Internet of Things (دائرة القضاء، أبوظبي، 2023)'},
+  en:{t:'Technology Innovation & Digital Transformation', d:'Preparing teams and leaders to lead digital transformation initiatives and adopt modern technologies with confidence.',
+      points:['Reading emerging technologies and assessing their value to the organisation','Managing the change that accompanies digital transformation','Creative thinking and problem-solving with practical tools'],
+      examples:'Technology Integration for Business Success (Department of Finance, Abu Dhabi, 2023) · Internet of Things (Judicial Department, Abu Dhabi, 2023)'}},
+ {icon:'📊',
+  ar:{t:'البيانات والتقارير ولوحات المؤشرات', d:'إعداد التقارير الحديثة ولوحات المؤشرات وتحليل البيانات لدعم اتخاذ القرار.',
+      points:['تحليل البيانات وتلخيصها في مؤشرات قابلة للمتابعة','كتابة التقارير الفنية وتصميمها وعرضها باحتراف','أدوات العروض والتقارير الحديثة ولوحات المتابعة'],
+      examples:'Data Science for Decision Makers (الهيئة الاتحادية للهوية والجنسية، 2024) · Big Data Science (هيئة رأس الخيمة للمواصلات، 2024) · مهارات كتابة التقارير الفنية وتصميمها وعرضها (بلدية الظفرة، 2024)'},
+  en:{t:'Data, Reports & Dashboards', d:'Modern reporting, dashboards and data analysis to support decision-making.',
+      points:['Analysing data and summarising it into trackable indicators','Writing, designing and presenting technical reports professionally','Modern presentation and reporting tools and follow-up dashboards'],
+      examples:'Data Science for Decision Makers (Federal Authority for Identity and Citizenship, 2024) · Big Data Science (Ras Al Khaimah Transport Authority, 2024) · Technical report writing, design and presentation skills (Al Dhafra Municipality, 2024)'}},
+ {icon:'🗂️',
+  ar:{t:'إدارة مشاريع تقنية المعلومات', d:'أدوات وأساليب عملية لتخطيط مشاريع تقنية المعلومات ومتابعتها وإنجازها.',
+      points:['تخطيط المشروع وتحديد نطاقه ومراحله ومخاطره','أدوات إدارة المشاريع ومتابعة التنفيذ والتقارير','تفاعل الإنسان والحاسوب وتجربة المستخدم في المشاريع التقنية'],
+      examples:'AI in Projects Management (بلدية الظفرة، 2024) · تحسين عمليات تطوير البرمجيات في مشروع صدارة (2026)'},
+  en:{t:'IT Project Management', d:'Practical tools and methods to plan, track and deliver IT projects.',
+      points:['Project planning and defining its scope, phases and risks','Project management tools, delivery tracking and reporting','Human–computer interaction and user experience in technical projects'],
+      examples:'AI in Projects Management (Al Dhafra Municipality, 2024) · Software development process improvement in the Sadara project (2026)'}},
+ {icon:'👔',
+  ar:{t:'القيادات المهنية وإدارة المكاتب', d:'تطوير مهارات القيادات والإداريين في الإدارة الحديثة وتنظيم العمل المؤسسي.',
+      points:['اتخاذ القرار الاستراتيجي وإدارة النزاع والتغيير','العمل الجماعي والاتيكيت والبروتوكول المؤسسي','الدعم الإداري وتنسيق التدريب وإدارة المكاتب الحديثة'],
+      examples:'Strategic Decision Making (أشغال قطر، 2024) · Office Management and Effective Administration Skills (مشروعات، السعودية، 2019)'},
+  en:{t:'Professional Leadership & Office Management', d:'Developing leaders and administrators in modern management and institutional work organisation.',
+      points:['Strategic decision-making and managing conflict and change','Teamwork, etiquette and institutional protocol','Administrative support, training coordination and modern office management'],
+      examples:'Strategic Decision Making (Ashghal, Qatar, 2024) · Office Management and Effective Administration Skills (Mashroat, Saudi Arabia, 2019)'}},
+ {icon:'🎓',
+  ar:{t:'تصميم البرامج وتقييم التدريب', d:'أصمم كل برنامج وفق منهجية العمل الموضحة أسفل هذا التبويب، ويستند تقييمه إلى اعتماد TQUK البريطاني في تقييم الإنجاز المهني (2025).', points:[], examples:''},
+  en:{t:'Training Design & Assessment', d:'I design every programme according to the work methodology set out below in this tab, and its assessment rests on the British TQUK accreditation in assessing vocational achievement (2025).', points:[], examples:''}}
 ];
+const SERVICE_LABELS = {
+  ar:{covers:'ماذا يغطي البرنامج؟', examples:'أمثلة منفذة:'},
+  en:{covers:'What does the programme cover?', examples:'Delivered examples:'}
+};
 
 const METHODOLOGY = {
   ar:{
@@ -350,7 +386,8 @@ function renderMethodology(){
 }
 
 function renderServices(){
-  $('#servicesGrid').innerHTML = SERVICES.map(s => `<article class="service-card"><div class="service-icon">${s.icon}</div><h3>${esc(s[lang][0])}</h3><p>${esc(s[lang][1])}</p></article>`).join('');
+  const L = SERVICE_LABELS[lang];
+  $('#servicesGrid').innerHTML = SERVICES.map(s => { const c = s[lang]; return `<article class="service-card"><div class="service-icon">${s.icon}</div><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p>${c.points.length ? `<p class="service-covers">${esc(L.covers)}</p><ul class="service-points">${c.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}${c.examples ? `<p class="service-examples"><strong>${esc(L.examples)}</strong> ${esc(c.examples)}</p>` : ''}</article>`; }).join('');
   renderMethodology();
 }
 

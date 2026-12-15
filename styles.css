@@ -185,6 +185,14 @@ html,body{overflow-x:hidden}
 .service-icon{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,var(--teal),var(--lime));display:grid;place-items:center;font-size:1.6rem}
 .service-card h3{color:var(--navy);margin:.8rem 0 .3rem}
 .service-card p{color:var(--muted);line-height:1.85;margin:0}
+.service-card .service-covers{color:var(--navy);font-weight:800;font-size:.92rem;margin-top:.9rem}
+.service-points{margin:.35rem 0 0;padding-inline-start:1.15rem;color:var(--muted);line-height:1.8;font-size:.94rem}
+.service-points li{margin:.15rem 0}
+.service-points li::marker{color:var(--teal)}
+.service-card .service-examples{margin-top:.85rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.84rem;line-height:1.75}
+.service-examples strong{color:var(--teal)}
+html[data-theme="dark"] .service-card .service-covers{color:#eaf3fc}
+html[data-theme="dark"] .service-examples strong{color:var(--lime)}
 
 .cert-fig{margin:0}.cert-fig figcaption{text-align:center;color:var(--muted);font-size:.82rem;margin-top:.35rem;line-height:1.5}
 
