@@ -71,12 +71,12 @@ const I18N = {
 const EXPERTISE = {
   ar:[
     {t:'التقنية والذكاء الاصطناعي', items:['الذكاء الاصطناعي','النظم الخبيرة','الابتكار التقني','التحول الرقمي']},
-    {t:'البيانات والمشاريع', items:['البيانات الضخمة','التقارير ولوحات المؤشرات','إدارة مشاريع تقنية المعلومات']},
+    {t:'البيانات وإدارة المشاريع', items:['البيانات الضخمة','التقارير ولوحات المؤشرات','إدارة مشاريع تقنية المعلومات']},
     {t:'القيادة والإدارة', items:['القيادات المهنية','إدارة المكاتب']}
   ],
   en:[
     {t:'Technology & Artificial Intelligence', items:['Artificial Intelligence','Expert Systems','Technology Innovation','Digital Transformation']},
-    {t:'Data & Projects', items:['Big Data','Reporting & Dashboards','IT Project Management']},
+    {t:'Data & Project Management', items:['Big Data','Reporting & Dashboards','IT Project Management']},
     {t:'Leadership & Management', items:['Professional Leadership','Office Management']}
   ]
 };
