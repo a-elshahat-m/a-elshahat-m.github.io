@@ -286,10 +286,81 @@ const AUDIENCE = {ar:['الجهات الحكومية','المؤسسات واله
  en:['Government bodies','Institutions & authorities','Companies','Leaders & managers','Technical & administrative teams']};
 const PROCESS = {ar:[['١. فهم الاحتياج','مناقشة أهداف الجهة والفئة المستهدفة.'],['٢. تصميم البرنامج','محتوى وتطبيقات عملية مناسبة لبيئة العمل.'],['٣. التنفيذ','حضوريًا أو عن بُعد، بتفاعل وتطبيقات.'],['٤. التقييم','قياس مخرجات التعلم ورضا المشاركين.']],
  en:[['1. Understand the need','Discuss the organisation goals and target audience.'],['2. Design the programme','Content and practical applications suited to the workplace.'],['3. Deliver','In person or remotely, interactive and hands-on.'],['4. Evaluate','Measure learning outcomes and participant satisfaction.']]};
+
+const METHODOLOGY = {
+  ar:{
+    eyebrow:'منهجية العمل', title:'كيف أصمم برنامجًا تدريبيًا؟',
+    intro:'الترتيب لا يتغير بتغير الموضوع. من لحظة الاتفاق إلى ما بعد انتهاء البرنامج، برنامج في الذكاء الاصطناعي أو إدارة المشاريع أو القيادة يمر بالمراحل نفسها، ويتغير المحتوى والأدوات بحسب مهام المتدربين وحاجة الجهة.',
+    deliverLabel:'ما تحصل عليه الجهة:',
+    stages:[
+      {n:'١', t:'تحليل الاحتياج', tag:'فهم الاحتياج', featured:true,
+       body:'لقاء مع الجهة قبل كتابة أي محتوى: الفئة المستهدفة، مهامهم اليومية، المشكلة التي دفعت إلى طلب البرنامج، والنتيجة التي تريد الجهة رؤيتها. وتحديد مستوى المشاركين ولغتهم وعددهم، فبرنامج واحد لا يصلح لمديري الإدارات وللفرق التنفيذية في الوقت نفسه.',
+       deliver:'صورة مكتوبة عن الفجوة والأهداف، يتفق عليها الطرفان قبل التصميم.'},
+      {n:'٢', t:'تصميم البرنامج',
+       body:'المحتوى يُبنى على مهام المتدربين، لا على فهرس جاهز. أهداف قابلة للقياس، وأمثلة من وثائق الجهة وتقاريرها وبياناتها بعد استبدال ما هو حساس، وتوزيع زمني وتمارين وحالات عملية، ومواد بالعربية أو الإنجليزية بحسب اللغة المتفق عليها.',
+       deliver:'محتوى تفصيلي بجلساته وتمارينه ومواد المتدرب.'},
+      {n:'٣', t:'التنفيذ',
+       body:'حضوري أو عن بُعد، بالعربية أو الإنجليزية. برامج تقنية على أسبوعين، وأخرى على أيام محددة، وبرامج على دفعات متتالية للجهة نفسها. الأمثلة تُستخلص أثناء التدريب من واقع المشاركين، وكل مفهوم يُطبق على مهمة يقومون بها فعلًا.',
+       deliver:'تطبيق عملي لكل مفهوم على مهام المشاركين أثناء الجلسة، فلا يبقى مفهوم بلا تطبيق.'},
+      {n:'٤', t:'التقييم',
+       body:'في ختام كل برنامج تُطبق استمارة تقييم من المستوى الأول، أي رد فعل المتدربين، تقيس إلمام المحاضر بالموضوع، والقدرة على توصيل المعارف، وإدارة الصف، واستخدام الأمثلة والتطبيقات، وتحفيز التفاعل، والاستجابة للأسئلة، ومهارات العرض، والأداء العام، مع مساحة لملاحظات مكتوبة.',
+       deliver:'النتائج تُرصد وتُرفع إلى الجهة.'},
+      {n:'٥', t:'بعد البرنامج',
+       body:'تقرير ختامي إلى الجهة: الأهداف، وما نُفذ، ونتائج التقييم، وملاحظات المشاركين، وتوصيات للبرنامج القادم. وحين تطلب الجهة متابعة: جلسة مراجعة بعد شهر أو شهرين، أو استبانة قصيرة لقياس ما تغير في العمل.',
+       deliver:'تقرير تنفيذ مكتوب، ومتابعة عند الطلب.'}
+    ],
+    limitsTitle:'حدود واضحة',
+    limits:'ما أقدمه: تقييم رد الفعل، وتقرير تنفيذ. ما لا أقدمه: لا أعد بقياس أثر وظيفي طويل المدى داخل البرنامج نفسه؛ قياس الأثر يحتاج ترتيبًا مسبقًا مع الجهة على مؤشرات محددة.',
+    record:'156 دورة موثقة بين 2017 و2026 في الإمارات والسعودية وعُمان والسودان وقطر، من أصل أكثر من 300 دورة.'
+  },
+  en:{
+    eyebrow:'Work Methodology', title:'How do I design a training programme?',
+    intro:'The order does not change when the topic changes. From the moment of agreement until after the programme ends, a programme in artificial intelligence, project management or leadership passes through the same stages; the content and tools change according to the trainees’ tasks and the organisation’s needs.',
+    deliverLabel:'What the organisation receives:',
+    stages:[
+      {n:'1', t:'Needs Analysis', tag:'Understanding the Need', featured:true,
+       body:'A meeting with the organisation before any content is written: the target group, their daily tasks, the problem that prompted the request for the programme, and the result the organisation wants to see. The participants’ level, language and number are also determined, because one programme cannot suit department managers and executive teams at the same time.',
+       deliver:'A written picture of the gap and the objectives, agreed by both parties before design.'},
+      {n:'2', t:'Programme Design',
+       body:'The content is built on the trainees’ tasks, not on a ready-made index. Measurable objectives, examples from the organisation’s documents, reports and data after replacing anything sensitive, a time allocation, exercises and practical cases, and materials in Arabic or English according to the agreed language.',
+       deliver:'Detailed content with its sessions, exercises and trainee materials.'},
+      {n:'3', t:'Delivery',
+       body:'In person or remotely, in Arabic or English. Technical programmes over two weeks, others over specific days, and programmes in successive cohorts for the same organisation. Examples are drawn during training from the participants’ own reality, and every concept is applied to a task they actually perform.',
+       deliver:'Practical application of every concept to the participants’ tasks during the session, so no concept remains without application.'},
+      {n:'4', t:'Evaluation',
+       body:'At the end of each programme, a Level 1 evaluation form is applied — the trainees’ reaction — measuring the lecturer’s command of the subject, ability to convey knowledge, classroom management, use of examples and applications, encouragement of interaction, responsiveness to questions, presentation skills and overall performance, with space for written comments.',
+       deliver:'The results are recorded and submitted to the organisation.'},
+      {n:'5', t:'After the Programme',
+       body:'A closing report to the organisation: the objectives, what was delivered, the evaluation results, the participants’ comments, and recommendations for the next programme. And when the organisation requests follow-up: a review session after a month or two, or a short questionnaire to measure what has changed at work.',
+       deliver:'A written delivery report, and follow-up on request.'}
+    ],
+    limitsTitle:'Clear Boundaries',
+    limits:'What I provide: reaction evaluation and a delivery report. What I do not provide: I do not promise to measure long-term job impact within the programme itself; measuring impact requires prior arrangement with the organisation on specific indicators.',
+    record:'156 documented courses between 2017 and 2026 in the UAE, Saudi Arabia, Oman, Sudan and Qatar, out of more than 300 courses.'
+  }
+};
+function renderMethodology(){
+  const m = METHODOLOGY[lang];
+  const stage = x => `<article class="method-stage${x.featured ? ' method-stage-featured' : ''}">
+      <div class="method-stage-head"><h4>${esc(x.n)} · ${esc(x.t)}</h4>${x.tag ? `<span class="method-tag">${esc(x.tag)}</span>` : ''}</div>
+      <p>${esc(x.body)}</p>
+      <p class="method-deliver"><strong>${esc(m.deliverLabel)}</strong> ${esc(x.deliver)}</p>
+    </article>`;
+  $('#methodology').innerHTML = `
+    <p class="method-eyebrow">${esc(m.eyebrow)}</p>
+    <h3 class="method-title">${esc(m.title)}</h3>
+    <p class="method-intro">${esc(m.intro)}</p>
+    ${stage(m.stages[0])}
+    <div class="method-grid">${m.stages.slice(1).map(stage).join('')}</div>
+    <div class="method-limits"><strong>${esc(m.limitsTitle)}:</strong> ${esc(m.limits)}</div>
+    <p class="method-record">${esc(m.record)}</p>`;
+}
+
 function renderServices(){
   $('#servicesGrid').innerHTML = SERVICES.map(s => `<article class="service-card"><div class="service-icon">${s.icon}</div><h3>${esc(s[lang][0])}</h3><p>${esc(s[lang][1])}</p></article>`).join('');
   $('#audienceChips').innerHTML = AUDIENCE[lang].map(x => `<span class="chip">${esc(x)}</span>`).join('');
   $('#processSteps').innerHTML = PROCESS[lang].map(x => `<div class="step"><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join('');
+  renderMethodology();
 }
 
 
