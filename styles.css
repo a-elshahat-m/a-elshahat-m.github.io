@@ -374,3 +374,21 @@ html[dir="ltr"] .hero-banner-photo::after{background:linear-gradient(to left,tra
 html[data-theme="light"] .hero{background:#ffffff;color:var(--ink)}
 html[data-theme="light"] .stats-title{color:var(--navy)}
 html[data-theme="light"] .stats{background:#eef6fd;border:1px solid var(--line);box-shadow:0 6px 20px rgba(10,31,51,.06)}
+
+/* ===== Unified stats palette + banner name contrast ===== */
+.hero-banner{color:#fff}
+.hero .hero-banner h1{color:#fff}
+.stats{background:transparent;border:none;box-shadow:none;padding:0}
+.stat,.stat-featured{background:#eaf4fd;border:1px solid #bfe0f7}
+.stat strong,.stat-featured strong{color:#0b6fd6}
+.stat span,.stat-featured span{color:#0a1f33}
+html[data-theme="light"] .stats{background:transparent;border:none;box-shadow:none}
+html[data-theme="dark"] .stats{background:transparent;border:none;box-shadow:none}
+html[data-theme="dark"] .stat,html[data-theme="dark"] .stat-featured{background:#12314f;border:1px solid rgba(76,195,255,.35)}
+html[data-theme="dark"] .stat strong,html[data-theme="dark"] .stat-featured strong{color:#4cc3ff}
+html[data-theme="dark"] .stat span,html[data-theme="dark"] .stat-featured span{color:#eaf3fc}
+
+/* Center stat content vertically and horizontally, equal boxes */
+.stats{align-items:stretch}
+.stat{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;height:100%;box-sizing:border-box}
+.stat strong,.stat span{text-align:center}
