@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>(function(){var t=null;try{t=localStorage.getItem('site-theme');}catch(e){}if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}document.documentElement.dataset.theme=t;document.documentElement.style.colorScheme=t;})();</script>
 <title>م. أحمد الشحات | Engr. Ahmed El-Shahat — خبير تدريب مستقل</title>
 <meta name="description" content="الموقع الشخصي للمهندس أحمد الشحات، خبير تدريب مستقل في الذكاء الاصطناعي والابتكار التقني وإدارة مشاريع تقنية المعلومات. أكثر من ٣٠٠ دورة، و٧ كتب، و١٧ عامًا من الخبرة.">
 <meta property="og:title" content="Engr. Ahmed El-Shahat — Freelance Training Expert">
@@ -27,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261215e">
+<link rel="stylesheet" href="styles.css?v=20261215f">
 <style>
 .tabbar{position:sticky;top:57px;z-index:49;display:flex;gap:.45rem;overflow-x:auto;padding:.6rem .8rem;background:var(--navy);scrollbar-width:none}
 .tabbar::-webkit-scrollbar{display:none}
@@ -53,7 +55,10 @@ main .section.tab-active{display:block}
 <header class="nav" id="top">
   <a class="brand" href="#top"><img class="brand-photo" src="assets/portrait.jpg" alt="" width="40" height="40"><span data-i18n="brand">م. أحمد الشحات</span></a>
   
-  <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">English</button>
+  <div class="nav-actions">
+    <button id="themeToggle" class="theme-btn" type="button" aria-label="تفعيل الوضع الليلي" title="الوضع الليلي">🌙</button>
+    <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">English</button>
+  </div>
 </header>
 
 <main>
@@ -189,8 +194,8 @@ main .section.tab-active{display:block}
 <button id="homeBtn" type="button" data-i18n="homeBtn">⌂ الرئيسية</button>
 <button id="toTop" type="button" aria-label="Back to top">↑</button>
 <footer class="footer"><p>© <span id="year"></span> <span data-i18n="footerName">م. أحمد الشحات</span> · <span data-i18n="footerRole">خبير تدريب مستقل</span></p><p id="visitCounter" style="display:none;margin-top:.35rem;font-size:.9rem;opacity:.85">👁 <span data-i18n="visitsLabel">زيارات الموقع</span>: <strong id="visitCount">…</strong></p></footer><script>fetch("https://a-elshahat-m.goatcounter.com/counter/TOTAL.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){document.getElementById("visitCount").textContent=d.count;document.getElementById("visitCounter").style.display="block"}).catch(function(){})</script>
-<script src="data.js?v=20261215e"></script>
-<script src="app.js?v=20261215e"></script>
+<script src="data.js?v=20261215f"></script>
+<script src="app.js?v=20261215f"></script>
 <script>
 (function(){
   var ids=['about','services','journey','accreditations','research','books','entities','courses','activities','certificates','testimonials','videos','contact'];

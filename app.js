@@ -31,7 +31,7 @@ const I18N = {
     contactTitle:'تواصل',
     contactLead:'لطلبات التدريب والاستشارات والمحاضرات، يسعدني تواصلكم عبر البريد الإلكتروني أو لينكدإن.',
     emailLabel:'البريد الإلكتروني',
-    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل', visitsLabel:'زيارات الموقع'
+    footerName:'م. أحمد الشحات', footerRole:'خبير تدريب مستقل', visitsLabel:'زيارات الموقع', themeToDark:'تفعيل الوضع الليلي', themeToLight:'تفعيل الوضع النهاري', themeDarkTitle:'الوضع الليلي', themeLightTitle:'الوضع النهاري'
   },
   en: {
     brand:'Engr. Ahmed El-Shahat', navJourney:'Professional Journey', navAccreditations:'Accreditations',
@@ -64,7 +64,7 @@ const I18N = {
     contactTitle:'Contact',
     contactLead:'For training, consultancy and lecture requests, I would be pleased to hear from you by email or LinkedIn.',
     emailLabel:'Email',
-    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert', visitsLabel:'Site visits'
+    footerName:'Engr. Ahmed El-Shahat', footerRole:'Freelance Training Expert', visitsLabel:'Site visits', themeToDark:'Switch to dark mode', themeToLight:'Switch to light mode', themeDarkTitle:'Dark mode', themeLightTitle:'Light mode'
   }
 };
 
@@ -352,6 +352,24 @@ function renderStatic(){
   $('#cpd').innerHTML = CPD.map(x => `<li dir="ltr" style="text-align:start">${esc(x)}</li>`).join('');
 }
 
+
+function currentTheme(){ return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'; }
+function updateThemeBtn(){
+  const btn = $('#themeToggle'); if (!btn) return;
+  const dark = currentTheme() === 'dark';
+  const t = I18N[lang] || I18N.ar;
+  btn.textContent = dark ? '☀️' : '🌙';
+  btn.setAttribute('aria-label', dark ? t.themeToLight : t.themeToDark);
+  btn.title = dark ? t.themeLightTitle : t.themeDarkTitle;
+  btn.setAttribute('aria-pressed', dark ? 'true' : 'false');
+}
+function setTheme(next, save){
+  document.documentElement.dataset.theme = next;
+  document.documentElement.style.colorScheme = next;
+  if (save) { try { localStorage.setItem('site-theme', next); } catch (e) {} }
+  updateThemeBtn();
+}
+
 function applyLang(next){
   lang = next;
   const t = I18N[lang];
@@ -365,6 +383,7 @@ function applyLang(next){
     if (typeof v === 'string') el.textContent = v;
   });
   $('#langToggle').textContent = lang === 'ar' ? 'English' : 'العربية';
+  updateThemeBtn();
   renderStatic(); renderCourses(); if (certShown) renderCerts(); if (testimonialsShown) { const n = testimonialsShown; renderTestimonials(true); while (testimonialsShown < n) renderTestimonials(false); }
   try { localStorage.setItem('site-lang', lang); } catch (e) {}
 }
@@ -428,6 +447,12 @@ document.addEventListener('keydown', e => {
 window.loadGalleryOnce=function(){ if(!galleryShown) renderGallery(); };
 
 $('#langToggle').addEventListener('click', () => applyLang(lang === 'ar' ? 'en' : 'ar'));
+$('#themeToggle').addEventListener('click', () => setTheme(currentTheme() === 'dark' ? 'light' : 'dark', true));
+if (window.matchMedia) {
+  const mq = window.matchMedia('(prefers-color-scheme: dark)');
+  const onScheme = e => { let savedTheme = null; try { savedTheme = localStorage.getItem('site-theme'); } catch (err) {} if (savedTheme !== 'dark' && savedTheme !== 'light') setTheme(e.matches ? 'dark' : 'light', false); };
+  if (mq.addEventListener) mq.addEventListener('change', onScheme);
+}
 $('#year').textContent = new Date().getFullYear();
 
 let saved = null;
