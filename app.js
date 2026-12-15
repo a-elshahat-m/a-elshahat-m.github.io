@@ -531,7 +531,8 @@ function applyLang(next){
 }
 
 
-const ACTIVITY_COUNT = 350;
+const ACTIVITY_LIST = Array.from({length:350},(_,i)=>i+1).filter(i=>i!==48);
+const ACTIVITY_COUNT = ACTIVITY_LIST.length;
 let galleryShown = 0, lbIndex = 0, lbMode = 'activities';
 function activitySrc(i){ return 'assets/activities/a' + String(i).padStart(3,'0') + '.jpg'; }
 function renderGallery(){
@@ -539,7 +540,7 @@ function renderGallery(){
   const end = Math.min(galleryShown + step, ACTIVITY_COUNT);
   let html = '';
   for (let i = galleryShown + 1; i <= end; i++)
-    html += `<button class="gallery-item" type="button" data-i="${i}"><img src="${activitySrc(i)}" alt="Training activity photo" loading="lazy"></button>`;
+    html += `<button class="gallery-item" type="button" data-i="${i}"><img src="${activitySrc(ACTIVITY_LIST[i-1])}" alt="Training activity photo" loading="lazy"></button>`;
   $('#gallery').insertAdjacentHTML('beforeend', html);
   galleryShown = end;
   $('#galleryMore').style.display = galleryShown >= ACTIVITY_COUNT ? 'none' : '';
@@ -565,7 +566,7 @@ function openLightbox(i, mode){
   lbMode = mode || lbMode;
   const total = lbMode === 'certificates' ? CERT_COUNT : ACTIVITY_COUNT;
   lbIndex = i;
-  $('#lbImg').src = lbMode === 'certificates' ? certSrc(CERT_LIST[i-1]) : activitySrc(i);
+  $('#lbImg').src = lbMode === 'certificates' ? certSrc(CERT_LIST[i-1]) : activitySrc(ACTIVITY_LIST[i-1]);
   $('#lbCount').textContent = i + ' / ' + total;
   $('#lightbox').hidden = false;
   document.body.style.overflow = 'hidden';
