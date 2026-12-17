@@ -452,7 +452,7 @@ const VIDEO_COURSES = [
       {id:'jiglPbgsc8E', dur:'5:50', thumb:'assets/ai-kids-thumb07.jpg', ar:'علّم الآلة كما تعلّم أخاك الصغير', en:'Teach the Machine Like Your Little Brother'},
       {id:'Ies6mpcrNVM', dur:'5:57', thumb:'assets/ai-kids-thumb08.jpg', ar:'ما البيانات؟', en:'What Is Data?'},
       {id:'y3jTVmoOEXg', dur:'5:57', thumb:'assets/ai-kids-thumb09.jpg', ar:'عندما تخطئ الآلة', en:'When the Machine Makes Mistakes'},
-      {id:'', dur:'5:57', thumb:'assets/ai-kids-thumb10.jpg', ar:'الأنماط الخفية', en:'Hidden Patterns'}
+      {id:'', dur:'5:57', thumb:'assets/ai-kids-thumb10.svg', ar:'الأنماط الخفية', en:'Hidden Patterns'}
     ]
   }
 ];
