@@ -462,7 +462,7 @@ const VIDEO_COURSES = [
       {id:'GjQIxboF3V0', dur:'5:56', thumb:'assets/ai-kids-thumb17.jpg', ar:'مساعد المذاكرة', en:'The Study Helper'},
       {id:'61tbHIE6rLg', dur:'5:56', thumb:'assets/ai-kids-thumb18.jpg', ar:'أصنع لعبتي الأولى', en:'I Make My First Game'},
       {id:'mL0bvZLrIIY', dur:'5:56', thumb:'assets/ai-kids-thumb19.jpg', ar:'هل تصدق كل ما يقوله؟', en:'Do You Believe Everything It Says?'},
-      {id:'', dur:'5:56', thumb:'assets/ai-kids-thumb20.jpg', ar:'الصور الكاذبة', en:'Fake Images'}
+      {id:'', dur:'5:56', thumb:'assets/ai-kids-thumb20.svg', ar:'الصور الكاذبة', en:'Fake Images'}
     ]
   }
 ];
