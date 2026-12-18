@@ -452,7 +452,17 @@ const VIDEO_COURSES = [
       {id:'jiglPbgsc8E', dur:'5:50', thumb:'assets/ai-kids-thumb07.jpg', ar:'علّم الآلة كما تعلّم أخاك الصغير', en:'Teach the Machine Like Your Little Brother'},
       {id:'Ies6mpcrNVM', dur:'5:57', thumb:'assets/ai-kids-thumb08.jpg', ar:'ما البيانات؟', en:'What Is Data?'},
       {id:'y3jTVmoOEXg', dur:'5:57', thumb:'assets/ai-kids-thumb09.jpg', ar:'عندما تخطئ الآلة', en:'When the Machine Makes Mistakes'},
-      {id:'', dur:'5:57', thumb:'assets/ai-kids-thumb10.svg', ar:'الأنماط الخفية', en:'Hidden Patterns'}
+      {id:'v_lmJaWdAzA', dur:'5:57', thumb:'assets/ai-kids-thumb10.jpg', ar:'الأنماط الخفية', en:'Hidden Patterns'},
+      {id:'cCy49jSMKa0', dur:'5:57', thumb:'assets/ai-kids-thumb11.jpg', ar:'سؤال وجواب وتوقع', en:'Question, Answer and Prediction'},
+      {id:'AmhHb_j9UOA', dur:'5:57', thumb:'assets/ai-kids-thumb12.jpg', ar:'من أين تأتي الإجابات؟', en:'Where Do the Answers Come From?'},
+      {id:'t6SBICXX8-c', dur:'5:56', thumb:'assets/ai-kids-thumb13.jpg', ar:'ارسم بكلماتك', en:'Draw with Your Words'},
+      {id:'iSxypka-nC8', dur:'5:57', thumb:'assets/ai-kids-thumb14.jpg', ar:'قصتي الأولى مع الذكاء الاصطناعي', en:'My First Story with AI'},
+      {id:'GmP165tzY6A', dur:'5:57', thumb:'assets/ai-kids-thumb15.jpg', ar:'أصوات وموسيقى من الخيال', en:'Sounds and Music from Imagination'},
+      {id:'rmeZKQpulDk', dur:'5:57', thumb:'assets/ai-kids-thumb16.jpg', ar:'مترجمي الصغير', en:'My Little Translator'},
+      {id:'GjQIxboF3V0', dur:'5:56', thumb:'assets/ai-kids-thumb17.jpg', ar:'مساعد المذاكرة', en:'The Study Helper'},
+      {id:'61tbHIE6rLg', dur:'5:56', thumb:'assets/ai-kids-thumb18.jpg', ar:'أصنع لعبتي الأولى', en:'I Make My First Game'},
+      {id:'mL0bvZLrIIY', dur:'5:56', thumb:'assets/ai-kids-thumb19.jpg', ar:'هل تصدق كل ما يقوله؟', en:'Do You Believe Everything It Says?'},
+      {id:'', dur:'5:56', thumb:'assets/ai-kids-thumb20.jpg', ar:'الصور الكاذبة', en:'Fake Images'}
     ]
   }
 ];
