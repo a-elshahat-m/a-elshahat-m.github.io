@@ -462,7 +462,17 @@ const VIDEO_COURSES = [
       {id:'GjQIxboF3V0', dur:'5:56', thumb:'assets/ai-kids-thumb17.jpg', ar:'مساعد المذاكرة', en:'The Study Helper'},
       {id:'61tbHIE6rLg', dur:'5:56', thumb:'assets/ai-kids-thumb18.jpg', ar:'أصنع لعبتي الأولى', en:'I Make My First Game'},
       {id:'mL0bvZLrIIY', dur:'5:56', thumb:'assets/ai-kids-thumb19.jpg', ar:'هل تصدق كل ما يقوله؟', en:'Do You Believe Everything It Says?'},
-      {id:'', dur:'5:56', thumb:'assets/ai-kids-thumb20.svg', ar:'الصور الكاذبة', en:'Fake Images'}
+      {id:'2M7xchksUJk', dur:'5:56', thumb:'assets/ai-kids-thumb20.svg', ar:'الصور الكاذبة', en:'Fake Images'},
+      {id:'KXDc4jI1Jgo', dur:'5:56', thumb:'assets/ai-kids-thumb21.svg', ar:'أمانتي أولًا', en:'My Honesty First'},
+      {id:'tgzp0A6NhNk', dur:'5:56', thumb:'assets/ai-kids-thumb22.svg', ar:'خصوصيتي كنز', en:'My Privacy Is a Treasure'},
+      {id:'70ufmpm6NmQ', dur:'5:56', thumb:'assets/ai-kids-thumb23.svg', ar:'التحيّز، عندما تظلم الآلة', en:'Bias: When the Machine Is Unfair'},
+      {id:'eoUrKhdslzg', dur:'5:56', thumb:'assets/ai-kids-thumb24.svg', ar:'صديق لا بديل', en:'A Friend, Not a Replacement'},
+      {id:'xf7YoIYdqFU', dur:'5:57', thumb:'assets/ai-kids-thumb25.svg', ar:'أبحث عن مشكلة حولي', en:'I Look for a Problem Around Me'},
+      {id:'3rRI7hO-gm0', dur:'5:57', thumb:'assets/ai-kids-thumb26.svg', ar:'فكرتي على الورق', en:'My Idea on Paper'},
+      {id:'mnh6711FDrY', dur:'5:56', thumb:'assets/ai-kids-thumb27.svg', ar:'أجمع أمثلتي وأدرّب نموذجي', en:'I Gather Examples and Train My Model'},
+      {id:'kJ1aDjUMvBo', dur:'5:57', thumb:'assets/ai-kids-thumb28.svg', ar:'أبني نموذجي الأول', en:'I Build My First Model'},
+      {id:'0K3BKps2M4Q', dur:'5:57', thumb:'assets/ai-kids-thumb29.svg', ar:'أختبر وأحسّن', en:'I Test and Improve'},
+      {id:'', dur:'5:57', thumb:'assets/ai-kids-thumb30.svg', ar:'أعرض مشروعي وأحتفل', en:'I Present My Project and Celebrate'}
     ]
   }
 ];
