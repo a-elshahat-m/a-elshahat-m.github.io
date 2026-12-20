@@ -428,7 +428,7 @@ const DIGITAL_SAFETY_EPISODES = [
   {id:'eklhFvnxDIw', dur:'2:26', ar:'خطة العائلة الرقمية، اتفاقنا يحمينا', en:'The Family Digital Plan'},
   {id:'2uVBxTuxoTI', dur:'2:26', ar:'ماذا أفعل إذا اخترق حسابي؟ بهدوء وسرعة تصرف', en:'What If My Account Is Hacked?'},
   {id:'GHdqzwaeCJI', dur:'2:34', ar:'أنا مواطن رقمي مسؤول، شهادة إتمام الكورس', en:'I Am a Responsible Digital Citizen'},
-  {id:'d87BC0BATPw', dur:'9:33', ar:'ملخص سريع للدورة التدريبية كاملة في ١٠ دقائق', en:'Quick Summary of the Full Course in 10 Minutes'}
+  {id:'d87BC0BATPw', dur:'9:33', badge:{ar:'ملخص',en:'Summary'}, ar:'ملخص سريع للدورة التدريبية كاملة في ١٠ دقائق', en:'Quick Summary of the Full Course in 10 Minutes'}
 ];
 
 /* Video courses: add a future course by appending one object here.
@@ -477,7 +477,8 @@ const VIDEO_COURSES = [
       {id:'mnh6711FDrY', dur:'5:56', thumb:'assets/ai-kids-thumb27.svg', ar:'أجمع أمثلتي وأدرّب نموذجي', en:'I Gather Examples and Train My Model'},
       {id:'kJ1aDjUMvBo', dur:'5:57', thumb:'assets/ai-kids-thumb28.svg', ar:'أبني نموذجي الأول', en:'I Build My First Model'},
       {id:'0K3BKps2M4Q', dur:'5:57', thumb:'assets/ai-kids-thumb29.svg', ar:'أختبر وأحسّن', en:'I Test and Improve'},
-      {id:'', dur:'5:57', thumb:'assets/ai-kids-thumb30.svg', ar:'أعرض مشروعي وأحتفل', en:'I Present My Project and Celebrate'}
+      {id:'VWvXaLjORMo', dur:'5:57', thumb:'assets/ai-kids-thumb30.svg', ar:'أعرض مشروعي وأحتفل', en:'I Present My Project and Celebrate'},
+      {id:'DndjM4hTu5Y', dur:'29:51', badge:{ar:'ملخص',en:'Summary'}, ar:'ملخص الدورة التدريبية كاملة في ٣٠ دقيقة', en:'Full Course Summary in 30 Minutes'}
     ]
   }
 ];
@@ -534,7 +535,7 @@ function renderVideos(){
       const watch = v.id ? `▶ ${L.watchBtn}` : L.comingSoon;
       return `
     <a class="video-card${i >= 3 && !expanded ? ' video-card-hidden' : ''}" href="${href}" target="_blank" rel="noopener">
-      <span class="video-thumb"><img src="${thumb}" alt="${esc(v[lang])}" loading="lazy"><span class="video-num">${arNum(i+1)}</span></span>
+      <span class="video-thumb"><img src="${thumb}" alt="${esc(v[lang])}" loading="lazy"><span class="video-num">${v.badge ? esc(v.badge[lang]) : arNum(i+1)}</span></span>
       <span class="video-body">
         <span class="video-title">${esc(v[lang])}</span>
         <span class="video-meta"><span dir="ltr">⏱ ${v.dur}</span><span class="video-watch">${watch}</span></span>
@@ -545,7 +546,7 @@ function renderVideos(){
   <section class="video-course" aria-label="${esc(c.t)}">
     <div class="video-course-head">
       <div class="video-course-titles">
-        <h3>${esc(c.t)} <span class="video-course-count">${arNum(course.episodes.length)} ${epWord(course.episodes.length)}</span></h3>
+        <h3>${esc(c.t)} <span class="video-course-count">${arNum(course.episodes.filter(v=>!v.badge).length)} ${epWord(course.episodes.filter(v=>!v.badge).length)}</span></h3>
         <p>${esc(c.d)}</p>
       </div>
       <a class="btn btn-primary video-course-playlist" href="${course.playlist}" target="_blank" rel="noopener">${L.playlistBtn}</a>
