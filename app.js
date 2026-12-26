@@ -9,12 +9,12 @@ const I18N = {
     heroRole:'الذكاء الاصطناعي · الابتكار التقني · النظم الخبيرة · إدارة مشاريع تقنية المعلومات · التقارير الحديثة · القيادات المهنية',
     heroLead:'أربط بين الدراسة التقنية والخبرة الإدارية لأقدّم تدريبًا عمليًا قابلًا للقياس، يحوّل الأفكار إلى مهارات تخدم مهام المتدربين ومواءمة استراتيجيات الأعمال مع استراتيجيات تقنية المعلومات الحديثة.',
     homeBtn:'⌂ الرئيسية', contactFab:'✉ تواصل', cvAr:'تحميل السيرة الذاتية — عربي', cvEn:'Download CV — English', heroCtaCourses:'الدورات المنفذة', heroCtaBooks:'المؤلفات',
-    statYearsNum:'17', statCoursesNum:'300+', statUaeNum:'60+', statRegionNum:'40+', statTestimonialsNum:'174', statBooksNum:'8',
+    statYearsNum:'17', statCoursesNum:'300+', statUaeNum:'60+', statRegionNum:'40+', statTestimonialsNum:'174', statBooksNum:'10',
     statCourses:'دورة تدريبية', statUae:'جهة إماراتية',
     statRegion:'جهة خليجية وإقليمية',
     statYears:'عامًا في التدريب والتطوير', statBooks:'كتب منشورة',
     aboutTitle:'نبذة عني',
-    aboutP1:'منذ عام ٢٠٠٩ وأنا مقيم في دولة الإمارات العربية المتحدة، وعلى مدى ١٧ عامًا في مجال التدريب والتطوير عملت مديرًا لفرع مركز تدريب ومحاضرًا في العلوم الإدارية والتقنية، وما يميّز عملي هو الربط بين الدراسة التقنية والخبرة الإدارية، وهو من أهم مقومات التطوير واستشراف المستقبل. ومنذ عام ٢٠١٧ تفرغت للعمل محاضرًا مستقلًا، فقدّمت التدريب لأكثر من ٦٠ جهة داخل الإمارات — معظمها من القطاعات الحكومية — وأكثر من ٤٠ جهة في السعودية وعُمان والسودان وغيرها، لمتدربين من نحو ٤٩ جنسية، في أكثر من ٣٠٠ دورة تدريبية، في مجالات الذكاء الاصطناعي والابتكار التقني والنظم الخبيرة وإدارة مشاريع تقنية المعلومات والبيانات الضخمة والتقارير ولوحات المؤشرات والتحول الرقمي والقيادات المهنية وإدارة المكاتب. العلوم التي أقدمها عملية وقابلة للقياس وفعّالة، تُستخلص أفكارها أثناء التدريب بما يناسب مهام المتدربين ومهاراتهم، ويواكب ذلك تأليفي ثمانية كتب منشورة في الذكاء الاصطناعي وإدارة المشاريع والإنتاجية والتفكير الإبداعي، ونشر بحثين علميين في تطبيقات الهندسة الطبية الحيوية، وحصولي على اعتمادات مهنية دولية في التدريب والتقييم والقيادة الأكاديمية، بما يجعل التدريب الذي أقدمه مزيجًا من الخبرة الميدانية الطويلة والأساس العلمي والتأليف والبحث.',
+    aboutP1:'منذ عام ٢٠٠٩ وأنا مقيم في دولة الإمارات العربية المتحدة، وعلى مدى ١٧ عامًا في مجال التدريب والتطوير عملت مديرًا لفرع مركز تدريب ومحاضرًا في العلوم الإدارية والتقنية، وما يميّز عملي هو الربط بين الدراسة التقنية والخبرة الإدارية، وهو من أهم مقومات التطوير واستشراف المستقبل. ومنذ عام ٢٠١٧ تفرغت للعمل محاضرًا مستقلًا، فقدّمت التدريب لأكثر من ٦٠ جهة داخل الإمارات — معظمها من القطاعات الحكومية — وأكثر من ٤٠ جهة في السعودية وعُمان والسودان وغيرها، لمتدربين من نحو ٤٩ جنسية، في أكثر من ٣٠٠ دورة تدريبية، في مجالات الذكاء الاصطناعي والابتكار التقني والنظم الخبيرة وإدارة مشاريع تقنية المعلومات والبيانات الضخمة والتقارير ولوحات المؤشرات والتحول الرقمي والقيادات المهنية وإدارة المكاتب. العلوم التي أقدمها عملية وقابلة للقياس وفعّالة، تُستخلص أفكارها أثناء التدريب بما يناسب مهام المتدربين ومهاراتهم، ويواكب ذلك تأليفي عشرة كتب منشورة في الذكاء الاصطناعي وإدارة المشاريع والإنتاجية والتفكير الإبداعي، ونشر بحثين علميين في تطبيقات الهندسة الطبية الحيوية، وحصولي على اعتمادات مهنية دولية في التدريب والتقييم والقيادة الأكاديمية، بما يجعل التدريب الذي أقدمه مزيجًا من الخبرة الميدانية الطويلة والأساس العلمي والتأليف والبحث.',
     entitiesTitle:'جهات درّبت لديها',
     entitiesLead:'الجهات الحكومية والمؤسسات والشركات التي نفّذت لديها دورات تدريبية في الإمارات والسعودية وقطر وعُمان والسودان وغيرها.',
     coursesTitle:'الدورات المنفذة',
@@ -24,7 +24,7 @@ const I18N = {
     activitiesLead:'صور من الدورات والبرامج التدريبية التي نفّذتها لدى جهات حكومية ومؤسسات وشركات.',
     showMore:'عرض المزيد من الصور', descMore:'عرض المزيد', descLess:'عرض أقل',
     booksTitle:'المؤلفات',
-    booksLead:'ثمانية كتب في الذكاء الاصطناعي وإدارة المشاريع والإنتاجية والتفكير الإبداعي، متاحة على أمازون.',
+    booksLead:'عشرة كتب في الذكاء الاصطناعي وإدارة المشاريع والإنتاجية والتفكير الإبداعي، متاحة على أمازون.',
     amazonBtn:'على أمازون',
     journeyTitle:'المسيرة الأكاديمية والمهنية',
     eduTitle:'التعليم والمسار المهني', accTitle:'الاعتمادات',
@@ -43,12 +43,12 @@ const I18N = {
     heroRole:'Artificial Intelligence · Technology Innovation · Expert Systems · IT Project Management · Modern Reporting · Professional Leadership',
     heroLead:'I bridge technical study and administrative experience to deliver practical, measurable training that turns ideas into skills aligned with trainees’ tasks and with modern IT and business strategies.',
     heroCtaCourses:'Courses Delivered', heroCtaBooks:'Books',
-    statYearsNum:'17', statCoursesNum:'300+', statUaeNum:'60+', statRegionNum:'40+', statTestimonialsNum:'174', statBooksNum:'8',
+    statYearsNum:'17', statCoursesNum:'300+', statUaeNum:'60+', statRegionNum:'40+', statTestimonialsNum:'174', statBooksNum:'10',
     statCourses:'Training Courses', statUae:'UAE Entities',
     statRegion:'Gulf & Regional Entities',
     statYears:'Years in Training & Development', statBooks:'Published Books',
     aboutTitle:'About Me',
-    aboutP1:"I have lived in the United Arab Emirates since 2009, and over 17 years in training and development I have worked as a training-centre branch manager and a lecturer in management and technical sciences. What distinguishes my work is linking technical study with management experience, one of the most important foundations of development and foresight. Since 2017 I have worked as a freelance lecturer, delivering training to more than 60 entities in the UAE — mostly in the government sector — and more than 40 entities in Saudi Arabia, Oman, Sudan and elsewhere, to trainees of some 49 nationalities, across more than 300 training courses in artificial intelligence, technology innovation, expert systems, IT project management, big data, reporting and dashboards, digital transformation, professional leadership and office management. The subjects I teach are practical, measurable and effective, with ideas drawn out during training to suit trainees' tasks and skills. Alongside this, I have authored eight published books on artificial intelligence, project management, productivity and creative thinking, published two scientific papers on biomedical engineering applications, and earned international professional accreditations in training, assessment and academic leadership — making the training I deliver a blend of long field experience, scientific grounding, authorship and research.",
+    aboutP1:"I have lived in the United Arab Emirates since 2009, and over 17 years in training and development I have worked as a training-centre branch manager and a lecturer in management and technical sciences. What distinguishes my work is linking technical study with management experience, one of the most important foundations of development and foresight. Since 2017 I have worked as a freelance lecturer, delivering training to more than 60 entities in the UAE — mostly in the government sector — and more than 40 entities in Saudi Arabia, Oman, Sudan and elsewhere, to trainees of some 49 nationalities, across more than 300 training courses in artificial intelligence, technology innovation, expert systems, IT project management, big data, reporting and dashboards, digital transformation, professional leadership and office management. The subjects I teach are practical, measurable and effective, with ideas drawn out during training to suit trainees' tasks and skills. Alongside this, I have authored ten published books on artificial intelligence, project management, productivity and creative thinking, published two scientific papers on biomedical engineering applications, and earned international professional accreditations in training, assessment and academic leadership — making the training I deliver a blend of long field experience, scientific grounding, authorship and research.",
     entitiesTitle:'Organizations I Have Trained',
     entitiesLead:'Government bodies, institutions and companies where I have delivered training courses in the UAE, Saudi Arabia, Qatar, Oman, Sudan and beyond.',
     coursesTitle:'Courses Delivered',
@@ -58,7 +58,7 @@ const I18N = {
     activitiesLead:'Photos from training courses and programs I have delivered for government bodies, institutions and companies.',
     showMore:'Show more photos', descMore:'Show more', descLess:'Show less',
     booksTitle:'Books',
-    booksLead:'Eight books on artificial intelligence, project management, productivity and creative thinking, available on Amazon.',
+    booksLead:'Ten books on artificial intelligence, project management, productivity and creative thinking, available on Amazon.',
     amazonBtn:'View on Amazon',
     journeyTitle:'Academic & Professional Journey',
     eduTitle:'Education & Career Path', accTitle:'Accreditations',
@@ -159,6 +159,16 @@ const LOGOS = [
 ];
 
 const BOOKS = [
+  {cover:'assets/books/B0HX4QY2Y5.svg', url:'https://www.amazon.com/dp/B0HX4QY2Y5',
+   ar:{t:'الأمان الرقمي للصغار — حكايات ياسين ويزن على الإنترنت', m:'العربية · ١٨٩ صفحة · للأعمار ٧–١٤ · أمازون',
+       d:'ياسين في العاشرة، فضولي ويحب الكورة ويلعب على الموبايل، وأحيانًا يستعجل فيضغط قبل أن يفكّر. وأخوه يزن أكبر منه بثلاث سنوات، يعرف أكثر، لكنه يخطئ ويتعلّم هو أيضًا. في ثلاثين حكاية متتابعة كالمسلسل، يعيش الأخوان مواقف الإنترنت اليومية: كلمة المرور، والغرباء، والروابط الغريبة، والتنمر، والتصيد، والابتزاز، حتى يصلا إلى المواطن الرقمي المسؤول. كل فصل حكاية وشرح بسيط وقاعدة قصيرة، ويختم بثلاثة صناديق: جرّب بنفسك، واسأل نفسك، وهل تعلم؟ فصل واحد كل يوم، وعشر دقائق تكفي.'},
+   en:{t:'الأمان الرقمي للصغار — حكايات ياسين ويزن على الإنترنت (Digital Safety for Kids)', m:'Arabic · 189 pages · Ages 7–14 · Amazon',
+       d:'Yasin is ten: curious, football-loving, always on his phone, and sometimes he taps before he thinks. His brother Yazan, three years older, knows more, yet he too makes mistakes and learns. Across thirty connected stories, the brothers face everyday internet moments: passwords, strangers, strange links, bullying, phishing and blackmail, on their way to becoming responsible digital citizens. Each chapter brings a story, a simple explanation and one short rule, ending with three boxes: Try It Yourself, Ask Yourself, and Did You Know? One chapter a day, and ten minutes are enough.'}},
+  {cover:'assets/books/B0HX9XSWPV.svg', url:'https://www.amazon.com/dp/B0HX9XSWPV',
+   ar:{t:'الذكاء الاصطناعي للصغار — حكايات نُقطة في عالم الذكاء الاصطناعي، ليلى وصديقها الروبوت نُقطة', m:'العربية · ٢٠٩ صفحات · أمازون',
+       d:'تعرّف على نُقطة: روبوت صغير كالمصباح المضيء، يحب الأسئلة ويتعلم كل يوم شيئًا جديدًا، وأحيانًا يخطئ فنضحك ونصلّح الخطأ معًا. مع ليلى وسامي ويوسف، وفي ٢٨ فصلًا على خمسة مستويات، تبدأ الرحلة من التعرف على الذكاء الاصطناعي وأين يختبئ، إلى كيف تتعلّم الآلة، ثم التجريب بنفسك رسمًا وكتابة وترجمة ومذاكرة، فالاستخدام بذكاء ومسؤولية، حتى تخترع مشروعك الخاص. كل فصل حكاية وفكرة بسيطة وقاعدة قصيرة وثلاثة صناديق، وفصل واحد كل يوم في عشر دقائق، دون برمجة أو جهاز غالٍ.'},
+   en:{t:'الذكاء الاصطناعي للصغار — حكايات نُقطة (Artificial Intelligence for Kids)', m:'Arabic · 209 pages · Amazon',
+       d:'Meet Nuqta: a small robot like a glowing lamp who loves questions, learns something new every day, and sometimes gets it wrong, so we laugh and fix the mistake together. With Layla, Sami and Youssef, across 28 chapters in five levels, the journey starts with discovering what AI is and where it hides, moves to how machines learn, then trying it yourself in drawing, writing, translation and studying, using it wisely and responsibly, and finally inventing your own project. Each chapter brings a story, a simple idea, one short rule and three boxes. One chapter a day, ten minutes, no programming or expensive device needed.'}},
   {cover:'assets/books/ai-awareness-en.jpg', url:'https://www.amazon.com/dp/B0HV52DK2G',
    ar:{t:'AI Awareness — الوعي باستخدام الذكاء الاصطناعي', m:'الإنجليزية · ٢٠٢٧ · النسخة الإنجليزية المترجمة',
        d:'النسخة الإنجليزية المترجمة من كتاب «الوعي باستخدام الذكاء الاصطناعي»: دليل المسؤولية والأخلاق والحماية للمستخدم غير المتخصص، في سبعة أبواب وأحد عشر فصلًا، كل فصل بأربعة مستويات متدرجة من التمهيدي إلى الاحترافي. يشرح ما الذكاء الاصطناعي وكيف يفكر النموذج اللغوي وحدوده، ويغطي أخلاقيات الاستخدام والتحيز والتضليل والتزييف العميق وأمن المعلومات والخصوصية وسرية البيانات ومخاطر الوكلاء الأذكياء، مع أمثلة وقوائم تحقق وبطاقات مرجعية سريعة.'},
@@ -270,7 +280,7 @@ function renderCourses(){
       <ol class="course-list">
         ${list.map(x => `
         <li class="course-item">
-          <h3 dir="ltr" style="text-align:start">${esc(x.t)}</h3>
+          <h3 dir="${lang === 'ar' && x.ta ? 'rtl' : 'ltr'}" style="text-align:start">${esc(lang === 'ar' && x.ta ? x.ta : x.t)}</h3>
           ${x.d ? `<p class="course-detail" dir="ltr" style="text-align:start">${esc(x.d)}</p>` : ''}
         </li>`).join('')}
       </ol>
@@ -479,6 +489,45 @@ const VIDEO_COURSES = [
       {id:'0K3BKps2M4Q', dur:'5:57', thumb:'assets/ai-kids-thumb29.svg', ar:'أختبر وأحسّن', en:'I Test and Improve'},
       {id:'VWvXaLjORMo', dur:'5:57', thumb:'assets/ai-kids-thumb30.svg', ar:'أعرض مشروعي وأحتفل', en:'I Present My Project and Celebrate'},
       {id:'DndjM4hTu5Y', dur:'29:51', badge:{ar:'ملخص',en:'Summary'}, ar:'ملخص الدورة التدريبية كاملة في ٣٠ دقيقة', en:'Full Course Summary in 30 Minutes'}
+    ]
+  },
+  {
+    id: 'computer-internet-kids',
+    playlist: 'https://www.youtube.com/playlist?list=PLDptFQih49vY',
+    ar: { t: 'الحاسب والإنترنت للصغار', d: 'كورس منهجي يعرّف الصغار بمكونات الحاسب وكيف يعمل الجهاز والإنترنت والشبكات والأجهزة المتصلة، في ٣٠ حلقة مكتملة.' },
+    en: { t: 'Computers and the Internet for Kids', d: 'A structured course introducing kids to computer components, how devices work, the internet, networks and connected devices, in 30 complete episodes.' },
+    episodes: [
+      {id:'LhvEXqkjCxw', dur:'4:33', ar:'ما الحاسب؟', en:'What Is a Computer?'},
+      {id:'bFWs5BDME3I', dur:'4:09', ar:'الهاردوير والسوفت وير', en:'Hardware and Software'},
+      {id:'vu5gxwjjQ7k', dur:'4:01', ar:'أجزاء أراها كل يوم', en:'Parts I See Every Day'},
+      {id:'AYvJtxXpk7o', dur:'4:08', ar:'داخل الصندوق', en:'Inside the Box'},
+      {id:'CfrRAhjAOK4', dur:'4:15', ar:'العقل المفكر: المعالج', en:'The Thinking Mind: The Processor'},
+      {id:'nKRuEs-j1YY', dur:'4:09', ar:'الذاكرة القصيرة والطويلة', en:'Short and Long Memory'},
+      {id:'PTdBoCBENgw', dur:'4:09', ar:'لغة الصفر والواحد', en:'The Language of Zero and One'},
+      {id:'pQzCCCgHu10', dur:'4:12', ar:'نظام التشغيل: المدير', en:'The Operating System: The Manager'},
+      {id:'QmucqGFhnxw', dur:'4:20', ar:'التطبيقات والبرامج', en:'Apps and Programs'},
+      {id:'sFgaMfXE2Ho', dur:'4:12', ar:'الملفات والمجلدات', en:'Files and Folders'},
+      {id:'ctVsIF103UI', dur:'4:07', ar:'المدخلات والمخرجات', en:'Inputs and Outputs'},
+      {id:'CE7JVwtezKo', dur:'4:07', ar:'البطارية والطاقة', en:'Battery and Power'},
+      {id:'tThBCsjmssI', dur:'4:06', ar:'ما الإنترنت؟', en:'What Is the Internet?'},
+      {id:'S9Oe3q0f9UM', dur:'4:07', ar:'رحلة رسالة', en:'The Journey of a Message'},
+      {id:'_KUPJK2duDg', dur:'4:07', ar:'العناوين على الشبكة', en:'Addresses on the Network'},
+      {id:'0MnZCjYzuSs', dur:'4:08', ar:'الواي فاي والكابلات', en:'Wi-Fi and Cables'},
+      {id:'XxbgRw7lBjE', dur:'4:08', ar:'الراوتر والمودم', en:'The Router and the Modem'},
+      {id:'wdvjfCNSTJM', dur:'4:08', ar:'ما الشبكة؟', en:'What Is a Network?'},
+      {id:'bveif-i-WWA', dur:'4:08', ar:'الخوادم والسحابة', en:'Servers and the Cloud'},
+      {id:'ymYT6V2h6zY', dur:'4:08', ar:'الهاتف الذكي حاسب صغير', en:'The Smartphone Is a Small Computer'},
+      {id:'rgPp_sAMPo4', dur:'4:09', ar:'الشبكة المنزلية', en:'The Home Network'},
+      {id:'xTsy-B9Zq7s', dur:'4:03', ar:'إنترنت الأشياء', en:'The Internet of Things'},
+      {id:'3IhEXvcFe8Q', dur:'4:07', ar:'البلوتوث والاتصال القريب', en:'Bluetooth and Nearby Connection'},
+      {id:'mwl2bcW-gVA', dur:'4:06', ar:'الأقمار الصناعية وGPS وانقطاع الاتصال', en:'Satellites, GPS and Losing Connection'},
+      {id:'qvP4sY40-PE', dur:'4:07', ar:'أختار جهازي بذكاء', en:'I Choose My Device Wisely'},
+      {id:'JMam1HdaLyw', dur:'4:22', ar:'أعتني بجهازي', en:'I Take Care of My Device'},
+      {id:'xv7Az481AGQ', dur:'4:20', ar:'أجمّع حاسبي افتراضيًا ١', en:'I Build My Computer Virtually 1'},
+      {id:'TsEEbbYCUv8', dur:'4:20', ar:'أجمّع حاسبي افتراضيًا ٢', en:'I Build My Computer Virtually 2'},
+      {id:'B4VOBGvCrfc', dur:'4:25', ar:'مشروعي: شبكة بيتي', en:'My Project: My Home Network'},
+      {id:'VuM7Z7eX_jo', dur:'4:26', ar:'أعرض مشروعي وأحتفل', en:'I Present My Project and Celebrate'},
+      {id:'mI-uzMu_NY8', dur:'9:45', badge:{ar:'ملخص',en:'Summary'}, ar:'ملخص الدورة التدريبية كاملة في ١٠ دقائق', en:'Full Course Summary in 10 Minutes'}
     ]
   }
 ];
